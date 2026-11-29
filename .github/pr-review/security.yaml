@@ -1,0 +1,8 @@
+blocked_paths: []
+notes:
+  - "ToothSayer is a hobby silent-speech device worn in the mouth. Physical safety is the primary review concern: battery charging and protection limits, sealing, materials that touch the mouth, choking and swallowing risk, heat, and mechanical strength under biting. Changes that weaken a safety rule in docs/safety.md need an explicit reason."
+  - "Only materials approved for long-term contact with teeth and gums may be specified for parts that touch the mouth. A lithium cell must have protection circuitry and must be fully enclosed and potted. Wired, tethered prototypes come before any battery is worn in the mouth."
+  - "Firmware must keep battery and charger protection settings within the cell and charger datasheet limits, must not disable protection features, and must fail safe (stop charging, power down) on fault conditions rather than continue."
+  - "Recorded speech and sensor data are personal data. They stay on the user's devices unless the user explicitly sends them elsewhere; no hidden upload, analytics or always-on recording."
+  - "Review scope is the design goal of a usable silent-speech input device. Findings that would remove core capability to satisfy a stylistic concern should be rebutted, not absorbed."
+  - "Workflow changes are supply-chain sensitive. Preserve commit and digest pins and read-only default token permissions."

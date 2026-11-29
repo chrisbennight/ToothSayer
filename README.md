@@ -44,7 +44,20 @@ materials. The project plan is to:
 - never wear a prototype while eating or sleeping.
 
 Do not build or wear anything from this repository unless you understand and
-accept these risks.
+accept these risks. The full rules are in
+[docs/safety.md](docs/safety.md).
+
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| [docs/research.md](docs/research.md) | Summary of the research this project builds on |
+| [docs/design.md](docs/design.md) | System design, parts and power plan |
+| [docs/safety.md](docs/safety.md) | Safety rules for every design and build |
+| [firmware/](firmware/README.md) | Device firmware |
+| [host/](host/README.md) | Recording and training tools for a computer |
+| [ios/](ios/README.md) | iPhone app |
+| [hardware/](hardware/README.md) | Circuit board and mouthpiece designs |
 
 ## License
 
