@@ -1,0 +1,39 @@
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITLEAKS_IMAGE: ghcr.io/gitleaks/gitleaks:v8.30.1@sha256:c00b6bd0aeb3071cbcb79009cb16a60dd9e0a7c60e2be9ab65d25e6bc8abbb7f
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # Output is discarded so a detected secret is never printed in the public log;
+      # a finding fails the step and must be investigated locally.
+      - name: Scan tracked files for secrets
+        run: |
+          set -euo pipefail
+          mkdir "${RUNNER_TEMP}/source-scan"
+          git archive HEAD | tar -x -C "${RUNNER_TEMP}/source-scan"
+          docker run --rm --network none --read-only --cap-drop ALL \
+            --security-opt no-new-privileges \
+            -v "${RUNNER_TEMP}/source-scan:/scan:ro" \
+            "$GITLEAKS_IMAGE" dir --no-banner /scan > /dev/null 2>&1
+
+      - name: Check documentation links
+        run: python3 scripts/check_docs.py
+
+      - name: Test repository scripts
+        run: python3 -m unittest discover -s scripts/tests
