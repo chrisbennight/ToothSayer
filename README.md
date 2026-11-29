@@ -1,3 +1,5 @@
+![ToothSayer — Speak Without Sound](branding/header-light.svg)
+
 # ToothSayer
 
 ToothSayer is a hobby project to build a small sensor that clips onto a back
@@ -58,6 +60,7 @@ accept these risks. The full rules are in
 | [host/](host/README.md) | Recording and training tools for a computer |
 | [ios/](ios/README.md) | iPhone app |
 | [hardware/](hardware/README.md) | Circuit board and mouthpiece designs |
+| [branding/](branding/README.md) | Visual style reference, brand guide and README headers |
 
 ## License
 
