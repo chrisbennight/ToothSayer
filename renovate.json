@@ -10,10 +10,10 @@
   "customManagers": [
     {
       "customType": "regex",
-      "description": "Maintain the version and digest of the CI secret scanner image.",
+      "description": "Maintain the versions and digests of the CI secret scanner and link checker images.",
       "fileMatch": ["^\\.github/workflows/ci\\.yml$"],
       "matchStrings": [
-        "GITLEAKS_IMAGE: (?<depName>[^\\s:]+):(?<currentValue>[^@\\s]+)@(?<currentDigest>sha256:[a-f0-9]+)"
+        "(?:GITLEAKS|LYCHEE)_IMAGE: (?<depName>[^\\s:]+):(?<currentValue>[^@\\s]+)@(?<currentDigest>sha256:[a-f0-9]+)"
       ],
       "datasourceTemplate": "docker"
     }

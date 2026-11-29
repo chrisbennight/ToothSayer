@@ -23,8 +23,7 @@ Describe what changed and why.
 
 ## Verification performed
 
-- [ ] `python3 scripts/check_docs.py`
-- [ ] `python3 -m unittest discover -s scripts/tests`
+- [ ] Steps of the `checks` CI job run locally: secret scan and Markdown link check
 - [ ] Component-specific build and tests (list them)
 - [ ] Bench measurement on hardware, if behavior depends on it (describe setup and results)
 

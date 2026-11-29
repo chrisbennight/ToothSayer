@@ -50,7 +50,9 @@ the risks.
   during use. Charge only when the device is out of the mouth.
 - Prefer the smallest cell that meets the runtime need. Less stored energy means
   less harm if a cell fails.
-- Firmware never disables charger or battery protection and powers down on any
+- The charger's own hardware protection (voltage, current, temperature and
+  charge-timer limits) stops charging on a fault by itself, without relying on
+  firmware. Firmware never disables that protection and powers down on any
   fault.
 
 ## Build order

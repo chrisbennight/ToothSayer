@@ -46,12 +46,11 @@ trained models stay out of Git (see `.gitignore`).
 
 ## Required verification
 
-Before every commit or push, run and read an explicit zero exit status for:
-
-```sh
-python3 scripts/check_docs.py
-python3 -m unittest discover -s scripts/tests
-```
+Before every commit or push, run the steps of the `checks` job in
+`.github/workflows/ci.yml` (a secret scan and an offline check of Markdown
+links and heading anchors; both need Docker) and read an explicit zero exit
+status for each. The workflow is the single source for the exact commands and
+pinned tool versions.
 
 Each component adds its own build and test commands here when its code
 arrives. Every behavior change needs a test that fails when the change is
