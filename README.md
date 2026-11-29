@@ -36,8 +36,8 @@ Research and planning. No hardware, firmware or app has been built or tested.
 
 | Path | Contents |
 |---|---|
-| [docs/research.md](docs/research.md) | Summary of the research this project builds on |
-| [docs/research/](docs/research/safety-findings-from-mouthio.md) | Safety findings from MouthIO and related research |
+| [docs/research/](docs/research/README.md) | Summary of the research this project builds on |
+| [docs/research/safety-findings-from-mouthio.md](docs/research/safety-findings-from-mouthio.md) | Safety findings from MouthIO and related research |
 | [firmware/](firmware/README.md) | Device firmware |
 | [host/](host/README.md) | Recording and training tools for a computer |
 | [ios/](ios/README.md) | iPhone app |
