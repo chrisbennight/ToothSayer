@@ -12,6 +12,7 @@ from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[1]
 LINK = re.compile(r"!?\[[^\]]*\]\((?P<target>[^)]+)\)")
+REFERENCE_DEFINITION = re.compile(r"^ {0,3}\[[^\]]+\]:[ \t]*(?P<target>\S.*)$", re.MULTILINE)
 LINE_ANCHOR = re.compile(r":\d+(?:#.*)?$")
 REMOTE_SCHEMES = ("http://", "https://", "mailto:")
 IGNORED_DIRECTORIES = frozenset({".git", ".worktrees", "build", ".venv"})
@@ -38,6 +39,16 @@ def heading_anchors(text: str) -> set[str]:
     return anchors
 
 
+def link_destination(raw: str) -> str:
+    """Return a link's destination without angle brackets or an optional title."""
+    raw = raw.strip()
+    if raw.startswith("<"):
+        end = raw.find(">")
+        if end != -1:
+            return raw[1:end]
+    return raw.split(maxsplit=1)[0]
+
+
 def markdown_files(root: Path = ROOT) -> list[Path]:
     return sorted(
         path
@@ -57,14 +68,10 @@ def validate(path: Path) -> list[str]:
             line = text[:block.start()].count("\n") + 1
             errors.append(f"{path.relative_to(ROOT)}: invalid JSON example at line {line}")
 
-    for match in LINK.finditer(text):
+    matches = [*LINK.finditer(text), *REFERENCE_DEFINITION.finditer(text)]
+    for match in matches:
         raw_target = match.group("target").strip()
-        target = (
-            raw_target[1:-1]
-            if raw_target.startswith("<") and raw_target.endswith(">")
-            else raw_target
-        )
-        target = unquote(target)
+        target = unquote(link_destination(raw_target))
 
         if target.startswith(REMOTE_SCHEMES):
             continue

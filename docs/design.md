@@ -58,8 +58,10 @@ Target: Nordic nRF54L15. Bench prototypes may use nRF52840 development boards.
 Source: [Nordic comparison](https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/next-level-nrf54l-series-cutting-power-consumption-even-further).
 
 Estimate: 1.5 to 3 mA total while streaming compressed audio, and tens of
-microamps while connected and idle. InvisiSpeech measured 12 mA idle, which
-shows its prototype never slept; that is where most of the saving comes from.
+microamps while connected and idle. InvisiSpeech measured 12 mA idle, far above
+these chips' sleep current. That suggests its prototype rarely used a low-power
+sleep state, in which case sleeping properly would provide most of the saving.
+Confirm this by measurement.
 
 The phone talks to the device over a custom BLE service using Core Bluetooth;
 no Apple accessory certification is needed for this.

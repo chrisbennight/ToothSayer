@@ -59,6 +59,35 @@ class MarkdownValidationTests(unittest.TestCase):
             finally:
                 check_docs.ROOT = previous
 
+    def test_ignores_link_titles_and_checks_reference_definitions(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            root = Path(temporary_directory).resolve()
+            (root / "docs").mkdir()
+            (root / "docs" / "present.md").write_text("# Present\n", encoding="utf-8")
+            path = root / "README.md"
+            path.write_text(
+                '[titled](docs/present.md "A title") '
+                "[angled](<docs/present.md> 'Another title') "
+                '[titled missing](docs/absent.md "Title")\n'
+                "\n"
+                "[good]: docs/present.md \"Reference title\"\n"
+                "[bad]: docs/gone.md\n"
+                "[web]: https://example.com\n",
+                encoding="utf-8",
+            )
+            previous = check_docs.ROOT
+            try:
+                check_docs.ROOT = root
+                self.assertEqual(
+                    check_docs.validate(path),
+                    [
+                        'README.md: missing local link target: docs/absent.md "Title"',
+                        "README.md: missing local link target: docs/gone.md",
+                    ],
+                )
+            finally:
+                check_docs.ROOT = previous
+
     def test_checks_heading_links_and_json_examples(self) -> None:
         with tempfile.TemporaryDirectory() as temporary_directory:
             root = Path(temporary_directory).resolve()
