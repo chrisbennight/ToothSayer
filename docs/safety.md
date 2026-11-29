@@ -33,13 +33,10 @@ the risks.
 - A small device clipped to one side of the teeth can come loose. The MouthIO
   authors called a one-sided molar design "small enough to be a potential
   choking hazard if not permanently affixed to the teeth".
-- A device that holds onto a single molar, such as the InvisiSpeech hook, is
-  only ever worn tethered: wired to electronics outside the mouth, or attached
-  to a cord that leaves the mouth, so it cannot be swallowed or inhaled if it
-  comes loose. Passing a fit trial does not make a single-molar clip safe to
-  wear untethered.
-- Untethered wear requires a custom-fitted brace that grips several teeth,
-  made from an impression or scan of the wearer's own teeth.
+- Early prototypes are tethered: the sensor is wired to electronics outside the
+  mouth, and the cable also stops the device being swallowed.
+- An untethered device needs a fit that has been tested over hours of wear
+  without loosening, or a full-arch brace, before it is worn.
 - Never wear a prototype while eating, drinking anything except water, or
   sleeping.
 
@@ -60,8 +57,7 @@ the risks.
 
 1. An empty, resin-filled dummy mouthpiece to test fit and comfort.
 2. A tethered, wired sensor with all electronics and power outside the mouth.
-3. Electronics and battery in the mouth, only after steps 1 and 2 have worked,
-   and untethered only in a brace that grips several teeth.
+3. Electronics and battery in the mouth, only after steps 1 and 2 have worked.
 
 ## Hygiene
 

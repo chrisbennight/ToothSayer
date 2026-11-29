@@ -34,9 +34,7 @@ or speculative concern.
 - Lithium cells have protection circuitry and stay within datasheet charge,
   discharge and temperature limits. Firmware never disables protection and
   fails safe on a fault.
-- Wired, tethered prototypes come before any battery is worn in the mouth. A
-  clip that holds onto a single molar is only ever worn tethered; untethered
-  wear needs a custom brace that grips several teeth.
+- Wired, tethered prototypes come before any battery is worn in the mouth.
 - Never present an untested design as safe to wear. Say what was measured and
   what was not.
 
