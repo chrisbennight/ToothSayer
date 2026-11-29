@@ -8,8 +8,7 @@ response time and no supported release yet.
 If you find a problem that could hurt someone wearing a ToothSayer device (for
 example a battery, charging, material, sealing or choking risk in the designs or
 firmware), open a GitHub issue with "Safety" in the title and describe it. Safety
-reports take priority over other work. The project's safety rules are in
-[docs/safety.md](docs/safety.md).
+reports take priority over other work.
 
 ## Software security problems
 
