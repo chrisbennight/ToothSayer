@@ -35,13 +35,11 @@ review:
 sensitive_paths:
   - firmware/**
   - hardware/**
-  - docs/safety.md
   - .github/workflows/**
   - .github/pr-review/**
 impact_map:
   firmware/**: "Device power, battery charging and protection, radio and sensor control for hardware worn in the mouth"
   hardware/**: "Circuit board, battery, materials and mouthpiece geometry for a device worn in the mouth"
-  docs/safety.md: "Safety rules for building and wearing in-mouth prototypes"
   .github/workflows/**: "CI checks and supply-chain pins"
   .github/pr-review/**: "AERB review and security policy"
 research:

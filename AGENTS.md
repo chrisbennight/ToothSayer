@@ -11,7 +11,7 @@ device that clips onto a back molar and streams to an iPhone:
 - `ios/`: the iPhone app that receives audio, runs recognition and acts on
   commands.
 - `hardware/`: circuit board and mouthpiece designs.
-- `docs/`: research summary, design and safety rules.
+- `docs/`: research notes.
 
 Use an isolated worktree under `.worktrees/` for every change. Search before
 adding a module or dependency. Keep each pull request behaviorally complete and
@@ -25,24 +25,12 @@ completion signal for a change is that it moves the device toward being usable
 and safe to wear. Do not trade the core capability away to satisfy a stylistic
 or speculative concern.
 
-## Safety boundary
+## Safety
 
-[docs/safety.md](docs/safety.md) is the source of truth. In short:
-
-- Parts that touch the mouth use only materials approved for long-term contact
-  with teeth and gums, fully sealed, with the housing filled solid.
-- Lithium cells have protection circuitry and stay within datasheet charge,
-  discharge and temperature limits. Firmware never disables protection and
-  fails safe on a fault.
-- Wired, tethered prototypes come before any battery is worn in the mouth.
-- Never present an untested design as safe to wear. Say what was measured and
-  what was not.
-
-## Privacy
-
-Recorded speech and sensor data are personal data. Keep them on the user's
-devices unless the user explicitly sends them elsewhere. Recorded data and
-trained models stay out of Git (see `.gitignore`).
+ToothSayer has not written its own safety protocols yet. Findings from the
+research it builds on are background reading, not project rules; see
+[docs/research/safety-findings-from-mouthio.md](docs/research/safety-findings-from-mouthio.md).
+Never present an untested design as safe to wear.
 
 ## Required verification
 

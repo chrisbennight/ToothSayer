@@ -32,30 +32,12 @@ Research and planning. No hardware, firmware or app has been built or tested.
 - **iPhone app:** receives the audio, runs a speech recognition model on the
   phone, and maps the result to commands.
 
-## Safety
-
-This is an experimental device, not a medical device. Putting electronics and a
-lithium cell in your mouth carries real risks, including swallowing or choking
-on a loose part, battery damage or leakage, and irritation from unsuitable
-materials. The project plan is to:
-
-- use only materials approved for long-term contact with teeth and gums;
-- use protected, certified cells and fully seal and fill the housing;
-- test fit with an empty dummy and work with a wired, tethered sensor before any
-  battery goes in the mouth;
-- never wear a prototype while eating or sleeping.
-
-Do not build or wear anything from this repository unless you understand and
-accept these risks. The full rules are in
-[docs/safety.md](docs/safety.md).
-
 ## Repository layout
 
 | Path | Contents |
 |---|---|
 | [docs/research.md](docs/research.md) | Summary of the research this project builds on |
-| [docs/design.md](docs/design.md) | System design, parts and power plan |
-| [docs/safety.md](docs/safety.md) | Safety rules for every design and build |
+| [docs/research/](docs/research/safety-findings-from-mouthio.md) | Safety findings from MouthIO and related research |
 | [firmware/](firmware/README.md) | Device firmware |
 | [host/](host/README.md) | Recording and training tools for a computer |
 | [ios/](ios/README.md) | iPhone app |
