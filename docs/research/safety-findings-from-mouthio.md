@@ -7,7 +7,7 @@ yet.
 
 The main source is the MouthIO paper. A few related findings from InvisiSpeech
 and the battery maker are included where they cover the same questions. Full
-references for the papers are in the [research summary](../research.md); the
+references for the papers are in the [research summary](README.md); the
 battery source is linked where it is cited.
 
 ## Materials
