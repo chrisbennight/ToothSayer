@@ -7,7 +7,8 @@ yet.
 
 The main source is the MouthIO paper. A few related findings from InvisiSpeech
 and the battery maker are included where they cover the same questions. Full
-references are in the [research summary](../research.md).
+references for the papers are in the [research summary](../research.md); the
+battery source is linked where it is cited.
 
 ## Materials
 
@@ -35,5 +36,8 @@ references are in the [research summary](../research.md).
 
 ## Batteries
 
-- VARTA's CoinPower datasheet states the cell "must not be used without external
-  safety electronics".
+- VARTA's CoinPower data sheets state that the cell "must not be used without
+  external safety electronics". VARTA's
+  [Handling Precautions and Prohibitions for CoinPower cells](https://www.varta-ag.com/fileadmin/varta/industry/downloads/products/lithium-ion-cells/CoinPower_Handling_Precautions_and_Prohibitions_01.pdf)
+  require a protection circuit that prevents overcharging, over-discharging and
+  excess current.
