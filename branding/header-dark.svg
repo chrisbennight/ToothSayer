@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 156" width="760" height="156" role="img" aria-labelledby="title desc">
+  <title id="title">ToothSayer — Speak Without Sound</title>
+  <desc id="desc">ToothSayer dark-mode header on Midnight Indigo with a Whisper Amber app-icon tile and Warm Ivory wordmark.</desc>
+
+  <defs>
+    <linearGradient id="darkBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#151336" />
+    </linearGradient>
+    <linearGradient id="darkWave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.72" />
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.68" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.08" />
+    </linearGradient>
+    <linearGradient id="bottomGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F97316" />
+      <stop offset="55%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Midnight Indigo Card -->
+  <rect x="1" y="1" width="758" height="154" rx="18" fill="url(#darkBg)" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.5" />
+
+  <!-- Subtle bottom accent bar -->
+  <rect x="24" y="144" width="712" height="3" rx="1.5" fill="url(#bottomGlow)" />
+
+  <!-- Subtle background acoustic wave motif on the right -->
+  <g transform="translate(508, 86)" fill="none" stroke="url(#darkWave)" stroke-linecap="round">
+    <path d="M 0 0 C 16 -24, 32 24, 48 0 C 64 -34, 80 34, 96 0 C 112 -22, 128 22, 144 0 C 160 -13, 176 13, 192 0 C 204 -7, 214 7, 224 0" stroke-width="2.2" />
+    <path d="M 14 0 C 30 -14, 46 14, 62 0 C 78 -22, 94 22, 110 0 C 126 -14, 142 14, 158 0 C 174 -8, 190 8, 206 0" stroke-width="1.3" opacity="0.6" />
+    <circle cx="48" cy="0" r="3" fill="#F97316" stroke="none" />
+    <circle cx="96" cy="0" r="3.5" fill="#6366F1" stroke="none" />
+    <circle cx="144" cy="0" r="2.5" fill="#FAF8F5" stroke="none" opacity="0.7" />
+  </g>
+
+  <!-- Whisper Amber App Icon Tile with White Mark -->
+  <g transform="translate(32, 26)">
+    <rect x="0" y="0" width="102" height="102" rx="24" fill="#F97316" />
+    <g transform="translate(6, 4) scale(0.77)">
+      <path d="M 38 20
+               C 22 20, 14 35, 16 54
+               C 18 71, 24 89, 32 100
+               C 37 107, 45 106, 48 97
+               C 51 89, 53 81, 58 81
+               C 63 81, 65 89, 68 97
+               C 71 103, 76 105, 81 102
+               C 86 105, 93 107, 99 107
+               C 94 101, 90 95, 89 88
+               C 94 76, 98 63, 99 50
+               C 100 32, 91 20, 77 20
+               C 68 20, 63 25, 58 27
+               C 53 25, 47 20, 38 20 Z"
+            fill="#FAF8F5" />
+      <path d="M 35 31 C 27 33, 24 41, 24 50" fill="none" stroke="#F97316" stroke-width="3.8" stroke-linecap="round" />
+      <circle cx="91" cy="34" r="14" fill="none" stroke="#FAF8F5" stroke-width="1.3" opacity="0.45" />
+      <circle cx="91" cy="34" r="21" fill="none" stroke="#FAF8F5" stroke-width="1.1" opacity="0.24" />
+      <!-- Crisp orange halo under spark so it pops cleanly off the white molar -->
+      <path d="M 91 17 Q 92.6 32.4 108 34 Q 92.6 35.6 91 51 Q 89.4 35.6 74 34 Q 89.4 32.4 91 17 Z" fill="#FAF8F5" stroke="#F97316" stroke-width="3" stroke-linejoin="round" paint-order="stroke" />
+    </g>
+  </g>
+
+  <!-- Wordmark & Tagline -->
+  <text x="160" y="86" fill="#FAF8F5" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" letter-spacing="-0.8">ToothSayer</text>
+  <text x="163" y="114" fill="#FAF8F5" fill-opacity="0.78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3.6">SPEAK WITHOUT SOUND</text>
+
+  <!-- Pill badge on far right -->
+  <g transform="translate(584, 20)">
+    <rect x="0" y="0" width="148" height="26" rx="13" fill="#FAF8F5" fill-opacity="0.08" stroke="#6366F1" stroke-opacity="0.48" stroke-width="1" />
+    <circle cx="15" cy="13" r="3.5" fill="#F97316" />
+    <text x="26" y="17" fill="#FAF8F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.6">OPEN HARDWARE</text>
+  </g>
+</svg>
