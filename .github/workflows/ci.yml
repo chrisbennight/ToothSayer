@@ -22,8 +22,11 @@ jobs:
           persist-credentials: false
 
       # Every tracked file is copied, because `git archive` would skip files marked
-      # export-ignore. The rules are passed in GITLEAKS_CONFIG_TOML, which gitleaks
-      # reads before any .gitleaks.toml, so files under review cannot change them.
+      # export-ignore. Files under review must not control the scanner: the rules
+      # come from GITLEAKS_CONFIG_TOML, which gitleaks reads before any
+      # .gitleaks.toml; inline gitleaks:allow comments are ignored; and any
+      # .gitleaksignore in the copy is renamed so it is scanned as ordinary content
+      # instead of being read as an ignore list.
       # Output is discarded so a detected secret is never printed in the public log;
       # a finding fails the step and must be investigated locally.
       - name: Scan tracked files for secrets
@@ -35,11 +38,13 @@ jobs:
           set -euo pipefail
           mkdir "${RUNNER_TEMP}/source-scan"
           git ls-files -z | tar --null -T - -cf - | tar -x -C "${RUNNER_TEMP}/source-scan"
+          find "${RUNNER_TEMP}/source-scan" -name .gitleaksignore \
+            -exec sh -c 'mv "$1" "$1.scanned-as-content"' _ {} \;
           docker run --rm --network none --read-only --cap-drop ALL \
             --security-opt no-new-privileges \
             -e GITLEAKS_CONFIG_TOML \
             -v "${RUNNER_TEMP}/source-scan:/scan:ro" \
-            "$GITLEAKS_IMAGE" dir --no-banner /scan > /dev/null 2>&1
+            "$GITLEAKS_IMAGE" dir --no-banner --ignore-gitleaks-allow /scan > /dev/null 2>&1
 
       # lychee runs from / so a lychee.toml in the repository cannot change its options.
       - name: Check local Markdown links and heading anchors
