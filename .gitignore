@@ -1,0 +1,47 @@
+# Local agent worktrees
+.worktrees/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+
+# Recorded sensor data and trained models stay out of Git by default
+data/
+models/
+*.wav
+*.npz
+*.pt
+*.ckpt
+
+# Firmware (nRF Connect SDK / Zephyr)
+build/
+build_*/
+twister-out*/
+
+# Xcode / Swift
+xcuserdata/
+DerivedData/
+*.xcuserstate
+.swiftpm/
+.build/
+
+# KiCad
+*-backups/
+*.kicad_prl
+fp-info-cache
+_autosave-*
+*.lck
