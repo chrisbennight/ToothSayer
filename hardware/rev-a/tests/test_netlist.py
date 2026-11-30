@@ -11,6 +11,14 @@ import unittest
 
 NETLIST = pathlib.Path(__file__).resolve().parents[1] / "kicad" / "toothsayer_rev_a.net"
 
+# Assembly instructions, as written by circuit.py into a part's "Assembly"
+# field. Blank means JLCPCB places the part from its own stock.
+BY_JLCPCB = ""
+SUPPLIED_BY_US = "JLCPCB, part supplied by us (buy from DigiKey)"
+NOT_FITTED = "Not fitted"
+BARE_PAD = "No part (bare pad)"
+ASSEMBLY_VALUES = (BY_JLCPCB, SUPPLIED_BY_US, NOT_FITTED, BARE_PAD)
+
 
 def parse_sexpr(text):
     """Parse a KiCad s-expression into nested lists of strings."""
@@ -247,9 +255,32 @@ class RevisionANetlistTest(unittest.TestCase):
 
     def test_assembled_parts_have_lcsc_numbers(self):
         for ref, comp in self.nl.components.items():
-            if ref.startswith(("TP", "BT", "J", "#")) or comp["value"] == "DNP":
+            if ref.startswith("#") or comp["fields"].get("Assembly") in (NOT_FITTED, BARE_PAD):
                 continue
             self.assertTrue(comp["fields"].get("LCSC", "").startswith("C"), "%s has no LCSC number" % ref)
+
+    # Every part says how it gets onto the board, and the instruction agrees
+    # with its LCSC number: the BOM is the assembler's only machine-readable
+    # source for which parts to skip and which we supply.
+    def test_every_part_has_an_assembly_instruction(self):
+        for ref, comp in self.nl.components.items():
+            if ref.startswith("#"):
+                continue
+            assembly = comp["fields"].get("Assembly", BY_JLCPCB)
+            self.assertIn(assembly, ASSEMBLY_VALUES, ref)
+            has_lcsc = comp["fields"].get("LCSC", "").startswith("C")
+            self.assertEqual(has_lcsc, assembly in (BY_JLCPCB, SUPPLIED_BY_US), ref)
+
+    def test_assembly_instructions_for_special_parts(self):
+        fields = {ref: comp["fields"].get("Assembly", BY_JLCPCB) for ref, comp in self.nl.components.items() if not ref.startswith("#")}
+        self.assertEqual(fields["U4"], SUPPLIED_BY_US)  # SDV01-003: no JLCPCB stock
+        self.assertEqual(fields["C9"], NOT_FITTED)  # antenna tuning, fitted only after measurement
+        self.assertEqual(fields["C10"], NOT_FITTED)
+        for ref, value in fields.items():
+            if ref.startswith(("TP", "BT", "J")):
+                self.assertEqual(value, BARE_PAD, ref)
+        self.assertEqual(sorted(r for r, v in fields.items() if v == SUPPLIED_BY_US), ["U4"])
+        self.assertEqual(sorted(r for r, v in fields.items() if v == NOT_FITTED), ["C10", "C9"])
 
     # The KiCad files are generated from circuit.py; this records which
     # version. Editing circuit.py without regenerating them fails here.
@@ -278,6 +309,7 @@ class RevisionANetlistTest(unittest.TestCase):
                 for ref in refs:
                     self.assertIn(ref, self.nl.components, "%s in BOM but not in netlist" % ref)
                     self.assertEqual(row["LCSC"], self.nl.components[ref]["fields"].get("LCSC", ""), ref)
+                    self.assertEqual(row["Assembly"], self.nl.components[ref]["fields"].get("Assembly", ""), ref)
                     seen.add(ref)
         physical = {ref for ref in self.nl.components if not ref.startswith("#")}  # "#" refs are ERC flags, not parts
         self.assertEqual(seen, physical, "BOM and netlist list different parts")
