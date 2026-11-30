@@ -50,10 +50,10 @@ Curves used (Samsung characteristic data sheets): CL05A105KA5NQNC (1 µF 25 V
 for CL10A106MA8NRNC (10 µF 25 V 0603, C1 and C2). A 25 V part keeps more
 than a 10 V part of the same size, so C1 is expected to keep well over 1 µF;
 confirm both at bring-up. On PMID, C5 keeps about 3.2 µF at 5 V typical, about
-2.9 µF at its −10 % tolerance, and about 2.5 µF at the 6.2 V over-voltage
-limit. Meeting 3 µF therefore relies on C2 keeping at least about 0.5 µF of its
-10 µF, which is very likely but unmeasured; measure PMID's capacitance at
-bring-up.
+2.9 µF at its −10 % tolerance, and about 2.5 µF typical (2.25 µF at tolerance)
+at the 6.2 V over-voltage limit. Meeting 3 µF there therefore relies on C2
+keeping at least about 0.75 µF of its 10 µF, which is very likely but
+unmeasured; measure PMID's capacitance at bring-up.
 
 Larger input capacitance on IN draws a larger current spike when the contacts
 touch the charging stand, which is a question for the stand's supply in #12.
@@ -85,7 +85,7 @@ LDO's stability.
 | U1 unused pins | left open | HJSIP manual 5.2: unused pins may float | Matches. |
 | R8, C9, C10 | 0 ohm link; two shunts not fitted | HJSIP manual 3.2.1, antenna matching | Matches; tuning is a bench task. |
 | C11 | 100 nF at the speech sensor | the SDV01-003 datasheet gives no value | Conventional choice; placement rule added. |
-| C12 | one 100 nF for Vdd and Vdd_IO | LIS2DUX12 figure 8 shows 100 nF at each of pins 9 and 10, and 10 µF at pin 9 | Deliberate deviation to save a part: pins 9 and 10 are adjacent and on the same net, so one capacitor at the pins serves both. The 10 µF bulk is on the rail (C6). Placement rule at pin 9. |
+| C12 | one 100 nF for Vdd and Vdd_IO | LIS2DUX12 figure 8 shows 100 nF at each of pins 9 and 10, and 10 µF at pin 9 | Deliberate deviation to save a part: pins 9 and 10 are adjacent and on the same net, so one capacitor at the pins serves both. There is no local 10 µF bulk capacitor at pin 9: the nearest bulk capacitance is C6, upstream of R7 near the charger. This is part of the deviation; revisit at layout and bring-up. Placement rule at pin 9. |
 | R5-R7 | 0 ohm measurement links | issue #13 | Matches. |
 
 ## Size review
@@ -127,6 +127,9 @@ These criteria are recorded with their sources but need a built board:
 - charging stops outside about 0-45 °C, measured by cooling and heating the
   thermistor;
 - the antenna is tuned with a NanoVNA in a mouth-like medium.
+
+Follow-ups on the programming-jig pads, a time limit for the contact decay, and
+the thermistor's position relative to the cell are in #60.
 
 Also for layout and the enclosure (#12, #14): the module's antenna at a board
 edge or corner with no copper or parts near or under it (HJSIP manual 5.2);
