@@ -8,9 +8,8 @@ and nothing here has been shown to be safe to wear.
 | File | What it is |
 |---|---|
 | `circuit.py` | The source of the schematic, written in [SKiDL](https://github.com/devbisme/skidl), a Python library that describes circuits as code. Edit this, not the generated files. |
-| `kicad/` | KiCad 10 project generated from `circuit.py` by the PCB service: schematic, netlist, starting board, and the project's own part library (`lcsc.*`). |
+| `kicad/` | KiCad 10 project generated from `circuit.py` by the PCB service: schematic, netlist, and the project's own part library (`lcsc.*`). |
 | `kicad/bom.csv` | Bill of materials exported from the schematic, with LCSC numbers. U4 (SDV01-003) has no JLCPCB stock: buy it (DigiKey) and supply it to JLCPCB. Pads (BT, J, TP) and C9/C10 are not assembled. |
-| `kicad/toothsayer_rev_a.pdf` | The schematic as a PDF, for reading without KiCad. |
 | `tests/test_netlist.py` | Checks the generated netlist for the connections the design depends on, such as the battery protection wiring and the processor's clock pins. |
 
 The 3D models (`kicad/lcsc.3dshapes/`, about 10 MB of STEP files) are not
@@ -18,8 +17,11 @@ committed; KiCad shows the parts without bodies until they are fetched again
 with the PCB service's `library.import_lcsc`. They matter only for 3D views
 and the enclosure fit, not for the schematic or its checks.
 
-The board layout in `kicad/` is only the starting board the generator makes;
-the outline and placement are worked out in issue #12 and a later layout change.
+No board file is committed yet. The generator's starting board only scatters
+the footprints; the outline and placement are worked out in issue #12 and a
+later layout change, which adds `toothsayer_rev_a.kicad_pcb`. To read the
+schematic without KiCad, export a PDF:
+`kicad-cli sch export pdf hardware/rev-a/kicad/toothsayer_rev_a.kicad_sch`.
 
 ## Parts
 
