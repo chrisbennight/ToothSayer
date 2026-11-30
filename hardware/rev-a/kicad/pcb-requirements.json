@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "summary": "ToothSayer board revision A: nRF54L15 module, PDM vibration sensor, accelerometer, BQ25157 charger and LDO rail, LPB1010 low-side cell protection, 1040-size Li-ion cell. Issue chrisbennight/ToothSayer#13.",
+  "board": {
+    "layers": 4,
+    "fab_tier": "jlcpcb-4l-1oz"
+  },
+  "rails": [
+    {
+      "net": "VRAIL",
+      "nominal_v": 3.0,
+      "min_v": 1.74,
+      "max_v": 3.1
+    },
+    {
+      "net": "VDD_NRF",
+      "nominal_v": 3.0,
+      "min_v": 1.74,
+      "max_v": 3.1
+    },
+    {
+      "net": "VDD_MIC",
+      "nominal_v": 3.0,
+      "min_v": 1.74,
+      "max_v": 3.1
+    },
+    {
+      "net": "VDD_ACC",
+      "nominal_v": 3.0,
+      "min_v": 1.74,
+      "max_v": 3.1
+    },
+    {
+      "net": "VCELL",
+      "nominal_v": 3.7,
+      "min_v": 2.8,
+      "max_v": 4.32
+    },
+    {
+      "net": "PMID",
+      "nominal_v": 5.0,
+      "min_v": 2.8,
+      "max_v": 6.2
+    },
+    {
+      "net": "VIN",
+      "nominal_v": 5.0,
+      "min_v": 0.0,
+      "max_v": 6.2
+    }
+  ],
+  "notes": "Rail limits: VRAIL is the BQ25157 LS/LDO output, on at 1.8 V by default and raised by firmware to about 3.0 V; firmware must never exceed 3.1 V (SDV01-003 absolute maximum 3.6 V). VCELL max 4.32 V is the LPB1010HQVF worst-case over-charge trip (4.315 V at -20..65 C); charger set to 4.15 V. PMID passes VIN through on the BQ25157 (up to 6.2 V OVP). Lessons: a net named VBAT made schematic.build split the net on every seed; renamed VCELL. LPB1010 exposed pad (5) must go to cell negative (CELL_N), not board ground. KiCad has no TestPoint_Pad_D0.8mm footprint."
+}

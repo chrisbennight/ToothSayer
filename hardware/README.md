@@ -1,6 +1,8 @@
 # Hardware
 
-Circuit board and mouthpiece designs. Not started yet.
+Circuit board and mouthpiece designs.
+
+- [Board revision A](rev-a/README.md): schematic, generated from circuit code. Not built or tested yet.
 
 Planned:
 

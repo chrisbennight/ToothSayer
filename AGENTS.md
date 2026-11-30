@@ -45,6 +45,11 @@ arrives. Every behavior change needs a test that fails when the change is
 reverted. Tests use fakes and recorded fixtures and never require a person to
 wear hardware.
 
+Hardware: when `hardware/rev-a/` changes, also run the steps of the `hardware`
+job in `.github/workflows/ci.yml` (netlist tests and KiCad's electrical rules
+check) and read a zero exit status for each; the commands are in
+[hardware/rev-a/README.md](hardware/rev-a/README.md#checks).
+
 After moving or renaming anything, search Markdown and comments for stale
 references. Link to files and headings, never line numbers.
 
