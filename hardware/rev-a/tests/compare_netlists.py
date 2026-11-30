@@ -7,6 +7,8 @@ produced by KiCad from the drawn schematic. Matching connections show that
 the committed schematic still draws the circuit the tests check. Net names
 and ERC-only symbols (references starting with "#") are ignored; each net is
 compared as its set of (reference, pin) pairs, and pins on no net are skipped.
+Each part's footprint, value and LCSC number must also match, so a part
+changed only in the drawing (such as a reverted footprint) is caught.
 """
 
 import pathlib
@@ -26,17 +28,35 @@ def connections(path):
     return groups
 
 
+def parts(path):
+    netlist = Netlist(pathlib.Path(path))
+    return {
+        ref: (comp["footprint"], comp["value"], comp["fields"].get("LCSC", ""))
+        for ref, comp in netlist.components.items()
+        if not ref.startswith("#")
+    }
+
+
 def main(argv):
     if len(argv) != 3:
         print(__doc__.strip().splitlines()[2], file=sys.stderr)
         return 2
     committed, exported = connections(argv[1]), connections(argv[2])
-    if committed == exported:
-        print("netlists match: %d connected nets" % len(committed))
-        return 0
+    committed_parts, exported_parts = parts(argv[1]), parts(argv[2])
+    ok = True
     for label, extra in (("only in %s" % argv[1], committed - exported), ("only in %s" % argv[2], exported - committed)):
         for group in sorted(extra, key=sorted):
+            ok = False
             print("%s: %s" % (label, ", ".join("%s.%s" % p for p in sorted(group))))
+    for ref in sorted(set(committed_parts) | set(exported_parts)):
+        a, b = committed_parts.get(ref), exported_parts.get(ref)
+        if a != b:
+            ok = False
+            print("%s differs: %s has %s; %s has %s" % (ref, argv[1], a, argv[2], b))
+    if ok:
+        print("netlists match: %d connected nets, %d parts with the same footprint, value and LCSC number"
+              % (len(committed), len(committed_parts)))
+        return 0
     return 1
 
 

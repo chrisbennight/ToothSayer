@@ -31,8 +31,11 @@ def pads(library, name):
         w, h = float(size.group(1)), float(size.group(2))
         polygon = None
         if shape == "custom":
-            pts = re.findall(r"\(xy ([-\d.]+) ([-\d.]+)\)", body)
-            polygon = [(x + float(a), y + float(b)) for a, b in pts]
+            # KiCad rotates a pad's primitives with the pad (counterclockwise on
+            # screen, y down), so apply the rotation before measuring.
+            c, s = math.cos(math.radians(rot)), math.sin(math.radians(rot))
+            pts = [(float(a), float(b)) for a, b in re.findall(r"\(xy ([-\d.]+) ([-\d.]+)\)", body)]
+            polygon = [(x + a * c + b * s, y - a * s + b * c) for a, b in pts]
         elif rot % 180 == 90:
             w, h = h, w
         result[number] = (shape, x, y, w, h, rot, polygon)
@@ -86,8 +89,12 @@ class FootprintTest(unittest.TestCase):
         for pad in p.values():
             self.assertEqual(pad[0], "circle")
             self.assertSize(pad, 0.23, 0.23)
-        self.assertAlmostEqual(abs(p["A1"][X] - p["B1"][X]), 0.4, places=3)
-        self.assertAlmostEqual(abs(p["A1"][Y] - p["A2"][Y]), 0.4, places=3)
+        # Every ball on its own grid position: letters A-E along x, numbers 1-4 along y.
+        for col, letter in enumerate("ABCDE"):
+            for row in range(1, 5):
+                pad = p["%s%d" % (letter, row)]
+                self.assertAlmostEqual(pad[X], -0.8 + 0.4 * col, places=3, msg=letter + str(row))
+                self.assertAlmostEqual(pad[Y], 0.6 - 0.4 * (row - 1), places=3, msg=letter + str(row))
 
     # H7VL10B datasheet Rev 2.0 p3, suggested pad layout: J 0.50-0.60, M 0.55-0.65, K (gap) 0.25-0.35.
     def test_surge_diode_lands(self):
@@ -123,6 +130,8 @@ class FootprintTest(unittest.TestCase):
     # Lowpower LPB1010HQVF datasheet Rev 1.2 p9, recommended land pattern.
     def test_protection_chip_lands(self):
         p = pads("toothsayer.pretty", "LPB1010HQVF_TDFN-4_1x1")
+        for n in "1234":
+            self.assertEqual(p[n][5], 0, "U3 pad %s must not be rotated" % n)
         xs = {n: [q[0] for q in p[n][6]] for n in "1234"}
         ys = {n: [q[1] for q in p[n][6]] for n in "1234"}
         for n in "1234":
@@ -166,6 +175,48 @@ class FootprintTest(unittest.TestCase):
         self.assertTrue(close)
         for a, b in close:
             self.assertEqual(nl.net_of("U1", a), nl.net_of("U1", b), "U1 pads %s and %s" % (a, b))
+
+    # Each courtyard must enclose the datasheet body and all copper, so
+    # placement checks keep neighbours off the solder lands.
+    BODY = {  # maximum package outline from each datasheet (x, y)
+        "BQ25157_DSBGA-20_YFP0020": (2.045, 1.645),
+        "H7VL10B_DFN1006-2L": (1.05, 0.65),
+        "LIS2DUX12_LGA-12_2x2": (2.1, 2.1),
+        "SDV01-003_LGA-6": (2.75, 3.6),
+        "LPB1010HQVF_TDFN-4_1x1": (1.05, 1.05),
+        "NCP15_0402_Murata": (1.05, 0.55),
+    }
+
+    def test_courtyards_enclose_body_and_copper(self):
+        for name, (bw, bh) in self.BODY.items():
+            text = (KICAD / "toothsayer.pretty" / (name + ".kicad_mod")).read_text(encoding="utf-8")
+            rects = re.findall(r"\(fp_rect\s*\(start ([-\d.]+) ([-\d.]+)\)\s*\(end ([-\d.]+) ([-\d.]+)\).*?\(layer \"F.CrtYd\"\)", text, re.S)
+            self.assertEqual(len(rects), 1, name)
+            x0, y0, x1, y1 = (float(v) for v in rects[0])
+            points = [(-bw / 2, -bh / 2), (bw / 2, bh / 2)]
+            for pad in pads("toothsayer.pretty", name).values():
+                points += outline(pad)
+            for px, py in points:
+                self.assertTrue(x0 <= px <= x1 and y0 <= py <= y1, "%s: (%.3f, %.3f) outside courtyard" % (name, px, py))
+
+    # The committed footprints are exactly what make_footprints.py produces from
+    # the imports, so every pad value traces to its cited source in that script.
+    def test_footprints_are_regenerated_exactly(self):
+        import importlib.util
+        import tempfile
+
+        spec = importlib.util.spec_from_file_location("make_footprints", KICAD.parent / "make_footprints.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        with tempfile.TemporaryDirectory() as tmp:
+            out = pathlib.Path(tmp)
+            module.make(KICAD, out)
+            made = sorted(q.name for q in out.iterdir())
+            committed = sorted(q.name for q in (KICAD / "toothsayer.pretty").iterdir())
+            self.assertEqual(made, committed)
+            for name in made:
+                self.assertEqual((out / name).read_text(encoding="utf-8"),
+                                 (KICAD / "toothsayer.pretty" / name).read_text(encoding="utf-8"), name)
 
     # The schematic must use the corrected footprints.
     def test_parts_use_corrected_footprints(self):
