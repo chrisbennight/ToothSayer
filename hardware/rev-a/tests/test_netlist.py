@@ -173,6 +173,23 @@ class RevisionANetlistTest(unittest.TestCase):
         self.assertOnNet("CHG_LP_N", "U1", 32)  # P1.14
         self.assertOnNet("CHG_PG_N", "U1", 36)  # P1.09
 
+    # Charger capacitors are sized for the capacitance they keep at their
+    # working DC voltage (Samsung DC-bias curves; see circuit.py), not their
+    # nominal value: the BQ25157 pin table asks for at least 1 uF on IN,
+    # BAT and VINLS, at least 3 uF on PMID and 2.2 uF on LS/LDO after
+    # derating.
+    def test_charger_capacitors_are_sized_for_dc_bias(self):
+        chosen = {
+            "C1": ("VIN", "C96446"),     # 10 uF 25 V 0603
+            "C2": ("PMID", "C96446"),    # 10 uF 25 V 0603
+            "C3": ("VCELL", "C23733"),   # 4.7 uF 10 V 0402
+            "C5": ("PMID", "C19702"),    # 10 uF 10 V 0603
+            "C6": ("VRAIL", "C19702"),   # 10 uF 10 V 0603
+        }
+        for ref, (net, lcsc) in chosen.items():
+            self.assertEqual({self.nl.net_of(ref, 1), self.nl.net_of(ref, 2)}, {net, "GND"}, ref)
+            self.assertEqual(self.nl.components[ref]["fields"].get("LCSC"), lcsc, ref)
+
     def test_charging_contacts_and_surge_diode(self):
         self.assertOnNet("VIN", "J1", 1)
         self.assertOnNet("GND", "J2", 1)
@@ -293,7 +310,7 @@ class RevisionANetlistTest(unittest.TestCase):
             self.assertEqual(value == BARE_PAD, ref.startswith(BARE_PAD_PREFIXES), ref)
         # Every pad the design needs is present: charging contacts, cell pads,
         # bench-supply wire pads, programming pads and test points.
-        expected_pads = ["BT1", "BT2", "J1", "J2"] + ["TP%d" % n for n in range(1, 12)]
+        expected_pads = ["BT1", "BT2", "J1", "J2"] + ["TP%d" % n for n in range(1, 11)]
         self.assertEqual(sorted(r for r, v in fields.items() if v == BARE_PAD), sorted(expected_pads))
         self.assertEqual(sorted(r for r, v in fields.items() if v == SUPPLIED_BY_US), ["U4"])
         self.assertEqual(sorted(r for r, v in fields.items() if v == NOT_FITTED), ["C10", "C9"])
@@ -325,7 +342,7 @@ class RevisionANetlistTest(unittest.TestCase):
             "bluetooth_module1": ["C10", "C8", "C9", "R10", "R8", "R9", "U1"],
             "speech_sensor1": ["C11", "U4"],
             "motion_sensor1": ["C12", "U5"],
-            "test_pads1": ["TP%d" % n for n in range(3, 12)],
+            "test_pads1": ["TP%d" % n for n in range(3, 11)],
         }
         drawn = {}
         for ref, comp in self.nl.components.items():

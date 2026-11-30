@@ -328,12 +328,12 @@
       (uuid 61d7a18e-1e5f-565a-a64b-b19d8696d239))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/d752b529-ab34-5d9d-8f86-a07af146ad17"
+        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/d752b529-ab34-5d9d-8f86-a07af146ad17"
           (reference "D1")
           (unit 1)))))
   (symbol
     (lib_id "Connector:TestPoint")
-    (at 144.78 106.68 0)
+    (at 137.16 106.68 0)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -342,37 +342,37 @@
     (fields_autoplaced yes)
     (uuid 8f07d8c1-8221-51b1-b865-7df91df7016b)
     (property "Reference" "J1"
-      (at 144.78 104.14 0)
+      (at 137.16 104.14 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Value" "CHG+"
-      (at 144.78 109.22000000000001 0)
+      (at 137.16 109.22000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-      (at 144.78 106.68 0)
+      (at 137.16 106.68 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "~"
-      (at 144.78 106.68 0)
+      (at 137.16 106.68 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" "test point"
-      (at 144.78 106.68 0)
+      (at 137.16 106.68 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Assembly" "No part (bare pad)"
-      (at 144.78 111.76 0)
+      (at 137.16 111.76 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -381,12 +381,12 @@
       (uuid fa231a05-2c1b-58e7-80ce-9af7d48206fe))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/d752b529-ab34-5d9d-8f86-a07af146ad17"
+        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/d752b529-ab34-5d9d-8f86-a07af146ad17"
           (reference "J1")
           (unit 1)))))
   (symbol
     (lib_id "Connector:TestPoint")
-    (at 137.16 101.6 0)
+    (at 144.78 101.6 0)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -395,37 +395,37 @@
     (fields_autoplaced yes)
     (uuid 71721080-9af1-5aff-88be-5bdca9ef95a4)
     (property "Reference" "J2"
-      (at 137.16 99.05999999999999 0)
+      (at 144.78 99.05999999999999 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Value" "CHG-"
-      (at 137.16 104.14 0)
+      (at 144.78 104.14 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Footprint" "TestPoint:TestPoint_Pad_2.0x2.0mm"
-      (at 137.16 101.6 0)
+      (at 144.78 101.6 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "~"
-      (at 137.16 101.6 0)
+      (at 144.78 101.6 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" "test point"
-      (at 137.16 101.6 0)
+      (at 144.78 101.6 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Assembly" "No part (bare pad)"
-      (at 137.16 106.67999999999999 0)
+      (at 144.78 106.67999999999999 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -434,7 +434,7 @@
       (uuid ed77f40b-70b9-5b77-af70-fcc9f7ca36b4))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/d752b529-ab34-5d9d-8f86-a07af146ad17"
+        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/d752b529-ab34-5d9d-8f86-a07af146ad17"
           (reference "J2")
           (unit 1)))))
   (global_label "VIN"
@@ -444,7 +444,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid 364a9d26-720e-593a-9ded-1ba57e46ff51))
+    (uuid 428e50d5-5002-549d-bf40-7bb90d1b5447))
   (symbol
     (lib_id "power:GND")
     (at 160.02 109.22 90.0)
@@ -482,54 +482,54 @@
       (uuid 2109ce0c-db08-5efb-98f0-95d829abbc2a))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/d752b529-ab34-5d9d-8f86-a07af146ad17"
+        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/d752b529-ab34-5d9d-8f86-a07af146ad17"
           (reference "#PWR029")
           (unit 1)))))
   (global_label "VIN"
     (shape bidirectional)
-    (at 144.78 106.68 270)
+    (at 137.16 106.68 270)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid d3dbdb09-6335-5d9a-9142-cf3aa3a2c97d))
+    (uuid 72a9f655-e5f3-5138-ac6a-630ee3b30b4e))
   (symbol
     (lib_id "power:GND")
-    (at 137.16 101.6 0.0)
+    (at 144.78 101.6 0.0)
     (unit 1)
     (exclude_from_sim yes)
     (in_bom no)
     (on_board yes)
     (dnp no)
     (fields_autoplaced yes)
-    (uuid d89a5e7e-0d99-5204-b443-f68efb000159)
+    (uuid f13fb67f-c0fb-5960-9ced-be36b931605b)
     (property "Reference" "#PWR030"
-      (at 137.16 100.33 0)
+      (at 144.78 100.33 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Value" "GND"
-      (at 137.16 97.78999999999999 0)
+      (at 144.78 97.78999999999999 0)
       (effects
         (font
           (size 1.27 1.27))))
     (property "Footprint" ""
-      (at 137.16 101.6 0)
+      (at 144.78 101.6 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" ""
-      (at 137.16 101.6 0)
+      (at 144.78 101.6 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid e4f4eb6b-9173-53f4-8bdc-157f4bcab51c))
+      (uuid 886dc291-274d-5724-b090-4a9b2c86c9b5))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/d752b529-ab34-5d9d-8f86-a07af146ad17"
+        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/d752b529-ab34-5d9d-8f86-a07af146ad17"
           (reference "#PWR030")
           (unit 1))))))

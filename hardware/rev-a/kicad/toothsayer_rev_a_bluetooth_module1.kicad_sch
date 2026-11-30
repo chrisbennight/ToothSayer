@@ -821,18 +821,18 @@
       (embedded_fonts no)))
   (global_label "RF_OUT"
   	(shape bidirectional)
-  	(at 193.04 119.38 180)
+  	(at 193.04 118.11 180)
   	(effects
   		(font
   			(size 1.27 1.27)
   		)
   		(justify right)
   	)
-  	(uuid "5b8b9332-e6fc-47c6-8664-b1d7efeed57d")
+  	(uuid "f21aa4d1-91db-4770-baee-98bc10aecb11")
   )
   (symbol
     (lib_id "Device:C")
-    (at 196.85 116.84 90)
+    (at 196.85 115.57 90)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -841,37 +841,37 @@
     (fields_autoplaced yes)
     (uuid 893b08a7-e54e-5abe-b474-5a7e1c47bf42)
     (property "Reference" "C10"
-      (at 196.85 114.3 90)
+      (at 196.85 113.02999999999999 90)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Value" "DNP"
-      (at 196.85 119.38000000000001 90)
+      (at 196.85 118.11 90)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-      (at 196.85 116.84 90)
+      (at 196.85 115.57 90)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "~"
-      (at 196.85 116.84 90)
+      (at 196.85 115.57 90)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" "Unpolarized capacitor"
-      (at 196.85 116.84 90)
+      (at 196.85 115.57 90)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Assembly" "Not fitted"
-      (at 196.85 121.92 90)
+      (at 196.85 120.64999999999999 90)
       (effects
         (font
           (size 1.27 1.27))
@@ -882,12 +882,12 @@
       (uuid 63b6b744-30bc-55d6-996b-13550ec8751b))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
+        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
           (reference "C10")
           (unit 1)))))
   (symbol
     (lib_id "Device:C")
-    (at 196.85 71.12 90)
+    (at 196.85 69.85 90)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -896,37 +896,37 @@
     (fields_autoplaced yes)
     (uuid 8a1bd5aa-848d-50f4-a1cb-accb8f6d91fa)
     (property "Reference" "C8"
-      (at 196.85 68.58 90)
+      (at 196.85 67.30999999999999 90)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Value" "1uF"
-      (at 196.85 73.66000000000001 90)
+      (at 196.85 72.39 90)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-      (at 196.85 71.12 90)
+      (at 196.85 69.85 90)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "~"
-      (at 196.85 71.12 90)
+      (at 196.85 69.85 90)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" "Unpolarized capacitor"
-      (at 196.85 71.12 90)
+      (at 196.85 69.85 90)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "LCSC" "C52923"
-      (at 196.85 76.2 90)
+      (at 196.85 74.92999999999999 90)
       (effects
         (font
           (size 1.27 1.27))
@@ -937,12 +937,12 @@
       (uuid f6271801-47fc-5ef3-899c-b7737cb572d2))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
+        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
           (reference "C8")
           (unit 1)))))
   (symbol
     (lib_id "Device:C")
-    (at 196.85 119.38 90)
+    (at 196.85 118.11 90)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -951,37 +951,37 @@
     (fields_autoplaced yes)
     (uuid c39367be-ddb3-5f9c-90f6-c6b37a6a76ec)
     (property "Reference" "C9"
-      (at 196.85 116.83999999999999 90)
+      (at 196.85 115.57 90)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Value" "DNP"
-      (at 196.85 121.92 90)
+      (at 196.85 120.65 90)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-      (at 196.85 119.38 90)
+      (at 196.85 118.11 90)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "~"
-      (at 196.85 119.38 90)
+      (at 196.85 118.11 90)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" "Unpolarized capacitor"
-      (at 196.85 119.38 90)
+      (at 196.85 118.11 90)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Assembly" "Not fitted"
-      (at 196.85 124.46 90)
+      (at 196.85 123.19 90)
       (effects
         (font
           (size 1.27 1.27))
@@ -992,12 +992,12 @@
       (uuid a8a3e470-5ace-5038-b00f-b3bd177a1b7b))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
+        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
           (reference "C9")
           (unit 1)))))
   (symbol
     (lib_id "Device:R")
-    (at 97.79 114.3 90)
+    (at 97.79 113.03 90)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -1006,37 +1006,37 @@
     (fields_autoplaced yes)
     (uuid 0ee292dc-1ee6-5aaf-b4a4-c40edb412457)
     (property "Reference" "R10"
-      (at 97.79 111.75999999999999 90)
+      (at 97.79 110.49 90)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Value" "4.7k"
-      (at 97.79 116.84 90)
+      (at 97.79 115.57000000000001 90)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-      (at 97.79 114.3 90)
+      (at 97.79 113.03 90)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "~"
-      (at 97.79 114.3 90)
+      (at 97.79 113.03 90)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" "Resistor"
-      (at 97.79 114.3 90)
+      (at 97.79 113.03 90)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "LCSC" "C25900"
-      (at 97.79 119.38 90)
+      (at 97.79 118.11 90)
       (effects
         (font
           (size 1.27 1.27))
@@ -1047,12 +1047,12 @@
       (uuid dae7b404-15eb-505d-85b0-71d2e4c29fe9))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
+        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
           (reference "R10")
           (unit 1)))))
   (symbol
     (lib_id "Device:R")
-    (at 189.23 119.38 270)
+    (at 189.23 118.11 270)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -1061,37 +1061,37 @@
     (fields_autoplaced yes)
     (uuid 2363f9aa-2be5-5cdd-8692-d04862b98c4c)
     (property "Reference" "R8"
-      (at 189.23 116.83999999999999 270)
+      (at 189.23 115.57 270)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Value" "0R"
-      (at 189.23 121.92 270)
+      (at 189.23 120.65 270)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-      (at 189.23 119.38 270)
+      (at 189.23 118.11 270)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "~"
-      (at 189.23 119.38 270)
+      (at 189.23 118.11 270)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" "Resistor"
-      (at 189.23 119.38 270)
+      (at 189.23 118.11 270)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "LCSC" "C17168"
-      (at 189.23 124.46 270)
+      (at 189.23 123.19 270)
       (effects
         (font
           (size 1.27 1.27))
@@ -1102,12 +1102,12 @@
       (uuid 1c7d997c-9eb1-57bc-82c1-c763c9fb6528))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
+        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
           (reference "R8")
           (unit 1)))))
   (symbol
     (lib_id "Device:R")
-    (at 97.79 106.68 90)
+    (at 97.79 105.41 90)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -1116,37 +1116,37 @@
     (fields_autoplaced yes)
     (uuid bbf5d1e2-599d-541c-92a6-2ae74e565c81)
     (property "Reference" "R9"
-      (at 97.79 104.14 90)
+      (at 97.79 102.86999999999999 90)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Value" "4.7k"
-      (at 97.79 109.22000000000001 90)
+      (at 97.79 107.95 90)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-      (at 97.79 106.68 90)
+      (at 97.79 105.41 90)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "~"
-      (at 97.79 106.68 90)
+      (at 97.79 105.41 90)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" "Resistor"
-      (at 97.79 106.68 90)
+      (at 97.79 105.41 90)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "LCSC" "C25900"
-      (at 97.79 111.76 90)
+      (at 97.79 110.49 90)
       (effects
         (font
           (size 1.27 1.27))
@@ -1157,12 +1157,12 @@
       (uuid 9a7e7e57-560a-5512-9858-ae195eb06fef))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
+        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
           (reference "R9")
           (unit 1)))))
   (symbol
     (lib_id "lcsc:HJ-N54_SIP-L15")
-    (at 147.32 92.71 0)
+    (at 147.32 91.44 0)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -1171,37 +1171,37 @@
     (fields_autoplaced yes)
     (uuid bbfaa226-7bd2-567f-b8cd-e552e6586fbc)
     (property "Reference" "U1"
-      (at 147.32 90.16999999999999 0)
+      (at 147.32 88.89999999999999 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Value" "HJ-N54L_SIP"
-      (at 147.32 95.25 0)
+      (at 147.32 93.98 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Footprint" "lcsc:COMM-SMD_L4.5-W4.5-P0.55-S0.55-TR_HJ-N54_SIP-L15"
-      (at 147.32 92.71 0)
+      (at 147.32 91.44 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "https://www.lcsc.com/datasheet/C54021748.pdf"
-      (at 147.32 92.71 0)
+      (at 147.32 91.44 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" ""
-      (at 147.32 92.71 0)
+      (at 147.32 91.44 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "LCSC" "C54021748"
-      (at 147.32 97.78999999999999 0)
+      (at 147.32 96.52 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1298,515 +1298,515 @@
       (uuid 66bc1712-4a45-52ad-a8ec-a77af145841d))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
+        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
           (reference "U1")
           (unit 1)))))
   (global_label "ANT_IN"
     (shape bidirectional)
-    (at 193.04 116.84 180)
+    (at 193.04 115.57 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid 05a6d05e-60c5-5263-90ff-6d46434d8068))
+    (uuid 492641b1-f2b6-574b-b92e-e36b5937e2d1))
   (symbol
     (lib_id "power:GND")
-    (at 200.66 116.84 90.0)
+    (at 200.66 115.57 90.0)
     (unit 1)
     (exclude_from_sim yes)
     (in_bom no)
     (on_board yes)
     (dnp no)
     (fields_autoplaced yes)
-    (uuid 14699ffb-5584-5f05-8c06-5ffb6cd800b9)
+    (uuid 10761dec-4087-5926-8bf1-a3860be6aeff)
     (property "Reference" "#PWR013"
-      (at 200.66 115.57000000000001 0)
+      (at 200.66 114.3 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Value" "GND"
-      (at 200.66 113.03 0)
+      (at 200.66 111.75999999999999 0)
       (effects
         (font
           (size 1.27 1.27))))
     (property "Footprint" ""
-      (at 200.66 116.84 0)
+      (at 200.66 115.57 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" ""
-      (at 200.66 116.84 0)
+      (at 200.66 115.57 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid 296194ed-fefe-5fbc-a989-8e32c69c835c))
+      (uuid 6b61d96d-b520-578f-ba0e-657768185350))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
+        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
           (reference "#PWR013")
           (unit 1)))))
   (global_label "VDD_NRF"
     (shape bidirectional)
-    (at 193.04 71.12 180)
+    (at 193.04 69.85 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid 4e68916e-3229-5edd-a966-91b9dbf118eb))
+    (uuid 9ded130c-0574-5733-bfaa-fc04432995d8))
   (symbol
     (lib_id "power:GND")
-    (at 200.66 71.12 90.0)
+    (at 200.66 69.85 90.0)
     (unit 1)
     (exclude_from_sim yes)
     (in_bom no)
     (on_board yes)
     (dnp no)
     (fields_autoplaced yes)
-    (uuid 680bda48-b9af-58d7-9ffa-d586317f53b3)
+    (uuid 959460ec-78d1-5558-90c6-07d930c9b341)
     (property "Reference" "#PWR014"
-      (at 200.66 69.85000000000001 0)
+      (at 200.66 68.58 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Value" "GND"
-      (at 200.66 67.31 0)
+      (at 200.66 66.03999999999999 0)
       (effects
         (font
           (size 1.27 1.27))))
     (property "Footprint" ""
-      (at 200.66 71.12 0)
+      (at 200.66 69.85 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" ""
-      (at 200.66 71.12 0)
+      (at 200.66 69.85 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid fd9ce429-d9ed-597e-b9d0-885018577566))
+      (uuid 299b9c13-a01b-54ea-b735-629c98f6a192))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
+        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
           (reference "#PWR014")
           (unit 1)))))
   (symbol
     (lib_id "power:GND")
-    (at 200.66 119.38 90.0)
+    (at 200.66 118.11 90.0)
     (unit 1)
     (exclude_from_sim yes)
     (in_bom no)
     (on_board yes)
     (dnp no)
     (fields_autoplaced yes)
-    (uuid b6fa24d8-0f30-571e-8faf-1984f0639dea)
+    (uuid 82c073cd-573c-5b05-9dbe-c66e16188f03)
     (property "Reference" "#PWR015"
+      (at 200.66 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 200.66 114.3 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
       (at 200.66 118.11 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Value" "GND"
-      (at 200.66 115.57 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Footprint" ""
-      (at 200.66 119.38 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
     (property "Datasheet" ""
-      (at 200.66 119.38 0)
+      (at 200.66 118.11 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid 06feaab5-55ba-5ef8-bcc9-0b39fe54b871))
+      (uuid 3f064c25-b7a7-5af2-a5f3-07242cf7b2ef))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
+        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
           (reference "#PWR015")
           (unit 1)))))
   (global_label "VRAIL"
     (shape bidirectional)
-    (at 93.98 114.3 180)
+    (at 93.98 113.03 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid 43c157f1-496a-5b2d-ba69-207aa0a855ed))
+    (uuid 258412e1-d889-5d31-a117-6817d4afb4fd))
   (global_label "I2C_SDA"
     (shape bidirectional)
-    (at 101.6 114.3 0)
+    (at 101.6 113.03 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid 39554091-858a-56b5-bfb4-23709cdf29e3))
+    (uuid 83f2e5b4-d409-5b5a-8773-7cddbbdc94d9))
   (global_label "ANT_IN"
     (shape bidirectional)
-    (at 185.42 119.38 180)
+    (at 185.42 118.11 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid c634b9cc-8004-51c3-a9c9-61f3a26c0933))
+    (uuid 875366ba-757a-5dbe-bf67-3ba36ed03ba7))
   (global_label "VRAIL"
     (shape bidirectional)
-    (at 93.98 106.68 180)
+    (at 93.98 105.41 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid 2b64ecfe-20a3-597d-8de2-27cdf0a133c9))
+    (uuid ad8cbb2e-0d5e-5310-9e15-bb267502e09a))
   (global_label "I2C_SCL"
     (shape bidirectional)
-    (at 101.6 106.68 0)
+    (at 101.6 105.41 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid 40597bcf-d8e0-5dc4-b7f9-097feec7db11))
+    (uuid 95a7bc6f-b106-5aee-8163-fd5cb6172e0a))
   (global_label "SWDIO"
     (shape bidirectional)
-    (at 101.6 73.66 180)
+    (at 101.6 72.39 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid c884530b-eaef-5f28-b679-5c1985738613))
+    (uuid 4f87c7ac-7bde-5a84-b9aa-c79a8f7991ba))
   (global_label "ACC_INT2"
     (shape bidirectional)
-    (at 101.6 86.36 180)
+    (at 101.6 85.09 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid 3ced4d43-8be2-5b44-9f82-f9ea1d2f3bb0))
+    (uuid 0bc7281a-2afb-5709-9415-31f4da22aaf7))
   (global_label "ACC_INT1"
     (shape bidirectional)
-    (at 101.6 91.44 180)
+    (at 101.6 90.17 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid 2bc9598a-6b1c-5792-86cb-4987841bbbb6))
+    (uuid 95be2331-224e-55c1-b33c-82bb9dfccb7d))
   (global_label "CHG_INT_N"
     (shape bidirectional)
-    (at 101.6 96.52 180)
+    (at 101.6 95.25 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid 7c898594-f5ea-5640-9432-9b9837abd15f))
+    (uuid 8f2def33-1641-51bc-b3a9-ea51634db689))
   (global_label "PDM_DATA"
     (shape bidirectional)
-    (at 101.6 104.14 180)
+    (at 101.6 102.87 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid b1f00f08-bf24-50e4-b3c7-554c88026b5d))
+    (uuid 38248191-73b3-51da-aab2-cdcbfd3b115f))
   (global_label "PDM_CLK"
     (shape bidirectional)
-    (at 101.6 111.76 180)
+    (at 101.6 110.49 180)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid 2ee3c865-396b-5c16-a36d-849e4aa307c9))
+    (uuid 227eb646-f99d-5800-83c1-b6a4e4f13bca))
   (symbol
     (lib_id "power:GND")
-    (at 101.6 116.84 270.0)
+    (at 101.6 115.57 270.0)
     (unit 1)
     (exclude_from_sim yes)
     (in_bom no)
     (on_board yes)
     (dnp no)
     (fields_autoplaced yes)
-    (uuid fa0f620b-71f6-5700-bc70-9da80c996c72)
+    (uuid 42a3b25c-b5a2-5269-80b7-62517af98fe3)
     (property "Reference" "#PWR016"
-      (at 101.6 115.57000000000001 0)
+      (at 101.6 114.3 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Value" "GND"
-      (at 101.6 113.03 0)
+      (at 101.6 111.75999999999999 0)
       (effects
         (font
           (size 1.27 1.27))))
     (property "Footprint" ""
-      (at 101.6 116.84 0)
+      (at 101.6 115.57 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" ""
-      (at 101.6 116.84 0)
+      (at 101.6 115.57 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid 24a808c1-1a2b-5aac-8d40-3d9e15c860cd))
+      (uuid d3519aa8-88bf-58a6-928d-48bda4c81351))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
+        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
           (reference "#PWR016")
           (unit 1)))))
   (symbol
     (lib_id "power:GND")
-    (at 193.04 121.92 90.0)
+    (at 193.04 120.65 90.0)
     (unit 1)
     (exclude_from_sim yes)
     (in_bom no)
     (on_board yes)
     (dnp no)
     (fields_autoplaced yes)
-    (uuid cc05c11a-07b5-5a15-b616-5021c969770c)
+    (uuid bf1ca921-4b73-5cc9-af8b-bb726b3ae209)
     (property "Reference" "#PWR017"
+      (at 193.04 119.38000000000001 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 193.04 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
       (at 193.04 120.65 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Value" "GND"
-      (at 193.04 118.11 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Footprint" ""
-      (at 193.04 121.92 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
     (property "Datasheet" ""
-      (at 193.04 121.92 0)
+      (at 193.04 120.65 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid 9345dbe3-331a-5e44-befb-c989db14db87))
+      (uuid 71f5559c-eeba-5fc6-ab0d-95dfe348dd27))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
+        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
           (reference "#PWR017")
           (unit 1)))))
   (symbol
     (lib_id "power:GND")
-    (at 193.04 114.3 90.0)
+    (at 193.04 113.03 90.0)
     (unit 1)
     (exclude_from_sim yes)
     (in_bom no)
     (on_board yes)
     (dnp no)
     (fields_autoplaced yes)
-    (uuid c6de144a-f0ee-5ae0-8687-c97ec5832632)
+    (uuid 125831f5-707f-5c37-b801-76ace6c416bb)
     (property "Reference" "#PWR018"
+      (at 193.04 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 193.04 109.22 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
       (at 193.04 113.03 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Value" "GND"
-      (at 193.04 110.49 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Footprint" ""
-      (at 193.04 114.3 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
     (property "Datasheet" ""
-      (at 193.04 114.3 0)
+      (at 193.04 113.03 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid 9d2e5361-6b5c-5353-acd6-ca4bee13c7c9))
+      (uuid 91f90305-ba8c-5317-8d48-765f732f2169))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
+        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
           (reference "#PWR018")
           (unit 1)))))
   (global_label "SWDCLK"
     (shape bidirectional)
-    (at 193.04 106.68 0)
+    (at 193.04 105.41 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid 326bde8a-2eab-5f26-ace0-1fbe63c8a5f6))
+    (uuid 9f26a62b-9073-5e29-9c4c-0bcf6c50d37b))
   (global_label "CHG_LP_N"
     (shape bidirectional)
-    (at 193.04 96.52 0)
+    (at 193.04 95.25 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid dcbe2861-9505-5a07-8e47-27480b3ac055))
+    (uuid 9a426820-4554-5e54-b7fb-715c451fac47))
   (global_label "CHG_PG_N"
     (shape bidirectional)
-    (at 193.04 86.36 0)
+    (at 193.04 85.09 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid 2a20b666-d73c-5ef8-8b3b-c605a752ef83))
+    (uuid 754398ca-638d-5d8f-a90b-364043bfa7b5))
   (global_label "NRESET"
     (shape bidirectional)
-    (at 193.04 83.82 0)
+    (at 193.04 82.55 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid f92449fe-2eba-5501-9e3b-4d471c55c613))
+    (uuid f0090e55-1d18-5840-91d3-8a5a40b86607))
   (symbol
     (lib_id "power:GND")
-    (at 193.04 78.74 90.0)
+    (at 193.04 77.47 90.0)
     (unit 1)
     (exclude_from_sim yes)
     (in_bom no)
     (on_board yes)
     (dnp no)
     (fields_autoplaced yes)
-    (uuid a890dfd1-f0a3-5fa1-9bf2-caf70b944c16)
+    (uuid 03b33ba8-b3c5-5856-b2f5-ea01369efeff)
     (property "Reference" "#PWR019"
-      (at 193.04 77.47 0)
+      (at 193.04 76.2 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Value" "GND"
-      (at 193.04 74.92999999999999 0)
+      (at 193.04 73.66 0)
       (effects
         (font
           (size 1.27 1.27))))
     (property "Footprint" ""
-      (at 193.04 78.74 0)
+      (at 193.04 77.47 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" ""
-      (at 193.04 78.74 0)
+      (at 193.04 77.47 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid d8d95248-c2a9-5f7d-9d95-3dd9fc1546b0))
+      (uuid 6aaf9e0c-eaba-5162-807c-5a5cb8f048c8))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
+        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/9567e918-3a5f-58ef-a32f-8ed558fb95bf"
           (reference "#PWR019")
           (unit 1)))))
   (global_label "VDD_NRF"
     (shape bidirectional)
-    (at 193.04 68.58 0)
+    (at 193.04 67.31 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid 448eda65-7d8b-52c6-a0f1-c3f704750ccf))
+    (uuid 7c4d6c6b-d2bd-5075-8f18-0e96f406a2d1))
   (global_label "VDD_NRF"
     (shape bidirectional)
-    (at 193.04 66.04 0)
+    (at 193.04 64.77 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid d9eb7854-5fc9-5c65-84fc-5e70d98a416c))
+    (uuid 470a2ba9-abdd-506c-a387-aeae7cb50470))
   (global_label "VDD_NRF"
     (shape bidirectional)
-    (at 193.04 63.5 0)
+    (at 193.04 62.23 0)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid 9480ce1c-2290-5c43-875a-9db582702760))
+    (uuid 783c3b2d-559d-5d47-b499-f88fdb7a636b))
   (no_connect
-    (at 101.6 71.12)
-    (uuid 29fe77b3-2613-54cd-a3a4-dfae9b2b1fc5))
+    (at 101.6 69.85)
+    (uuid 9e4ce6c9-0a4d-58a4-8fec-f16d07ea6afc))
   (no_connect
-    (at 101.6 76.2)
-    (uuid e5151d1d-ab8e-5067-9d3b-5e70ecb2688e))
+    (at 101.6 74.93)
+    (uuid 2bf7728c-9e86-5f56-887e-23ac9682d06e))
   (no_connect
-    (at 101.6 78.74)
-    (uuid 771603ad-22e2-5185-9f2c-38ca4f65aefb))
+    (at 101.6 77.47)
+    (uuid 978db73a-0f87-588f-9de0-709647941770))
   (no_connect
-    (at 101.6 81.28)
-    (uuid 7041d7d9-bcfe-51d6-8943-6873380bf780))
+    (at 101.6 80.01)
+    (uuid fee995de-65aa-5483-8a14-d1ecb96666b5))
   (no_connect
-    (at 101.6 83.82)
-    (uuid 7ab82a1f-4d66-5592-86eb-794067347427))
+    (at 101.6 82.55)
+    (uuid 4bb60c29-257b-5b6f-8fc8-8938f9cd945e))
   (no_connect
-    (at 101.6 88.9)
-    (uuid b987398b-c300-5f8c-b330-8baee3447b1a))
+    (at 101.6 87.63)
+    (uuid 4cac8d6f-d5a9-54fb-bcdf-64492933ab19))
   (no_connect
-    (at 101.6 93.98)
-    (uuid 31633bc2-c513-5309-9ac1-31b4c37eca41))
+    (at 101.6 92.71)
+    (uuid b2ea1eb9-9d74-5335-9d4a-9947cac8af7e))
   (no_connect
-    (at 101.6 99.06)
-    (uuid 3a26741f-a875-54b0-bcdd-fbbebdc4d92b))
+    (at 101.6 97.79)
+    (uuid fa95349d-d4b1-51e8-a63e-a245c1d8d96b))
   (no_connect
-    (at 101.6 101.6)
-    (uuid 6f2ce5aa-c349-521b-8dde-8a543c51b0bd))
+    (at 101.6 100.33)
+    (uuid b8678894-0122-5dcc-aa45-337f253113dd))
   (no_connect
-    (at 101.6 109.22)
-    (uuid f21caaa4-820d-5858-94eb-5df43304294b))
+    (at 101.6 107.95)
+    (uuid e248573d-56f7-5d16-8ddd-910bac9a78d7))
   (no_connect
-    (at 101.6 119.38)
-    (uuid 514ad6b9-8c8b-5d7b-8284-7845c1d1c9ec))
+    (at 101.6 118.11)
+    (uuid 3202480c-a8cf-5fdd-9fc8-50f8c98de499))
   (no_connect
-    (at 101.6 121.92)
-    (uuid d5a6d64a-17f8-570e-97dd-bd8663972cfb))
+    (at 101.6 120.65)
+    (uuid c96a3949-242a-55e1-8d9c-df46f1c0e818))
   (no_connect
-    (at 193.04 111.76)
-    (uuid fdf393bd-c682-5670-8b34-4bc466ee169c))
+    (at 193.04 110.49)
+    (uuid 932f9e8b-4059-5da3-974c-d6008ab6c2a9))
   (no_connect
-    (at 193.04 109.22)
-    (uuid 842a7c11-c30b-5033-b146-8c819d186dff))
+    (at 193.04 107.95)
+    (uuid 7fa36660-4e17-5589-9957-ed067dbfb171))
   (no_connect
-    (at 193.04 104.14)
-    (uuid 23bc1c8c-3c3b-57cf-b3c3-fb018875470e))
+    (at 193.04 102.87)
+    (uuid e3ab06ad-f0f0-57c7-9969-781387ce30b0))
   (no_connect
-    (at 193.04 101.6)
-    (uuid 21ebd159-a1ac-5a5d-a17c-f09956a217a9))
+    (at 193.04 100.33)
+    (uuid ca246ddd-f0b9-546e-86aa-a22dca00c057))
   (no_connect
-    (at 193.04 99.06)
-    (uuid f5505dbc-5607-5d56-a362-95b9e22b88c8))
+    (at 193.04 97.79)
+    (uuid e2670d28-0f2a-5de3-88ac-8e7bb548938d))
   (no_connect
-    (at 193.04 93.98)
-    (uuid 6bcb15f8-1805-5ee0-aae4-a33d8b34ac3c))
+    (at 193.04 92.71)
+    (uuid 43f34995-df13-5a88-a7a6-141aede1f302))
   (no_connect
-    (at 193.04 91.44)
-    (uuid 5e8e1aee-4ee5-5ec6-b684-fc450d2461ba))
+    (at 193.04 90.17)
+    (uuid 9d9249d0-3e10-5754-a4fd-b423da3a17da))
   (no_connect
-    (at 193.04 88.9)
-    (uuid b291dd6b-885d-56f2-8c05-7ccea81f49cc))
+    (at 193.04 87.63)
+    (uuid 2feda4e3-be19-5eba-b0e5-91fb2dba3bb4))
   (no_connect
-    (at 193.04 81.28)
-    (uuid 1409bec3-3b6a-54de-8968-414d1ca712c6))
+    (at 193.04 80.01)
+    (uuid 8078f0a4-d059-5a56-aa68-9e4f113ad9f2))
   (no_connect
-    (at 193.04 76.2)
-    (uuid d144af51-f1a3-5760-9b9d-bc9c742f3858))
+    (at 193.04 74.93)
+    (uuid eb398794-1ad9-5c17-9f72-911e658a90f4))
   (no_connect
-    (at 193.04 73.66)
-    (uuid d61e1936-0a23-5d31-899b-919a77ccb4b2)))
+    (at 193.04 72.39)
+    (uuid 18d41ce0-c896-5cf5-b0fc-700c99707d9a)))
