@@ -87,10 +87,13 @@ class Netlist:
                     name = child_value(field, "name")
                     value = field[-1] if isinstance(field[-1], str) and len(field) > 2 else ""
                     fields[name] = value
+            sheetpath = children(comp, "sheetpath")
             self.components[ref] = {
                 "value": child_value(comp, "value"),
                 "footprint": child_value(comp, "footprint"),
                 "fields": fields,
+                # Schematic sheet the part is drawn on, such as "/charger1/".
+                "sheet": child_value(sheetpath[0], "names") if sheetpath else None,
             }
         # net name -> set of (ref, pin); and (ref, pin) -> net name
         self.nets = {}
@@ -310,6 +313,25 @@ class RevisionANetlistTest(unittest.TestCase):
         }
         for ref, lcsc in chosen.items():
             self.assertEqual(self.nl.components[ref]["fields"].get("LCSC"), lcsc, ref)
+
+    # Each part is drawn on the sheet for its part of the board, so the
+    # schematic can be read one function at a time.
+    def test_parts_are_on_their_sheets(self):
+        sheets = {
+            "charging_contacts1": ["D1", "J1", "J2"],
+            "charger1": ["C1", "C2", "C3", "C4", "C5", "C6", "R1", "R2", "R3", "TH1", "U2"],
+            "cell_and_protection1": ["BT1", "BT2", "C7", "R4", "TP1", "TP2", "U3"],
+            "measurement_links1": ["R5", "R6", "R7"],
+            "bluetooth_module1": ["C10", "C8", "C9", "R10", "R8", "R9", "U1"],
+            "speech_sensor1": ["C11", "U4"],
+            "motion_sensor1": ["C12", "U5"],
+            "test_pads1": ["TP%d" % n for n in range(3, 12)],
+        }
+        drawn = {}
+        for ref, comp in self.nl.components.items():
+            if not ref.startswith("#"):
+                drawn.setdefault(comp["sheet"].strip("/"), []).append(ref)
+        self.assertEqual({k: sorted(v) for k, v in drawn.items()}, {k: sorted(v) for k, v in sheets.items()})
 
     # The KiCad files are generated from circuit.py; this records which
     # version. Editing circuit.py without regenerating them fails here.

@@ -2,10 +2,47 @@
   (version "D")
   (design
     (source "skidl_runner.py")
-    (date "11/30/2026 04:01 AM")
+    (date "11/30/2026 04:24 AM")
     (tool "SKiDL (3.0.0)")
     (sheet
       (number 1)
+      (name "/motion_sensor1/")
+      (tstamps "/80fa8ab7-3b20-5f45-9286-31dc94ff2c5b/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/generated-0/skidl_runner.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
+      (number 2)
       (name "/")
       (tstamps "/")
       (title_block
@@ -13,7 +50,266 @@
         (company)
         (rev)
         (date)
-        (source "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/generated-1/skidl_runner.py")
+        (source "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/generated-0/skidl_runner.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
+      (number 3)
+      (name "/test_pads1/")
+      (tstamps "/c58e82e3-0dfe-5aa8-b419-8d90d4e2f17a/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/generated-0/skidl_runner.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
+      (number 4)
+      (name "/cell_and_protection1/")
+      (tstamps "/c42b5cfb-d707-5fae-923d-89caf91db0d2/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/generated-0/skidl_runner.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
+      (number 5)
+      (name "/bluetooth_module1/")
+      (tstamps "/025de210-0378-5365-9d14-275363688c46/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/generated-0/skidl_runner.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
+      (number 6)
+      (name "/charger1/")
+      (tstamps "/a628876e-7e19-535e-ad39-8fe0e5116836/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/generated-0/skidl_runner.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
+      (number 7)
+      (name "/speech_sensor1/")
+      (tstamps "/0ba7a369-7f6c-5569-83c1-ac9482916ee8/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/generated-0/skidl_runner.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
+      (number 8)
+      (name "/charging_contacts1/")
+      (tstamps "/9a503375-ba93-5e21-8283-9bde744eacf8/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/generated-0/skidl_runner.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
+      (number 9)
+      (name "/measurement_links1/")
+      (tstamps "/c738ac41-e46f-59c7-a614-6b75f39cd856/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/generated-0/skidl_runner.py")
         (comment
           (number "1")
           (value ""))
@@ -55,9 +351,9 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "BiDhUJPaZD")
+          (name "SKiDL Tag") "19mWTcPL05")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:267"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:309"))
       (libsource
         (lib "power")
         (part "PWR_FLAG"))
@@ -65,7 +361,7 @@
         (names "/")
         (tstamps "/"))
       (component_classes)
-      (tstamps "ec9a8532-11a1-5c29-b207-c1ff85f1e62c"))
+      (tstamps "d87d2e3b-02f6-56d7-85fb-1d40c4d136d5"))
     (comp
       (ref "BT1")
       (value "CELL+")
@@ -81,17 +377,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "R_djI8ZFVu")
+          (name "SKiDL Tag") "ObiQYXoqn5")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:62"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:62"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/cell_and_protection1/")
+        (tstamps "/c42b5cfb-d707-5fae-923d-89caf91db0d2/"))
       (component_classes)
-      (tstamps "8c915789-18df-5c7b-a788-8ec18b4a2596"))
+      (tstamps "5dab18ad-5d9d-579d-bb3c-263e4ab14b3c"))
     (comp
       (ref "BT2")
       (value "CELL-")
@@ -107,17 +403,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "FXNmZ21JI2")
+          (name "SKiDL Tag") "3yQA8HBiqC")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:62"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:62"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/cell_and_protection1/")
+        (tstamps "/c42b5cfb-d707-5fae-923d-89caf91db0d2/"))
       (component_classes)
-      (tstamps "c7f14cae-62ab-578b-838b-58d4dfaac902"))
+      (tstamps "6a2f7c19-3a84-510f-bac4-b2b2602dda93"))
     (comp
       (ref "C1")
       (value "1uF")
@@ -133,17 +429,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "MlUljl1NGw")
+          (name "SKiDL Tag") "i6f2A9qvHi")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:52"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:52"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/charger1/")
+        (tstamps "/a628876e-7e19-535e-ad39-8fe0e5116836/"))
       (component_classes)
-      (tstamps "baf61bce-aeb6-5de2-9d66-9251ef6c146b"))
+      (tstamps "36706b5c-bbf6-516d-98a4-df2bd1c68687"))
     (comp
       (ref "C10")
       (value "DNP")
@@ -159,17 +455,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "kuRc5tAPy8")
+          (name "SKiDL Tag") "cpVluSB_tT")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:52"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:52"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/bluetooth_module1/")
+        (tstamps "/025de210-0378-5365-9d14-275363688c46/"))
       (component_classes)
-      (tstamps "44e7b2f1-79bb-56a7-9e3e-a464107e3df7"))
+      (tstamps "02b592bf-c998-508f-a050-be0466fdb68f"))
     (comp
       (ref "C11")
       (value "100nF")
@@ -185,17 +481,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "9GwGscu2Db")
+          (name "SKiDL Tag") "FJjE8ah9vb")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:52"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:52"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/speech_sensor1/")
+        (tstamps "/0ba7a369-7f6c-5569-83c1-ac9482916ee8/"))
       (component_classes)
-      (tstamps "51e0885c-79f1-5e0d-a54d-ca6af98a010c"))
+      (tstamps "c2093198-7ac6-595a-9ede-4a6ff3a3e3f6"))
     (comp
       (ref "C12")
       (value "100nF")
@@ -211,17 +507,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "lF9OG3Oqj6")
+          (name "SKiDL Tag") "ANjyNKy6RE")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:52"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:52"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/motion_sensor1/")
+        (tstamps "/80fa8ab7-3b20-5f45-9286-31dc94ff2c5b/"))
       (component_classes)
-      (tstamps "3839a422-df64-5eae-b985-80b0d5930999"))
+      (tstamps "4ae232a7-f62c-54ea-bdad-b81ab6cc6254"))
     (comp
       (ref "C2")
       (value "10uF 25V")
@@ -237,17 +533,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "ol8ekhkWKY")
+          (name "SKiDL Tag") "YKZFNKdCpe")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:52"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:52"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/charger1/")
+        (tstamps "/a628876e-7e19-535e-ad39-8fe0e5116836/"))
       (component_classes)
-      (tstamps "c2d7772b-029b-537f-9d4d-4b8c857e0240"))
+      (tstamps "1041922e-13fc-554a-8803-2e2ef4ab9962"))
     (comp
       (ref "C3")
       (value "1uF")
@@ -263,17 +559,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "tVUAIj7pPl")
+          (name "SKiDL Tag") "XP_xjCUl4m")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:52"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:52"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/charger1/")
+        (tstamps "/a628876e-7e19-535e-ad39-8fe0e5116836/"))
       (component_classes)
-      (tstamps "ab248c60-f72a-534f-ac77-fa5841c210e4"))
+      (tstamps "ae7073db-cafe-531d-af1a-27efc0b95bfb"))
     (comp
       (ref "C4")
       (value "2.2uF")
@@ -289,17 +585,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "rDjHFzrBkC")
+          (name "SKiDL Tag") "4Gbr9bewDG")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:52"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:52"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/charger1/")
+        (tstamps "/a628876e-7e19-535e-ad39-8fe0e5116836/"))
       (component_classes)
-      (tstamps "69f12cc7-965c-5cdf-80f0-368fd054200d"))
+      (tstamps "076bee01-8436-59f9-b297-e89f90af1b87"))
     (comp
       (ref "C5")
       (value "1uF")
@@ -315,17 +611,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "YxUm5yfCi1")
+          (name "SKiDL Tag") "7ZYDUWaiEb")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:52"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:52"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/charger1/")
+        (tstamps "/a628876e-7e19-535e-ad39-8fe0e5116836/"))
       (component_classes)
-      (tstamps "a8ec59f7-e51b-5a25-8340-91bc89620d67"))
+      (tstamps "6b4d524f-7528-5c8c-a881-5b0c10be20a0"))
     (comp
       (ref "C6")
       (value "2.2uF")
@@ -341,17 +637,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "yXUYnAdRRD")
+          (name "SKiDL Tag") "U5rqWvS7xZ")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:52"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:52"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/charger1/")
+        (tstamps "/a628876e-7e19-535e-ad39-8fe0e5116836/"))
       (component_classes)
-      (tstamps "b6177711-6c28-567c-9b08-972c56f87ebd"))
+      (tstamps "2d7d8a8d-0f39-5e8f-be6c-ea4ff60689d9"))
     (comp
       (ref "C7")
       (value "100nF")
@@ -367,17 +663,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "L8pl6RHHKr")
+          (name "SKiDL Tag") "XPZ4DW7LBo")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:52"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:52"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/cell_and_protection1/")
+        (tstamps "/c42b5cfb-d707-5fae-923d-89caf91db0d2/"))
       (component_classes)
-      (tstamps "2b61653f-c79e-536c-b6f4-70e4111aa9a6"))
+      (tstamps "50a39b83-e8cf-5c1f-bb60-311d8f380e32"))
     (comp
       (ref "C8")
       (value "1uF")
@@ -393,17 +689,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "9GzCoY_3p7")
+          (name "SKiDL Tag") "w62nfNdxmT")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:52"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:52"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/bluetooth_module1/")
+        (tstamps "/025de210-0378-5365-9d14-275363688c46/"))
       (component_classes)
-      (tstamps "80532159-9dff-506e-8456-1ea69e228c4d"))
+      (tstamps "f71108ce-b869-5c10-8aeb-b145456ab17d"))
     (comp
       (ref "C9")
       (value "DNP")
@@ -419,17 +715,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "6WUOV7dEAK")
+          (name "SKiDL Tag") "KM1HR4iiAd")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:52"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:52"))
       (libsource
         (lib "Device")
         (part "C"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/bluetooth_module1/")
+        (tstamps "/025de210-0378-5365-9d14-275363688c46/"))
       (component_classes)
-      (tstamps "e0c8e614-4371-5596-a4cc-266b93fa7c9e"))
+      (tstamps "3183f3f0-7f6a-5583-b789-ec6d9b8b683b"))
     (comp
       (ref "D1")
       (value "H7VL10B")
@@ -445,17 +741,17 @@
         (field
           (name "Datasheet") "https://www.lcsc.com/datasheet/C20615787.pdf")
         (field
-          (name "SKiDL Tag") "9Vvg4vlCNO")
+          (name "SKiDL Tag") "2OSVOrZnii")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:38"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:38"))
       (libsource
         (lib "lcsc")
         (part "H7VL10B"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/charging_contacts1/")
+        (tstamps "/9a503375-ba93-5e21-8283-9bde744eacf8/"))
       (component_classes)
-      (tstamps "b9c523cb-520c-515d-9218-dddd87a19ed6"))
+      (tstamps "201e6dff-015a-58b0-8311-2d1bcbcb2fb5"))
     (comp
       (ref "J1")
       (value "CHG+")
@@ -471,17 +767,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "FYWUBbPPOG")
+          (name "SKiDL Tag") "2AtVm2Udoz")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:62"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:62"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/charging_contacts1/")
+        (tstamps "/9a503375-ba93-5e21-8283-9bde744eacf8/"))
       (component_classes)
-      (tstamps "3a329f31-f40d-5e1d-81e8-41d98f7d02c3"))
+      (tstamps "02d5096c-fbfc-5359-bd75-52820b8f7568"))
     (comp
       (ref "J2")
       (value "CHG-")
@@ -497,17 +793,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "94yGLHiumv")
+          (name "SKiDL Tag") "ODWLSkPILF")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:62"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:62"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/charging_contacts1/")
+        (tstamps "/9a503375-ba93-5e21-8283-9bde744eacf8/"))
       (component_classes)
-      (tstamps "ae743bc7-ff5e-5fee-aa9d-723203465a54"))
+      (tstamps "21270ea5-f406-54cb-ac0c-93cdc6f0cee8"))
     (comp
       (ref "R1")
       (value "10k")
@@ -523,17 +819,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "ZSgE5sCbLL")
+          (name "SKiDL Tag") "1Jy6rCUvcl")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:46"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:46"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/charger1/")
+        (tstamps "/a628876e-7e19-535e-ad39-8fe0e5116836/"))
       (component_classes)
-      (tstamps "59e89e30-5ece-57c6-b575-30735d0840b9"))
+      (tstamps "ad6a3c42-1b36-57e5-8e72-566a7a43708c"))
     (comp
       (ref "R10")
       (value "4.7k")
@@ -549,17 +845,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "Vqty5nqW_v")
+          (name "SKiDL Tag") "AxVlnlTt4I")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:46"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:46"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/bluetooth_module1/")
+        (tstamps "/025de210-0378-5365-9d14-275363688c46/"))
       (component_classes)
-      (tstamps "ee1649ab-a089-5f9a-9c32-5068e5fb45bd"))
+      (tstamps "e496286a-fc96-521d-9021-016b5c534b32"))
     (comp
       (ref "R2")
       (value "100k")
@@ -575,17 +871,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "vNjirbZY9g")
+          (name "SKiDL Tag") "aXLMj5gq8O")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:46"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:46"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/charger1/")
+        (tstamps "/a628876e-7e19-535e-ad39-8fe0e5116836/"))
       (component_classes)
-      (tstamps "b8a2af93-a0e6-5e02-9b8b-d221409c52eb"))
+      (tstamps "31af5aae-0c69-5825-9dae-f3689d5976a0"))
     (comp
       (ref "R3")
       (value "100k")
@@ -601,17 +897,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "517lOU649E")
+          (name "SKiDL Tag") "BwD8cuw5X2")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:46"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:46"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/charger1/")
+        (tstamps "/a628876e-7e19-535e-ad39-8fe0e5116836/"))
       (component_classes)
-      (tstamps "ba6a62a8-d729-5c67-866d-1d6ede677e78"))
+      (tstamps "74b6485d-92b3-518a-a4b4-fe424710bddc"))
     (comp
       (ref "R4")
       (value "1k")
@@ -627,17 +923,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "h5PoZY2QLh")
+          (name "SKiDL Tag") "3L8PWsLMSp")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:46"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:46"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/cell_and_protection1/")
+        (tstamps "/c42b5cfb-d707-5fae-923d-89caf91db0d2/"))
       (component_classes)
-      (tstamps "f80cd8a6-1b40-57f0-b440-89151ab13a7a"))
+      (tstamps "8b519926-d201-5ff5-a29d-6e1e9bf57093"))
     (comp
       (ref "R5")
       (value "0R")
@@ -653,17 +949,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "4DstjHzxMn")
+          (name "SKiDL Tag") "34sxXvmcjP")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:46"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:46"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/measurement_links1/")
+        (tstamps "/c738ac41-e46f-59c7-a614-6b75f39cd856/"))
       (component_classes)
-      (tstamps "86f6750d-76de-568b-9681-f29fc0500f45"))
+      (tstamps "c6c6475b-bd1c-5b9e-8c38-29c1b6c1d2d9"))
     (comp
       (ref "R6")
       (value "0R")
@@ -679,17 +975,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "KbO2IzrmRa")
+          (name "SKiDL Tag") "PDG_K3yt5W")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:46"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:46"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/measurement_links1/")
+        (tstamps "/c738ac41-e46f-59c7-a614-6b75f39cd856/"))
       (component_classes)
-      (tstamps "37528bb6-b664-5e9b-a143-223444c40e56"))
+      (tstamps "f0693ce4-48d7-57fe-ba08-b205d6269fe7"))
     (comp
       (ref "R7")
       (value "0R")
@@ -705,17 +1001,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "k9BuhsS7q_")
+          (name "SKiDL Tag") "6ECNeng806")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:46"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:46"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/measurement_links1/")
+        (tstamps "/c738ac41-e46f-59c7-a614-6b75f39cd856/"))
       (component_classes)
-      (tstamps "087352a4-05a8-54de-8d3f-b1d24bb9bd05"))
+      (tstamps "3eab9278-70ba-5a57-bdfd-3e06996013aa"))
     (comp
       (ref "R8")
       (value "0R")
@@ -731,17 +1027,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "3ca7nnoHwv")
+          (name "SKiDL Tag") "uqSTPIyD8N")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:46"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:46"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/bluetooth_module1/")
+        (tstamps "/025de210-0378-5365-9d14-275363688c46/"))
       (component_classes)
-      (tstamps "79c8fa1b-5ae6-597c-99b9-7970609dd987"))
+      (tstamps "cc1834a8-a9f4-55b4-9a21-ac38fa4ec71a"))
     (comp
       (ref "R9")
       (value "4.7k")
@@ -757,17 +1053,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "0seWH8l_gD")
+          (name "SKiDL Tag") "dAKXKFlsLE")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:46"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:46"))
       (libsource
         (lib "Device")
         (part "R"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/bluetooth_module1/")
+        (tstamps "/025de210-0378-5365-9d14-275363688c46/"))
       (component_classes)
-      (tstamps "5b282539-9e7f-5a52-96d6-424f9cd10639"))
+      (tstamps "a1415def-6ae8-5493-bafb-3581649441f8"))
     (comp
       (ref "TH1")
       (value "10k NTC B3380")
@@ -783,17 +1079,17 @@
         (field
           (name "Datasheet") "https://lcsc.com/product-detail/NTC-Thermistors_muRata_NCP15XH103F03RC_NTCThermistor-10kR-1_C77131.html")
         (field
-          (name "SKiDL Tag") "vVk7YKzDtm")
+          (name "SKiDL Tag") "l7Ma2bPCsa")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:38"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:38"))
       (libsource
         (lib "lcsc")
         (part "NCP15XH103F03RC"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/charger1/")
+        (tstamps "/a628876e-7e19-535e-ad39-8fe0e5116836/"))
       (component_classes)
-      (tstamps "ee5974d0-59f4-5b4d-8faf-1dbdb140b9b1"))
+      (tstamps "e4a90352-7824-5d8c-bbc5-30b0a1b561b5"))
     (comp
       (ref "TP1")
       (value "WIRE_VCELL")
@@ -809,17 +1105,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "S9_o9V3bZ7")
+          (name "SKiDL Tag") "N2Grc1ZnwJ")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:62"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:62"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/cell_and_protection1/")
+        (tstamps "/c42b5cfb-d707-5fae-923d-89caf91db0d2/"))
       (component_classes)
-      (tstamps "6fe4295b-a615-5fc6-a66b-29ec87a5b476"))
+      (tstamps "c37378ff-9c96-5dc4-a793-2fbc8d1448ac"))
     (comp
       (ref "TP10")
       (value "I2C_SCL")
@@ -835,17 +1131,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "iwt0W_LrFY")
+          (name "SKiDL Tag") "MASVt86Cvb")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:62"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:62"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/test_pads1/")
+        (tstamps "/c58e82e3-0dfe-5aa8-b419-8d90d4e2f17a/"))
       (component_classes)
-      (tstamps "2735a54c-e5e2-5b1b-b22b-56cf3413f024"))
+      (tstamps "b67c8442-76eb-5d4b-bbce-e20835e18e3e"))
     (comp
       (ref "TP11")
       (value "I2C_SDA")
@@ -861,17 +1157,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "CoN6o0kuvP")
+          (name "SKiDL Tag") "gng_UBxPyR")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:62"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:62"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/test_pads1/")
+        (tstamps "/c58e82e3-0dfe-5aa8-b419-8d90d4e2f17a/"))
       (component_classes)
-      (tstamps "ff168ee6-71ab-5506-b4ef-c75559e6cb32"))
+      (tstamps "46cf70e3-f004-5f4a-97ee-6edc98ae76a5"))
     (comp
       (ref "TP2")
       (value "WIRE_GND")
@@ -887,17 +1183,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "T_Ceydt4AT")
+          (name "SKiDL Tag") "vJSGqsA3Ao")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:62"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:62"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/cell_and_protection1/")
+        (tstamps "/c42b5cfb-d707-5fae-923d-89caf91db0d2/"))
       (component_classes)
-      (tstamps "c3a76596-e1b7-57a7-9fee-678cd0c4e1d4"))
+      (tstamps "342ca2e5-dab6-5b53-89b8-49c49da12e15"))
     (comp
       (ref "TP3")
       (value "SWDIO")
@@ -913,17 +1209,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "qpnuO3fWvP")
+          (name "SKiDL Tag") "FhBbwloSEU")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:62"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:62"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/test_pads1/")
+        (tstamps "/c58e82e3-0dfe-5aa8-b419-8d90d4e2f17a/"))
       (component_classes)
-      (tstamps "0b89cb1e-dbea-5c58-a26f-09ab4cd1616a"))
+      (tstamps "9b3ca458-6465-5e63-81a3-a20f44e6e7b7"))
     (comp
       (ref "TP4")
       (value "SWDCLK")
@@ -939,17 +1235,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "kewye_x8iy")
+          (name "SKiDL Tag") "Kctx9WNq4y")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:62"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:62"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/test_pads1/")
+        (tstamps "/c58e82e3-0dfe-5aa8-b419-8d90d4e2f17a/"))
       (component_classes)
-      (tstamps "c2db274a-93cc-5b47-b965-606ba427a8ff"))
+      (tstamps "0dd3f23c-fb6e-5347-b858-a324d2aa7689"))
     (comp
       (ref "TP5")
       (value "NRESET")
@@ -965,17 +1261,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "PRJ_3Rynaz")
+          (name "SKiDL Tag") "2_OhPb6tcA")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:62"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:62"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/test_pads1/")
+        (tstamps "/c58e82e3-0dfe-5aa8-b419-8d90d4e2f17a/"))
       (component_classes)
-      (tstamps "8575d882-0230-5d89-8643-9afbfed13427"))
+      (tstamps "06280273-089a-5450-9b4e-cabe5b7e48d3"))
     (comp
       (ref "TP6")
       (value "VRAIL")
@@ -991,17 +1287,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "DCpRZhN54Q")
+          (name "SKiDL Tag") "Zpf0FqNnMX")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:62"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:62"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/test_pads1/")
+        (tstamps "/c58e82e3-0dfe-5aa8-b419-8d90d4e2f17a/"))
       (component_classes)
-      (tstamps "4a4e379d-bc5a-5d82-a030-c8d2b05babe3"))
+      (tstamps "0eaafe5b-5312-53c0-9346-6009f89dfa3d"))
     (comp
       (ref "TP7")
       (value "GND")
@@ -1017,17 +1313,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "wuRS44pDg8")
+          (name "SKiDL Tag") "wDjpXv7Dsq")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:62"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:62"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/test_pads1/")
+        (tstamps "/c58e82e3-0dfe-5aa8-b419-8d90d4e2f17a/"))
       (component_classes)
-      (tstamps "c2a3987e-5502-54bb-a1da-3dffa970b576"))
+      (tstamps "40c55256-b599-53f3-9d85-7e37b44b83b7"))
     (comp
       (ref "TP8")
       (value "PMID")
@@ -1043,17 +1339,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "_97KwKl1MD")
+          (name "SKiDL Tag") "IyRe8yhiuF")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:62"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:62"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/test_pads1/")
+        (tstamps "/c58e82e3-0dfe-5aa8-b419-8d90d4e2f17a/"))
       (component_classes)
-      (tstamps "a676c654-e2eb-51f5-9a6a-52d1b40a2872"))
+      (tstamps "ce448977-b8b8-52bd-923c-6e9561317ca7"))
     (comp
       (ref "TP9")
       (value "VIN")
@@ -1069,17 +1365,17 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "z1GdcxuAT3")
+          (name "SKiDL Tag") "A6HyousADZ")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:62"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:62"))
       (libsource
         (lib "Connector")
         (part "TestPoint"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/test_pads1/")
+        (tstamps "/c58e82e3-0dfe-5aa8-b419-8d90d4e2f17a/"))
       (component_classes)
-      (tstamps "e2f7ac44-acbe-5a99-953d-783943c7fd25"))
+      (tstamps "aff9a396-3b73-5d3f-b0dd-ef412330d6c6"))
     (comp
       (ref "U1")
       (value "HJ-N54L_SIP")
@@ -1095,17 +1391,17 @@
         (field
           (name "Datasheet") "https://www.lcsc.com/datasheet/C54021748.pdf")
         (field
-          (name "SKiDL Tag") "VD8g2bNoBq")
+          (name "SKiDL Tag") "BVqOM8ztzb")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:38"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:38"))
       (libsource
         (lib "lcsc")
         (part "HJ-N54_SIP-L15"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/bluetooth_module1/")
+        (tstamps "/025de210-0378-5365-9d14-275363688c46/"))
       (component_classes)
-      (tstamps "23fc7929-22d9-52de-8d8d-8f3d57b10ed9"))
+      (tstamps "c4a6375a-da53-5c49-ae40-28fa4938c3ed"))
     (comp
       (ref "U2")
       (value "BQ25157YFPR")
@@ -1121,17 +1417,17 @@
         (field
           (name "Datasheet") "https://www.lcsc.com/datasheet/C3682440.pdf")
         (field
-          (name "SKiDL Tag") "RcHLWx5qBl")
+          (name "SKiDL Tag") "doKh0FL3Is")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:38"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:38"))
       (libsource
         (lib "lcsc")
         (part "BQ25157YFPR"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/charger1/")
+        (tstamps "/a628876e-7e19-535e-ad39-8fe0e5116836/"))
       (component_classes)
-      (tstamps "5eefc78b-a573-52d3-ae8d-c8e1e49df824"))
+      (tstamps "cd7d76ab-b92d-5bbb-9419-6ee08f935bf1"))
     (comp
       (ref "U3")
       (value "LPB1010HQVF")
@@ -1147,17 +1443,17 @@
         (field
           (name "Datasheet") "https://www.lcsc.com/datasheet/C47345803.pdf")
         (field
-          (name "SKiDL Tag") "XqLIzOv_TB")
+          (name "SKiDL Tag") "syi8xyqbBk")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:38"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:38"))
       (libsource
         (lib "lcsc")
         (part "LPB1010HQVF"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/cell_and_protection1/")
+        (tstamps "/c42b5cfb-d707-5fae-923d-89caf91db0d2/"))
       (component_classes)
-      (tstamps "2a109192-ef17-5c24-b30c-b87a151debf5"))
+      (tstamps "4dcd3e35-abbb-55ce-82d7-4445941cc7e8"))
     (comp
       (ref "U4")
       (value "SDV01-003")
@@ -1175,17 +1471,17 @@
         (field
           (name "Datasheet") "https://www.lcsc.com/datasheet/C7310085.pdf")
         (field
-          (name "SKiDL Tag") "Ll_Feg9TjN")
+          (name "SKiDL Tag") "Pzxug1JxNI")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:38"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:38"))
       (libsource
         (lib "lcsc")
         (part "SDV01-003"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/speech_sensor1/")
+        (tstamps "/0ba7a369-7f6c-5569-83c1-ac9482916ee8/"))
       (component_classes)
-      (tstamps "ae4ff98c-b71c-5c2c-a159-bf1ee5810bf9"))
+      (tstamps "5980744d-f497-538f-bfed-45e785f30dce"))
     (comp
       (ref "U5")
       (value "LIS2DUX12")
@@ -1201,17 +1497,17 @@
         (field
           (name "Datasheet") "https://www.lcsc.com/datasheet/C17548754.pdf")
         (field
-          (name "SKiDL Tag") "WulQMd4Odd")
+          (name "SKiDL Tag") "iDTqGCtPpp")
         (field
-          (name "SKiDL Line") "../../../tmp/pcb-op-uVzSMQ/tmp/pcbworker-mv1fbV/circuit.py:38"))
+          (name "SKiDL Line") "../../../tmp/pcb-op-HOjb4z/tmp/pcbworker-AuYZM6/circuit.py:38"))
       (libsource
         (lib "lcsc")
         (part "LIS2DUX12TR"))
       (sheetpath
-        (names "/")
-        (tstamps "/"))
+        (names "/motion_sensor1/")
+        (tstamps "/80fa8ab7-3b20-5f45-9286-31dc94ff2c5b/"))
       (component_classes)
-      (tstamps "a0aed9c6-c5b9-593e-a014-d13d7ea438db")))
+      (tstamps "9d6a7745-a059-5d12-a37c-4743d0ef3bfc")))
   (nets
     (net
       (code 1)

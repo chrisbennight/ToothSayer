@@ -1,0 +1,771 @@
+(kicad_sch
+  (version 20250114)
+  (generator "skidl")
+  (generator_version "0.2.0")
+  (uuid 7f2ed473-7b1a-514e-9fc3-f70d2d7f465e)
+  (paper "A4")
+  (title_block
+    (title "ToothSayer revision A")
+    (date "2026-11-30")
+    (company "")
+    (comment 1 "Generated with SKiDL")
+    (comment 2 "")
+    (comment 3 "")
+    (comment 4 ""))
+  (lib_symbols
+    (symbol "Device:C"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "C"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C_1_1"
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "lcsc:LIS2DUX12TR"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "LIS2DUX12TR"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "https://www.lcsc.com/datasheet/C17548754.pdf"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "LIS2DUX12TR_0_1"
+        (rectangle
+          (start -15.24 8.89)
+          (end 15.24 -8.89)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type background)))
+        (circle
+          (center -13.97 7.62)
+          (radius 0.38)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "LIS2DUX12TR_1_1"
+        (rectangle
+          (start -15.24 8.89)
+          (end 15.24 -8.89)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type background)))
+        (circle
+          (center -13.97 7.62)
+          (radius 0.38)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (pin unspecified line
+          (at -17.78 6.35 0)
+          (length 2.54)
+          (name "SCL/SPC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin unspecified line
+          (at -17.78 3.81 0)
+          (length 2.54)
+          (name "CS"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin unspecified line
+          (at -17.78 1.27 0)
+          (length 2.54)
+          (name "SDO/SA0"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin unspecified line
+          (at -17.78 -1.27 0)
+          (length 2.54)
+          (name "SDA/SDI/SDO"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin unspecified line
+          (at -17.78 -6.35 0)
+          (length 2.54)
+          (name "NC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin unspecified line
+          (at 17.78 -6.35 180)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin unspecified line
+          (at -17.78 -3.81 0)
+          (length 2.54)
+          (name "RES"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin unspecified line
+          (at 17.78 -3.81 180)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin unspecified line
+          (at 17.78 -1.27 180)
+          (length 2.54)
+          (name "VDD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "9"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin unspecified line
+          (at 17.78 1.27 180)
+          (length 2.54)
+          (name "VDDIO"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "10"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin unspecified line
+          (at 17.78 3.81 180)
+          (length 2.54)
+          (name "INT2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "11"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin unspecified line
+          (at 17.78 6.35 180)
+          (length 2.54)
+          (name "INT1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "12"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "power:GND"
+      (power)
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (at 0 -6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Value" "GND"
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_keywords" "global power"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "GND_1_1"
+        (pin power_in line
+          (at 0 0 270)
+          (length 0)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no)))
+  (symbol
+    (lib_id "Device:C")
+    (at 162.56 82.55 0)
+    (mirror x)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 7a3b1b46-9f00-51c5-99f2-d820b4ba5b15)
+    (property "Reference" "C12"
+      (at 162.56 80.00999999999999 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100nF"
+      (at 162.56 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+      (at 162.56 82.55 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 162.56 82.55 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Unpolarized capacitor"
+      (at 162.56 82.55 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C1525"
+      (at 162.56 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid d1a8aadb-0ed1-54c9-bd48-e661ac574e61))
+    (pin "2"
+      (uuid 120c69af-a1d1-5fee-85ae-c05db77da766))
+    (instances
+      (project "toothsayer_rev_a"
+        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
+          (reference "C12")
+          (unit 1)))))
+  (symbol
+    (lib_id "lcsc:LIS2DUX12TR")
+    (at 158.75 104.14 270)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid fed13b3b-a2fc-5164-9487-4bb00d3f4b36)
+    (property "Reference" "U5"
+      (at 158.75 101.6 270)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "LIS2DUX12"
+      (at 158.75 106.68 270)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "toothsayer:LIS2DUX12_LGA-12_2x2"
+      (at 158.75 104.14 270)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "https://www.lcsc.com/datasheet/C17548754.pdf"
+      (at 158.75 104.14 270)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" ""
+      (at 158.75 104.14 270)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C17548754"
+      (at 158.75 109.22 270)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 1f48766d-3b0b-59cc-b589-c7a9f16803a1))
+    (pin "2"
+      (uuid 59465c18-fed1-5425-9b32-3847c3b3dd06))
+    (pin "3"
+      (uuid eaf069bf-dafa-503b-8f97-27d4fb9e9cc3))
+    (pin "4"
+      (uuid bee1e082-bc82-56b0-95b5-79e50a625df2))
+    (pin "5"
+      (uuid 48242f8d-d629-5086-8b64-d8a8dba0b11f))
+    (pin "6"
+      (uuid e1cf6651-5355-5720-9c9c-866fd3bf617a))
+    (pin "7"
+      (uuid c62ef12b-ca49-5040-901c-1b2dbab75b96))
+    (pin "8"
+      (uuid 416b540d-856f-5c76-8508-b7e1c6559dfd))
+    (pin "9"
+      (uuid 665e7433-6948-5be4-9e04-731a33e54f56))
+    (pin "10"
+      (uuid 56e87a4c-7ab6-550f-8390-db9ec6edff72))
+    (pin "11"
+      (uuid 6e920346-da1d-5f2c-b95d-a05c09f50de6))
+    (pin "12"
+      (uuid c1134f9b-7e41-5aec-acff-836ded8ffaa6))
+    (instances
+      (project "toothsayer_rev_a"
+        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
+          (reference "U5")
+          (unit 1)))))
+  (global_label "VDD_ACC"
+    (shape bidirectional)
+    (at 162.56 86.36 270)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid bcd5b63f-85d6-5c44-b41c-19cd164f49a2))
+  (symbol
+    (lib_id "power:GND")
+    (at 162.56 78.74 180.0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid bfc475be-258f-54be-9b3b-aa282d739497)
+    (property "Reference" "#PWR024"
+      (at 162.56 77.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 162.56 74.92999999999999 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 162.56 78.74 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 162.56 78.74 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 79ae7209-fba0-5cce-86fa-35eaf1bf6fd0))
+    (instances
+      (project "toothsayer_rev_a"
+        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
+          (reference "#PWR024")
+          (unit 1)))))
+  (global_label "I2C_SCL"
+    (shape bidirectional)
+    (at 165.1 86.36 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 9922d8af-b580-5539-8c77-f1f14ec2279e))
+  (symbol
+    (lib_id "power:GND")
+    (at 160.02 86.36 180.0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid d3aa0c39-2dc6-598c-a45b-ae28ed597c5f)
+    (property "Reference" "#PWR025"
+      (at 160.02 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 160.02 82.55 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 160.02 86.36 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 160.02 86.36 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 5e70c4f8-0c9c-53ec-b35c-0388856af839))
+    (instances
+      (project "toothsayer_rev_a"
+        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
+          (reference "#PWR025")
+          (unit 1)))))
+  (global_label "I2C_SDA"
+    (shape bidirectional)
+    (at 157.48 86.36 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid e3390743-c13c-5665-93e3-3dfb8bc6b6de))
+  (symbol
+    (lib_id "power:GND")
+    (at 152.4 121.92 0.0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid cd0f5d5b-faa9-5493-b0d3-4dcd2fa988b8)
+    (property "Reference" "#PWR026"
+      (at 152.4 120.65 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 152.4 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 152.4 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 152.4 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid e069f915-d0a4-5939-b35c-aed8e34d92c8))
+    (instances
+      (project "toothsayer_rev_a"
+        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
+          (reference "#PWR026")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 154.94 86.36 180.0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 34481cc7-a45d-505d-bbdc-c64eeb864011)
+    (property "Reference" "#PWR027"
+      (at 154.94 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 154.94 82.55 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 154.94 86.36 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 154.94 86.36 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 7c042d66-1e66-5956-93dd-303f76c02083))
+    (instances
+      (project "toothsayer_rev_a"
+        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
+          (reference "#PWR027")
+          (unit 1)))))
+  (symbol
+    (lib_id "power:GND")
+    (at 154.94 121.92 0.0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 33893479-b4e2-5701-abb9-704ac4ea3675)
+    (property "Reference" "#PWR028"
+      (at 154.94 120.65 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 154.94 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 154.94 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 154.94 121.92 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid a3c0ab44-2001-5700-b596-4c087d9e6173))
+    (instances
+      (project "toothsayer_rev_a"
+        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
+          (reference "#PWR028")
+          (unit 1)))))
+  (global_label "VDD_ACC"
+    (shape bidirectional)
+    (at 157.48 121.92 270)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 258d8360-0430-53a8-abbc-9d8ee73729f3))
+  (global_label "VDD_ACC"
+    (shape bidirectional)
+    (at 160.02 121.92 270)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid cafa1a6d-b532-5977-94d7-3cf1d76e661c))
+  (global_label "ACC_INT2"
+    (shape bidirectional)
+    (at 162.56 121.92 270)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid a23ce857-9a27-5ca9-aa9e-b4521238fdaa))
+  (global_label "ACC_INT1"
+    (shape bidirectional)
+    (at 165.1 121.92 270)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid cdbfd006-4ce2-5b97-8a93-b4f7b3ed608a))
+  (no_connect
+    (at 152.4 86.36)
+    (uuid 857b44d3-0563-5526-8e78-5a73e1c9b236)))
