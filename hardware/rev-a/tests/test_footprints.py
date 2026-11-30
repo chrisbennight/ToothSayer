@@ -218,6 +218,46 @@ class FootprintTest(unittest.TestCase):
                 self.assertEqual((out / name).read_text(encoding="utf-8"),
                                  (KICAD / "toothsayer.pretty" / name).read_text(encoding="utf-8"), name)
 
+    # Every pad number must sit at the position its datasheet pin map gives,
+    # so a mirrored or swapped footprint (which keeps sizes and gaps) fails.
+    # Positions are in the footprint's top view, KiCad axes (y down), mm.
+    PAD_POSITIONS = {
+        # LPB1010HQVF p2 top view: VDD(1) bottom-left, GND(2) bottom-right,
+        # CTL(3) top-right, VM(4) top-left; pitch 0.65 mm.
+        "LPB1010HQVF_TDFN-4_1x1": {"1": (-0.325, None, "+"), "2": (0.325, None, "+"),
+                                   "3": (0.325, None, "-"), "4": (-0.325, None, "-"), "5": (0.0, 0.0, None)},
+        # SDV01-003 figure 3 top view (rotated 90 degrees): 1 VDD, 2 CLK, 3 DATA in one
+        # row from right to left; 4 GND, 5 L/R, 6 GND in the other row from left to right.
+        "SDV01-003_LGA-6": {"1": (0.884, -1.104, None), "2": (0.0, -1.104, None), "3": (-0.884, -1.104, None),
+                            "4": (-0.884, 1.104, None), "5": (0.0, 1.104, None), "6": (0.884, 1.104, None)},
+        # LIS2DUX12 (DS14071 table 1 and fig 19): pin 1 top-left, numbered
+        # counterclockwise: 1-4 down the left side, 5-6 bottom, 7-10 up the right, 11-12 top.
+        "LIS2DUX12_LGA-12_2x2": {"1": (-0.7625, -0.75, None), "2": (-0.7625, -0.25, None), "3": (-0.7625, 0.25, None),
+                                 "4": (-0.7625, 0.75, None), "5": (-0.25, 0.7625, None), "6": (0.25, 0.7625, None),
+                                 "7": (0.7625, 0.75, None), "8": (0.7625, 0.25, None), "9": (0.7625, -0.25, None),
+                                 "10": (0.7625, -0.75, None), "11": (0.25, -0.7625, None), "12": (-0.25, -0.7625, None)},
+        # Two-terminal parts: pad 1 on the left.
+        "H7VL10B_DFN1006-2L": {"1": (-0.425, 0.0, None), "2": (0.425, 0.0, None)},
+        "NCP15_0402_Murata": {"1": (-0.425, 0.0, None), "2": (0.425, 0.0, None)},
+    }
+
+    def test_pad_numbers_sit_at_datasheet_positions(self):
+        for name, expected in self.PAD_POSITIONS.items():
+            p = pads("toothsayer.pretty", name)
+            self.assertEqual(set(p), set(expected), name)
+            for num, (ex, ey, side) in expected.items():
+                points = outline(p[num])
+                cx = (min(q[0] for q in points) + max(q[0] for q in points)) / 2
+                cy = (min(q[1] for q in points) + max(q[1] for q in points)) / 2
+                where = "%s pad %s at (%.3f, %.3f)" % (name, num, cx, cy)
+                self.assertAlmostEqual(cx, ex, delta=0.01, msg=where)
+                if ey is not None:
+                    self.assertAlmostEqual(cy, ey, delta=0.01, msg=where)
+                if side == "+":
+                    self.assertGreater(cy, 0.2, where)  # bottom row in the top view
+                elif side == "-":
+                    self.assertLess(cy, -0.2, where)  # top row in the top view
+
     # The schematic must use the corrected footprints.
     def test_parts_use_corrected_footprints(self):
         nl = Netlist(NETLIST)
