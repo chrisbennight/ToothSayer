@@ -7,6 +7,7 @@ protects; see hardware/rev-a/README.md and GitHub issue #13.
 """
 
 import pathlib
+import re
 import unittest
 
 NETLIST = pathlib.Path(__file__).resolve().parents[1] / "kicad" / "toothsayer_rev_a.net"
@@ -18,6 +19,10 @@ SUPPLIED_BY_US = "JLCPCB, part supplied by us (buy from DigiKey)"
 NOT_FITTED = "Not fitted"
 BARE_PAD = "No part (bare pad)"
 ASSEMBLY_VALUES = (BY_JLCPCB, SUPPLIED_BY_US, NOT_FITTED, BARE_PAD)
+# An LCSC part number is "C" followed by digits, such as C52923.
+LCSC_NUMBER = re.compile(r"C[0-9]+")
+# Reference prefixes of the bare pads: test points, cell pads, charging contacts.
+BARE_PAD_PREFIXES = ("TP", "BT", "J")
 
 
 def parse_sexpr(text):
@@ -257,7 +262,7 @@ class RevisionANetlistTest(unittest.TestCase):
         for ref, comp in self.nl.components.items():
             if ref.startswith("#") or comp["fields"].get("Assembly") in (NOT_FITTED, BARE_PAD):
                 continue
-            self.assertTrue(comp["fields"].get("LCSC", "").startswith("C"), "%s has no LCSC number" % ref)
+            self.assertRegex(comp["fields"].get("LCSC", ""), LCSC_NUMBER.pattern + "$", "%s has no LCSC number" % ref)
 
     # Every part says how it gets onto the board, and the instruction agrees
     # with its LCSC number: the BOM is the assembler's only machine-readable
@@ -268,17 +273,21 @@ class RevisionANetlistTest(unittest.TestCase):
                 continue
             assembly = comp["fields"].get("Assembly", BY_JLCPCB)
             self.assertIn(assembly, ASSEMBLY_VALUES, ref)
-            has_lcsc = comp["fields"].get("LCSC", "").startswith("C")
-            self.assertEqual(has_lcsc, assembly in (BY_JLCPCB, SUPPLIED_BY_US), ref)
+            lcsc = comp["fields"].get("LCSC", "")
+            if assembly in (BY_JLCPCB, SUPPLIED_BY_US):
+                self.assertTrue(LCSC_NUMBER.fullmatch(lcsc), "%s needs an LCSC number, has %r" % (ref, lcsc))
+            else:
+                self.assertEqual(lcsc, "", "%s is not placed, so it must have no LCSC number" % ref)
 
     def test_assembly_instructions_for_special_parts(self):
         fields = {ref: comp["fields"].get("Assembly", BY_JLCPCB) for ref, comp in self.nl.components.items() if not ref.startswith("#")}
         self.assertEqual(fields["U4"], SUPPLIED_BY_US)  # SDV01-003: no JLCPCB stock
         self.assertEqual(fields["C9"], NOT_FITTED)  # antenna tuning, fitted only after measurement
         self.assertEqual(fields["C10"], NOT_FITTED)
+        # Bare pads are exactly the test points, cell pads and charging
+        # contacts; no real part may be marked as one.
         for ref, value in fields.items():
-            if ref.startswith(("TP", "BT", "J")):
-                self.assertEqual(value, BARE_PAD, ref)
+            self.assertEqual(value == BARE_PAD, ref.startswith(BARE_PAD_PREFIXES), ref)
         self.assertEqual(sorted(r for r, v in fields.items() if v == SUPPLIED_BY_US), ["U4"])
         self.assertEqual(sorted(r for r, v in fields.items() if v == NOT_FITTED), ["C10", "C9"])
 
