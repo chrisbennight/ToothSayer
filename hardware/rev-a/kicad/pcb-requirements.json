@@ -408,6 +408,48 @@
               "kind": "evidence_required",
               "evidence": "Firmware review and a bench measurement of VRAIL across every firmware state."
             }
+          },
+          {
+            "id": "rail_never_above_3v1",
+            "statement": "Firmware never sets the LDO above 3.1 V, the rail limit recorded for VRAIL; it keeps margin below the speech sensor's 3.6 V absolute maximum (the LDO can be set to 3.7 V).",
+            "required_from": "measured_acceptance",
+            "sources": [
+              {
+                "document": "Goertek SDV01-003 datasheet v1.2, sha256 68ac6a6ba554",
+                "section": "Table 6 (p9)",
+                "statement": "Supply Voltage, all pins: -0.3 to +3.6 V absolute maximum."
+              },
+              {
+                "document": "ToothSayer revision A requirements (this file)",
+                "section": "rails: VRAIL",
+                "statement": "VRAIL nominal 3.0 V, max 3.1 V."
+              }
+            ],
+            "expectation": {
+              "kind": "evidence_required",
+              "evidence": "Firmware review and a bench measurement of VRAIL across every firmware state, against the 3.1 V rail limit."
+            }
+          },
+          {
+            "id": "ldo_input_from_pmid",
+            "statement": "The LDO's input VINLS is on PMID, with its input capacitor.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "TI BQ25157 datasheet ZHCSLW6A (SLUSEC5), sha256 6cb806ab85a0",
+                "section": "Table 7-1, VINLS (p6)",
+                "statement": "Input to the Load Switch / LDO output. Connect at least 1 µF of ceramic capacitance from this pin to ground."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "vinls",
+                "pmid_a2",
+                "pmid_b2",
+                "vinls_cap"
+              ]
+            }
           }
         ]
       },
@@ -562,6 +604,26 @@
                 "ts",
                 "ntc",
                 "parallel"
+              ]
+            }
+          },
+          {
+            "id": "thermistor_returns",
+            "statement": "The thermistor and its parallel resistor return to the charger's ground.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "TI BQ25157 datasheet ZHCSLW6A (SLUSEC5), sha256 6cb806ab85a0",
+                "section": "Table 7-1, TS (p6)",
+                "statement": "Connect TS to a 10-kΩ NTC thermistor in parallel to a 10-kΩ resistor."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "ntc_return",
+                "parallel_return",
+                "charger_gnd"
               ]
             }
           }
@@ -924,6 +986,27 @@
             }
           }
         },
+        "ldo_input_from_pmid": {
+          "kind": "native_connectivity",
+          "pins": {
+            "pmid_a2": {
+              "reference": "U2",
+              "pin": "A2"
+            },
+            "pmid_b2": {
+              "reference": "U2",
+              "pin": "B2"
+            },
+            "vinls": {
+              "reference": "U2",
+              "pin": "E4"
+            },
+            "vinls_cap": {
+              "reference": "C5",
+              "pin": "1"
+            }
+          }
+        },
         "module_supply": {
           "kind": "native_connectivity",
           "pins": {
@@ -1164,6 +1247,23 @@
             "ts": {
               "reference": "U2",
               "pin": "B4"
+            }
+          }
+        },
+        "thermistor_returns": {
+          "kind": "native_connectivity",
+          "pins": {
+            "charger_gnd": {
+              "reference": "U2",
+              "pin": "A4"
+            },
+            "ntc_return": {
+              "reference": "TH1",
+              "pin": "2"
+            },
+            "parallel_return": {
+              "reference": "R1",
+              "pin": "2"
             }
           }
         }

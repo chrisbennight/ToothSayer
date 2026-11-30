@@ -29,8 +29,10 @@ class RequirementsTest(unittest.TestCase):
 
     # Every physical part is accounted for by exactly one function.
     def test_every_part_belongs_to_one_function(self):
+        implementation = self.assessment["implementation"]["functions"]
+        self.assertEqual(sorted(implementation), sorted(f["id"] for f in self.assessment["functions"]))
         assigned = []
-        for refs in self.assessment["implementation"]["functions"].values():
+        for refs in implementation.values():
             assigned.extend(refs)
         physical = sorted(ref for ref in self.nl.components if not ref.startswith("#"))
         self.assertEqual(sorted(assigned), physical)
@@ -62,13 +64,16 @@ class RequirementsTest(unittest.TestCase):
             self.assertTrue(criterion["sources"], criterion["id"])
             self.assertIn(criterion["required_from"], stages, criterion["id"])
 
-    # Decoupling capacitors carry a placement rule next to the pin they serve.
+    # Decoupling capacitors carry a placement rule next to the pin they
+    # serve, and that pin is on the capacitor's net.
     def test_decoupling_capacitors_have_placement_rules(self):
-        rules = {rule["reference"]: rule["to_reference"] for rule in self.req["proximity"]}
-        expected = {"C1": "U2", "C2": "U2", "C3": "U2", "C4": "U2", "C5": "U2", "C6": "U2",
-                    "C7": "U3", "C8": "U1", "C11": "U4", "C12": "U5"}
-        for cap, chip in expected.items():
-            self.assertEqual(rules.get(cap), chip, cap)
+        rules = {rule["reference"]: (rule["to_reference"], rule.get("to_pad")) for rule in self.req["proximity"]}
+        expected = {"C1": ("U2", "A1"), "C2": ("U2", "A2"), "C3": ("U2", "A3"), "C4": ("U2", "D1"),
+                    "C5": ("U2", "E4"), "C6": ("U2", "D4"), "C7": ("U3", "1"), "C8": ("U1", "42"),
+                    "C11": ("U4", "1"), "C12": ("U5", "9")}
+        for cap, (chip, pad) in expected.items():
+            self.assertEqual(rules.get(cap), (chip, pad), cap)
+            self.assertEqual(self.nl.net_of(cap, 1), self.nl.net_of(chip, pad), cap)
 
 
 if __name__ == "__main__":

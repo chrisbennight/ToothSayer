@@ -153,7 +153,7 @@
       (embedded_fonts no)))
   (symbol
     (lib_id "Connector:TestPoint")
-    (at 115.57 99.06 0)
+    (at 135.89 99.06 0)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -162,37 +162,37 @@
     (fields_autoplaced yes)
     (uuid 728ca7d2-5dc3-5c62-9ee2-d9633ce94242)
     (property "Reference" "TP10"
-      (at 115.57 96.52 0)
+      (at 135.89 96.52 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Value" "I2C_SDA"
-      (at 115.57 101.60000000000001 0)
+      (at 135.89 101.60000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-      (at 115.57 99.06 0)
+      (at 135.89 99.06 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "~"
-      (at 115.57 99.06 0)
+      (at 135.89 99.06 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" "test point"
-      (at 115.57 99.06 0)
+      (at 135.89 99.06 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Assembly" "No part (bare pad)"
-      (at 115.57 104.14 0)
+      (at 135.89 104.14 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -201,12 +201,12 @@
       (uuid 0abf8dc9-8ead-50fb-b78b-74a79a88f8fa))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/2fffec6c-1d6a-5dfa-b13a-0390a47b9e32"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/2fffec6c-1d6a-5dfa-b13a-0390a47b9e32"
           (reference "TP10")
           (unit 1)))))
   (symbol
     (lib_id "Connector:TestPoint")
-    (at 157.48 100.33 0)
+    (at 115.57 100.33 0)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -215,37 +215,37 @@
     (fields_autoplaced yes)
     (uuid 10e8fd1a-cc21-56a1-916a-1c5f5a498902)
     (property "Reference" "TP3"
-      (at 157.48 97.78999999999999 0)
+      (at 115.57 97.78999999999999 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Value" "SWDIO"
-      (at 157.48 102.87 0)
+      (at 115.57 102.87 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-      (at 157.48 100.33 0)
+      (at 115.57 100.33 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "~"
-      (at 157.48 100.33 0)
+      (at 115.57 100.33 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" "test point"
-      (at 157.48 100.33 0)
+      (at 115.57 100.33 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Assembly" "No part (bare pad)"
-      (at 157.48 105.41 0)
+      (at 115.57 105.41 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -254,12 +254,12 @@
       (uuid b117e465-2ce7-5133-857c-4246f88671bd))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/2fffec6c-1d6a-5dfa-b13a-0390a47b9e32"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/2fffec6c-1d6a-5dfa-b13a-0390a47b9e32"
           (reference "TP3")
           (unit 1)))))
   (symbol
     (lib_id "Connector:TestPoint")
-    (at 177.8 106.68 0)
+    (at 184.15 105.41 0)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -268,37 +268,37 @@
     (fields_autoplaced yes)
     (uuid b10248e8-afed-56a5-b7fc-b157f5f6112d)
     (property "Reference" "TP4"
-      (at 177.8 104.14 0)
+      (at 184.15 102.86999999999999 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Value" "SWDCLK"
-      (at 177.8 109.22000000000001 0)
+      (at 184.15 107.95 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-      (at 177.8 106.68 0)
+      (at 184.15 105.41 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "~"
-      (at 177.8 106.68 0)
+      (at 184.15 105.41 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" "test point"
-      (at 177.8 106.68 0)
+      (at 184.15 105.41 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Assembly" "No part (bare pad)"
-      (at 177.8 111.76 0)
+      (at 184.15 110.49 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -307,12 +307,12 @@
       (uuid b63ae25e-639a-5689-858d-080442f07778))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/2fffec6c-1d6a-5dfa-b13a-0390a47b9e32"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/2fffec6c-1d6a-5dfa-b13a-0390a47b9e32"
           (reference "TP4")
           (unit 1)))))
   (symbol
     (lib_id "Connector:TestPoint")
-    (at 147.32 100.33 0)
+    (at 156.21 99.06 0)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -321,37 +321,37 @@
     (fields_autoplaced yes)
     (uuid 5b30f772-f51b-5823-8d0a-fd7e03b3ae54)
     (property "Reference" "TP5"
-      (at 147.32 97.78999999999999 0)
+      (at 156.21 96.52 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Value" "NRESET"
-      (at 147.32 102.87 0)
+      (at 156.21 101.60000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-      (at 147.32 100.33 0)
+      (at 156.21 99.06 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "~"
-      (at 147.32 100.33 0)
+      (at 156.21 99.06 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" "test point"
-      (at 147.32 100.33 0)
+      (at 156.21 99.06 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Assembly" "No part (bare pad)"
-      (at 147.32 105.41 0)
+      (at 156.21 104.14 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -360,12 +360,12 @@
       (uuid a0702224-cf16-56a1-bc16-8562412470b7))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/2fffec6c-1d6a-5dfa-b13a-0390a47b9e32"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/2fffec6c-1d6a-5dfa-b13a-0390a47b9e32"
           (reference "TP5")
           (unit 1)))))
   (symbol
     (lib_id "Connector:TestPoint")
-    (at 185.42 106.68 0)
+    (at 168.91 105.41 0)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -374,37 +374,37 @@
     (fields_autoplaced yes)
     (uuid 2946e1b8-ab95-5cef-9804-3539b429a3c0)
     (property "Reference" "TP6"
-      (at 185.42 104.14 0)
+      (at 168.91 102.86999999999999 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Value" "VRAIL"
-      (at 185.42 109.22000000000001 0)
+      (at 168.91 107.95 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-      (at 185.42 106.68 0)
+      (at 168.91 105.41 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "~"
-      (at 185.42 106.68 0)
+      (at 168.91 105.41 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" "test point"
-      (at 185.42 106.68 0)
+      (at 168.91 105.41 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Assembly" "No part (bare pad)"
-      (at 185.42 111.76 0)
+      (at 168.91 110.49 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -413,12 +413,12 @@
       (uuid 55f9de2d-7500-540b-9924-b6bd3d2e8bda))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/2fffec6c-1d6a-5dfa-b13a-0390a47b9e32"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/2fffec6c-1d6a-5dfa-b13a-0390a47b9e32"
           (reference "TP6")
           (unit 1)))))
   (symbol
     (lib_id "Connector:TestPoint")
-    (at 170.18 101.6 0)
+    (at 176.53 100.33 0)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -427,37 +427,37 @@
     (fields_autoplaced yes)
     (uuid 990a8b38-6eba-57c3-b451-abd9020fcbda)
     (property "Reference" "TP7"
-      (at 170.18 99.05999999999999 0)
+      (at 176.53 97.78999999999999 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Value" "GND"
-      (at 170.18 104.14 0)
+      (at 176.53 102.87 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-      (at 170.18 101.6 0)
+      (at 176.53 100.33 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "~"
-      (at 170.18 101.6 0)
+      (at 176.53 100.33 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" "test point"
-      (at 170.18 101.6 0)
+      (at 176.53 100.33 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Assembly" "No part (bare pad)"
-      (at 170.18 106.67999999999999 0)
+      (at 176.53 105.41 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -466,12 +466,12 @@
       (uuid bd14a367-389a-54d0-89c1-5c32f1e626ba))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/2fffec6c-1d6a-5dfa-b13a-0390a47b9e32"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/2fffec6c-1d6a-5dfa-b13a-0390a47b9e32"
           (reference "TP7")
           (unit 1)))))
   (symbol
     (lib_id "Connector:TestPoint")
-    (at 127.0 101.6 0)
+    (at 125.73 100.33 0)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -480,37 +480,37 @@
     (fields_autoplaced yes)
     (uuid 2ddf4853-c0a0-537f-9a40-9808c58dca97)
     (property "Reference" "TP8"
-      (at 127.0 99.05999999999999 0)
+      (at 125.73 97.78999999999999 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Value" "PMID"
-      (at 127.0 104.14 0)
+      (at 125.73 102.87 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-      (at 127.0 101.6 0)
+      (at 125.73 100.33 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "~"
-      (at 127.0 101.6 0)
+      (at 125.73 100.33 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" "test point"
-      (at 127.0 101.6 0)
+      (at 125.73 100.33 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Assembly" "No part (bare pad)"
-      (at 127.0 106.67999999999999 0)
+      (at 125.73 105.41 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -519,12 +519,12 @@
       (uuid f24424f3-c3d9-5665-adf1-272993010e16))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/2fffec6c-1d6a-5dfa-b13a-0390a47b9e32"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/2fffec6c-1d6a-5dfa-b13a-0390a47b9e32"
           (reference "TP8")
           (unit 1)))))
   (symbol
     (lib_id "Connector:TestPoint")
-    (at 137.16 99.06 0)
+    (at 146.05 99.06 0)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -533,37 +533,37 @@
     (fields_autoplaced yes)
     (uuid 1c3e81b7-7c80-5b99-9808-994d82781923)
     (property "Reference" "TP9"
-      (at 137.16 96.52 0)
+      (at 146.05 96.52 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Value" "I2C_SCL"
-      (at 137.16 101.60000000000001 0)
+      (at 146.05 101.60000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-      (at 137.16 99.06 0)
+      (at 146.05 99.06 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "~"
-      (at 137.16 99.06 0)
+      (at 146.05 99.06 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" "test point"
-      (at 137.16 99.06 0)
+      (at 146.05 99.06 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Assembly" "No part (bare pad)"
-      (at 137.16 104.14 0)
+      (at 146.05 104.14 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -572,102 +572,102 @@
       (uuid db0625f0-f0e6-551a-8f29-7023a88bbff1))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/2fffec6c-1d6a-5dfa-b13a-0390a47b9e32"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/2fffec6c-1d6a-5dfa-b13a-0390a47b9e32"
           (reference "TP9")
           (unit 1)))))
   (global_label "I2C_SDA"
     (shape bidirectional)
-    (at 115.57 99.06 270)
+    (at 135.89 99.06 270)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid 54634abc-da34-50f9-b541-7d5a8794e980))
+    (uuid 544eeffd-5b8f-58bb-bd0a-c821c645133c))
   (global_label "SWDIO"
     (shape bidirectional)
-    (at 157.48 100.33 270)
+    (at 115.57 100.33 270)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid 605f66b9-96d9-5699-8fa5-cfbc6716027b))
+    (uuid 1fe9efd4-4ecc-59cb-bf72-b4e7280bfa0e))
   (global_label "SWDCLK"
     (shape bidirectional)
-    (at 177.8 106.68 270)
+    (at 184.15 105.41 270)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid 4565d4e4-12dc-57fa-a48f-65e9b0098c15))
+    (uuid 97bb955e-1036-5c12-8d70-71019f15aa5f))
   (global_label "NRESET"
     (shape bidirectional)
-    (at 147.32 100.33 270)
+    (at 156.21 99.06 270)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid d428ef54-b582-539f-84d5-e505c8ba4e88))
+    (uuid 9f86a97f-176e-58ec-a902-07bc07f67cf4))
   (global_label "VRAIL"
     (shape bidirectional)
-    (at 185.42 106.68 270)
+    (at 168.91 105.41 270)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid e16ac106-545a-592b-b60b-3207f759edcd))
+    (uuid f5781451-6148-5bb0-8e7d-645a67cc1cca))
   (symbol
     (lib_id "power:GND")
-    (at 170.18 101.6 0.0)
+    (at 176.53 100.33 0.0)
     (unit 1)
     (exclude_from_sim yes)
     (in_bom no)
     (on_board yes)
     (dnp no)
     (fields_autoplaced yes)
-    (uuid a0601a5d-63d5-5f16-9584-e442a1aadeaa)
+    (uuid 0ef8dbe7-8f90-560c-95c1-db015ab6b259)
     (property "Reference" "#PWR031"
-      (at 170.18 100.33 0)
+      (at 176.53 99.06 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Value" "GND"
-      (at 170.18 97.78999999999999 0)
+      (at 176.53 96.52 0)
       (effects
         (font
           (size 1.27 1.27))))
     (property "Footprint" ""
-      (at 170.18 101.6 0)
+      (at 176.53 100.33 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" ""
-      (at 170.18 101.6 0)
+      (at 176.53 100.33 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid 86efbf2c-02e4-513d-9b10-2c181469028a))
+      (uuid 2d74b867-89a5-585a-ae5f-c92d7c7c59f4))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/2fffec6c-1d6a-5dfa-b13a-0390a47b9e32"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/2fffec6c-1d6a-5dfa-b13a-0390a47b9e32"
           (reference "#PWR031")
           (unit 1)))))
   (global_label "PMID"
     (shape bidirectional)
-    (at 127.0 101.6 270)
+    (at 125.73 100.33 270)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid ccadaf07-3a7f-5804-b2e3-9c5ce1b0f2a7))
+    (uuid f28efeaf-2d76-57fc-b769-547c8ea44dea))
   (global_label "I2C_SCL"
     (shape bidirectional)
-    (at 137.16 99.06 270)
+    (at 146.05 99.06 270)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid 533d295b-2ce0-5845-a9f6-9a9476ab89bb)))
+    (uuid 5f0b32d8-7ee1-5068-bbf6-1409b8597e6f)))

@@ -123,8 +123,11 @@ def charger(vin, pmid, vbat, vrail, gnd, sda, scl, chg_int_n, chg_lp_n, chg_pg_n
     # at its working voltage, read from Samsung's DC-bias curves (typical):
     #   C1 IN, 5 V: at least 1 uF. A 1 uF 25 V 0402 keeps about 0.43 uF, so
     #     this is the 25 V 10 uF 0603 already used for C2.
-    #   C2 PMID, up to 6.2 V: at least 3 uF; C5 on the same net adds about
-    #     2.5-3.2 uF, so PMID meets this even before counting C2.
+    #   C2 PMID, 5 V from the stand (6.2 V at the input's over-voltage
+    #     limit): at least 3 uF after derating. C5 on the same net keeps
+    #     about 3.2 uF at 5 V by itself; at 6.2 V it keeps about 2.5 uF and
+    #     C2 must supply the rest. No curve was found for C2's part, so
+    #     measure PMID's capacitance at bring-up.
     #   C3 BAT, up to 4.35 V: at least 1 uF; a 4.7 uF 10 V 0402 keeps about
     #     1.4 uF at 4.2 V.
     #   C5 VINLS (on PMID): at least 1 uF; a 10 uF 10 V 0603 keeps about

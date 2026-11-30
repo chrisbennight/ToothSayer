@@ -495,7 +495,7 @@
       (uuid 253f6036-22dd-5a52-8e14-158fe234efc4))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/99a1dd41-3dd8-59ec-b89f-74aef453a2a5"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/99a1dd41-3dd8-59ec-b89f-74aef453a2a5"
           (reference "BT1")
           (unit 1)))))
   (symbol
@@ -548,7 +548,7 @@
       (uuid b4e7d752-a469-5b99-b450-1402e506f7bb))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/99a1dd41-3dd8-59ec-b89f-74aef453a2a5"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/99a1dd41-3dd8-59ec-b89f-74aef453a2a5"
           (reference "BT2")
           (unit 1)))))
   (symbol
@@ -604,7 +604,7 @@
       (uuid 5c065a1f-9e29-5ce0-a538-96ba3c0101a9))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/99a1dd41-3dd8-59ec-b89f-74aef453a2a5"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/99a1dd41-3dd8-59ec-b89f-74aef453a2a5"
           (reference "C7")
           (unit 1)))))
   (symbol
@@ -660,7 +660,7 @@
       (uuid 1a184612-5dff-572e-b1fa-dc17711fd38e))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/99a1dd41-3dd8-59ec-b89f-74aef453a2a5"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/99a1dd41-3dd8-59ec-b89f-74aef453a2a5"
           (reference "R4")
           (unit 1)))))
   (symbol
@@ -713,7 +713,7 @@
       (uuid 1c436cf0-9dd0-55c4-b5bc-2d8b2f02a287))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/99a1dd41-3dd8-59ec-b89f-74aef453a2a5"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/99a1dd41-3dd8-59ec-b89f-74aef453a2a5"
           (reference "TP1")
           (unit 1)))))
   (symbol
@@ -766,7 +766,7 @@
       (uuid 9a225c4a-7290-5dd0-b9b5-4a26644dd5d9))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/99a1dd41-3dd8-59ec-b89f-74aef453a2a5"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/99a1dd41-3dd8-59ec-b89f-74aef453a2a5"
           (reference "TP2")
           (unit 1)))))
   (symbol
@@ -827,7 +827,7 @@
       (uuid 571a5643-84ba-5de8-b37a-1ad98fb8aa07))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/99a1dd41-3dd8-59ec-b89f-74aef453a2a5"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/99a1dd41-3dd8-59ec-b89f-74aef453a2a5"
           (reference "U3")
           (unit 1)))))
   (wire
@@ -915,7 +915,7 @@
       (uuid 4cd88992-8975-5a17-969a-3f1cc7c6a558))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/99a1dd41-3dd8-59ec-b89f-74aef453a2a5"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/99a1dd41-3dd8-59ec-b89f-74aef453a2a5"
           (reference "#PWR001")
           (unit 1)))))
   (global_label "PROT_VDD"
@@ -979,7 +979,7 @@
       (uuid 5dac3eeb-e1ae-5600-bb51-66ebfe41c72d))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/99a1dd41-3dd8-59ec-b89f-74aef453a2a5"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/99a1dd41-3dd8-59ec-b89f-74aef453a2a5"
           (reference "#PWR002")
           (unit 1)))))
   (global_label "CELL_N"

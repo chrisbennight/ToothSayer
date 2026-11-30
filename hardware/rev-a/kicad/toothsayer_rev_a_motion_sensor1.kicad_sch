@@ -432,7 +432,7 @@
       (uuid 120c69af-a1d1-5fee-85ae-c05db77da766))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
           (reference "C12")
           (unit 1)))))
   (symbol
@@ -507,7 +507,7 @@
       (uuid c1134f9b-7e41-5aec-acff-836ded8ffaa6))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
           (reference "U5")
           (unit 1)))))
   (global_label "VDD_ACC"
@@ -555,7 +555,7 @@
       (uuid 6c3062ec-6136-5f38-a6b3-ccc2b9189664))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
           (reference "#PWR024")
           (unit 1)))))
   (global_label "I2C_SCL"
@@ -603,7 +603,7 @@
       (uuid 2f90f784-1cc5-5996-b6ee-2ccd70bbffae))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
           (reference "#PWR025")
           (unit 1)))))
   (global_label "I2C_SDA"
@@ -651,7 +651,7 @@
       (uuid a1e6d742-35d9-5290-97b3-eab06a199a66))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
           (reference "#PWR026")
           (unit 1)))))
   (symbol
@@ -691,7 +691,7 @@
       (uuid 7857757b-aed8-53ee-bfcc-b6f1b9d02e3e))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
           (reference "#PWR027")
           (unit 1)))))
   (symbol
@@ -731,7 +731,7 @@
       (uuid d1860408-08b2-5447-9091-1409e6a768ce))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/7f2ed473-7b1a-514e-9fc3-f70d2d7f465e"
           (reference "#PWR028")
           (unit 1)))))
   (global_label "VDD_ACC"

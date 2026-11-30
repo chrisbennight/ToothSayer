@@ -5,14 +5,14 @@ before layout. It covers every component value and the checks the PCB service
 ran on the saved design. It is a paper review: nothing here has been built or
 measured, and nothing here shows the device is safe to wear.
 
-Reviewed design: PCB service project `toothsayer-rev-a-b71b5f`, revision 20
+Reviewed design: PCB service project `toothsayer-rev-a-b71b5f`, revision 23
 (the KiCad files in [kicad/](kicad/)).
 
 ## Checks that ran
 
 | Check | Result |
 |---|---|
-| Functional assessment, design-review stage (`check.assessment`) | Ready. 24 mandatory criteria passed; none failed. Three criteria need bench measurement and can't be decided before a board exists (see [Still open](#still-open)). |
+| Functional assessment, design-review stage (`check.assessment`) | Ready. 26 mandatory criteria passed; none failed. Four criteria need bench measurement and can't be decided before a board exists (see [Still open](#still-open)). |
 | Datasheet check (`check.datasheets`) | 0 findings. The pin tables of U1-U5 (67 pins) match the recorded manufacturer pin tables, and every rail stays within the recorded voltage limits. |
 | Electrical rules check (ERC), KiCad 10.0.7 | 0 errors. The warnings are symbol-library copy mismatches and the imported symbols' "unspecified" pin types. |
 | Repository tests | Netlist, footprint and requirements tests; see [README](README.md#checks). |
@@ -38,7 +38,7 @@ part's ±10-20 % tolerance.
 | Ref | Pin | Requirement | Was | Kept | Now | Kept |
 |---|---|---|---|---|---|---|
 | C1 | IN, 5 V | at least 1 µF | 1 µF 25 V 0402 | about 0.43 µF | 10 µF 25 V 0603 (same part as C2) | not read; see note |
-| C2 | PMID, up to 6.2 V | at least 3 µF after derating | 10 µF 25 V 0603 | not read; see note | unchanged | C5 on the same net adds about 2.5-3.2 µF |
+| C2 | PMID, 5 V (6.2 V at the over-voltage limit) | at least 3 µF after derating | 10 µF 25 V 0603 | not read; see note | unchanged | C5 on the same net adds about 3.2 µF at 5 V and 2.5 µF at 6.2 V |
 | C3 | BAT, up to 4.35 V | at least 1 µF | 1 µF 25 V 0402 | about 0.5 µF | 4.7 µF 10 V 0402 | about 1.4 µF |
 | C5 | VINLS (on PMID), 5-6.2 V | at least 1 µF | 1 µF 25 V 0402 | about 0.43 µF | 10 µF 10 V 0603 | about 3.2 µF at 5 V, 2.5 µF at 6.2 V |
 | C6 | LS/LDO output, 3.0 V | 2.2 µF after derating, for stability | 2.2 µF 6.3 V 0402 | about 1.1 µF | 10 µF 10 V 0603 | about 4.8 µF |
@@ -49,7 +49,9 @@ Curves used (Samsung characteristic data sheets): CL05A105KA5NQNC (1 µF 25 V
 0402) and CL10A106KP8NNNC (10 µF 10 V 0603). No part-specific curve was found
 for CL10A106MA8NRNC (10 µF 25 V 0603, C1 and C2). A 25 V part keeps more
 than a 10 V part of the same size, so C1 is expected to keep well over 1 µF;
-confirm both at bring-up. PMID's 3 µF is met by C5 even without counting C2.
+confirm both at bring-up. At the 5 V working voltage PMID's 3 µF is met by C5
+alone. At the 6.2 V over-voltage limit C5 keeps about 2.5 µF, so meeting 3 µF
+there depends on C2's unmeasured share; measure PMID at bring-up.
 
 Larger input capacitance on IN draws a larger current spike when the contacts
 touch the charging stand. That is a question for the stand's supply in #12.
@@ -111,8 +113,8 @@ These criteria are recorded with their sources but need a built board:
 
 - the charging contacts carry no voltage, and no current flows out of the
   cell through them, when the device is off the stand;
-- firmware never sets the LDO above 3.6 V, the speech sensor's absolute
-  maximum;
+- firmware never sets the LDO above 3.1 V, the rail limit recorded for VRAIL,
+  nor above 3.6 V, the speech sensor's absolute maximum (two criteria);
 - the antenna is tuned with a NanoVNA in a mouth-like medium.
 
 Also for layout and the enclosure (#12, #14): the module's antenna at a board

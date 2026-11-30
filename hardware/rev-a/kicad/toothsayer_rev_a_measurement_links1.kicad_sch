@@ -142,7 +142,7 @@
       (uuid c6abb098-e4f1-5679-b116-f55b50352ea3))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/0301b6bc-23f3-5ab8-8c34-3075c76c8f10"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/0301b6bc-23f3-5ab8-8c34-3075c76c8f10"
           (reference "R5")
           (unit 1)))))
   (symbol
@@ -197,7 +197,7 @@
       (uuid 88ea1529-67a1-5146-9587-3cebea2cae9b))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/0301b6bc-23f3-5ab8-8c34-3075c76c8f10"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/0301b6bc-23f3-5ab8-8c34-3075c76c8f10"
           (reference "R6")
           (unit 1)))))
   (symbol
@@ -252,7 +252,7 @@
       (uuid 75e86191-256b-5171-adcb-577de0d31564))
     (instances
       (project "toothsayer_rev_a"
-        (path "/fa1514d9-93a6-4886-b4ac-775bb45fb593/0301b6bc-23f3-5ab8-8c34-3075c76c8f10"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/0301b6bc-23f3-5ab8-8c34-3075c76c8f10"
           (reference "R7")
           (unit 1)))))
   (global_label "VRAIL"
