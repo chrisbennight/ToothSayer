@@ -220,6 +220,22 @@
               "kind": "evidence_required",
               "evidence": "Bench measurement on an assembled board with a cell fitted: voltage across J1-J2 and current out of J1 with the contacts open and loaded."
             }
+          },
+          {
+            "id": "contact_voltage_decay",
+            "statement": "After the device is lifted off the stand, the voltage across the charging contacts falls below 0.1 V; the decay time is recorded.",
+            "required_from": "measured_acceptance",
+            "sources": [
+              {
+                "document": "chrisbennight/ToothSayer issue #13",
+                "section": "Charging",
+                "statement": "With the device off the stand, the contacts must carry no voltage and no current may flow out of the battery through them."
+              }
+            ],
+            "expectation": {
+              "kind": "evidence_required",
+              "evidence": "Oscilloscope capture of the J1-J2 voltage from the moment of undocking until it falls below 0.1 V, with a cell fitted. The input capacitor C1 (10 µF) holds charge after undocking until the charger's input and D1 discharge it."
+            }
           }
         ]
       },
@@ -305,6 +321,27 @@
                 "prot_supply"
               ]
             }
+          },
+          {
+            "id": "charge_settings_match_cell",
+            "statement": "Before the first charge, the charger's programmed charge voltage and current, and its power-on defaults (4.20 V, 10 mA), are within the fitted cell's datasheet limits; the planned setting is 4.15 V.",
+            "required_from": "measured_acceptance",
+            "sources": [
+              {
+                "document": "chrisbennight/ToothSayer issue #13",
+                "section": "Charger settings",
+                "statement": "The charger's I2C watchdog returns all settings to defaults (4.20 V, 10 mA); the defaults are within the cells' limits."
+              },
+              {
+                "document": "TI BQ25157 datasheet ZHCSLW6A (SLUSEC5), sha256 6cb806ab85a0",
+                "section": "Watchdog timers",
+                "statement": "Settings return to defaults after 25 to 50 s without an I2C transaction."
+              }
+            ],
+            "expectation": {
+              "kind": "evidence_required",
+              "evidence": "The fitted cell's datasheet limits compared with the firmware's charger configuration and the BQ25157 register defaults, then a bench charge measured at the cell."
+            }
           }
         ]
       },
@@ -350,7 +387,9 @@
               "interfaces": [
                 "link",
                 "vdd1",
-                "vdd4"
+                "vdd4",
+                "vdd2",
+                "vdd3"
               ]
             }
           },
@@ -474,7 +513,8 @@
                 "module",
                 "charger",
                 "sensor",
-                "pullup"
+                "pullup",
+                "probe_pad"
               ]
             }
           },
@@ -495,7 +535,8 @@
                 "module",
                 "charger",
                 "sensor",
-                "pullup"
+                "pullup",
+                "probe_pad"
               ]
             }
           },
@@ -625,6 +666,27 @@
                 "parallel_return",
                 "charger_gnd"
               ]
+            }
+          },
+          {
+            "id": "charging_stops_out_of_range",
+            "statement": "Charging stops when the thermistor is below about 0 °C or above about 45 °C, and resumes inside that range.",
+            "required_from": "measured_acceptance",
+            "sources": [
+              {
+                "document": "TI BQ25157 datasheet ZHCSLW6A (SLUSEC5), sha256 6cb806ab85a0",
+                "section": "Table 7-1, TS (p6)",
+                "statement": "Battery Pack NTC Monitor. Connect TS to a 10-kΩ NTC thermistor in parallel to a 10-kΩ resistor."
+              },
+              {
+                "document": "chrisbennight/ToothSayer issue #13",
+                "section": "Charger settings",
+                "statement": "The charger refuses to charge outside the cell's safe temperature range."
+              }
+            ],
+            "expectation": {
+              "kind": "evidence_required",
+              "evidence": "Bench measurement of charge current while the thermistor TH1 is cooled and heated through the thresholds, with the cell's temperature measured independently."
             }
           }
         ]
@@ -1018,6 +1080,14 @@
               "reference": "U1",
               "pin": "42"
             },
+            "vdd2": {
+              "reference": "U1",
+              "pin": "43"
+            },
+            "vdd3": {
+              "reference": "U1",
+              "pin": "44"
+            },
             "vdd4": {
               "reference": "U1",
               "pin": "45"
@@ -1189,6 +1259,10 @@
               "reference": "U1",
               "pin": "15"
             },
+            "probe_pad": {
+              "reference": "TP9",
+              "pin": "1"
+            },
             "pullup": {
               "reference": "R9",
               "pin": "2"
@@ -1209,6 +1283,10 @@
             "module": {
               "reference": "U1",
               "pin": "18"
+            },
+            "probe_pad": {
+              "reference": "TP10",
+              "pin": "1"
             },
             "pullup": {
               "reference": "R10",

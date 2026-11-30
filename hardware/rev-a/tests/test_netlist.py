@@ -179,16 +179,18 @@ class RevisionANetlistTest(unittest.TestCase):
     # BAT and VINLS, at least 3 uF on PMID and 2.2 uF on LS/LDO after
     # derating.
     def test_charger_capacitors_are_sized_for_dc_bias(self):
+        c0603, c0402 = "Capacitor_SMD:C_0603_1608Metric", "Capacitor_SMD:C_0402_1005Metric"
         chosen = {
-            "C1": ("VIN", "C96446"),     # 10 uF 25 V 0603
-            "C2": ("PMID", "C96446"),    # 10 uF 25 V 0603
-            "C3": ("VCELL", "C23733"),   # 4.7 uF 10 V 0402
-            "C5": ("PMID", "C19702"),    # 10 uF 10 V 0603
-            "C6": ("VRAIL", "C19702"),   # 10 uF 10 V 0603
+            "C1": ("VIN", "C96446", c0603),     # 10 uF 25 V 0603
+            "C2": ("PMID", "C96446", c0603),    # 10 uF 25 V 0603
+            "C3": ("VCELL", "C23733", c0402),   # 4.7 uF 10 V 0402
+            "C5": ("PMID", "C19702", c0603),    # 10 uF 10 V 0603
+            "C6": ("VRAIL", "C19702", c0603),   # 10 uF 10 V 0603
         }
-        for ref, (net, lcsc) in chosen.items():
+        for ref, (net, lcsc, footprint) in chosen.items():
             self.assertEqual({self.nl.net_of(ref, 1), self.nl.net_of(ref, 2)}, {net, "GND"}, ref)
             self.assertEqual(self.nl.components[ref]["fields"].get("LCSC"), lcsc, ref)
+            self.assertEqual(self.nl.components[ref]["footprint"], footprint, ref)
 
     def test_charging_contacts_and_surge_diode(self):
         self.assertOnNet("VIN", "J1", 1)
