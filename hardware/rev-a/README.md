@@ -8,7 +8,7 @@ and nothing here has been shown to be safe to wear.
 | File | What it is |
 |---|---|
 | `circuit.py` | The source of the schematic, written in [SKiDL](https://github.com/devbisme/skidl), a Python library that describes circuits as code. Edit this, not the generated files. |
-| `kicad/` | KiCad 10 project generated from `circuit.py` by the PCB service: schematic, netlist, and the project's own part libraries (`lcsc.*`, `toothsayer.pretty`). |
+| `kicad/` | KiCad 10 project generated from `circuit.py` by the PCB service: schematic (a root sheet, `toothsayer_rev_a.kicad_sch`, and one sheet per part of the board; see [Schematic sheets](#schematic-sheets)), netlist, and the project's own part libraries (`lcsc.*`, `toothsayer.pretty`). |
 | `kicad/bom.csv` | Bill of materials exported from the schematic, with LCSC numbers and an `Assembly` column saying how each part gets onto the board: blank for parts JLCPCB places from its own stock; `JLCPCB, part supplied by us (buy from DigiKey)` for U4 (SDV01-003, no JLCPCB stock); `Not fitted` for C9/C10 (antenna tuning); `No part (bare pad)` for the BT, J and TP pads. |
 | `kicad/GENERATED_FROM.sha256` | SHA-256 of the `circuit.py` the KiCad files were generated from; a test fails if they differ. |
 | `tests/compare_netlists.py` | Compares the SKiDL netlist with KiCad's netlist exported from the drawn schematic (run in CI). |
@@ -54,6 +54,29 @@ pad) after assembly.
 The symbols and footprints in `kicad/lcsc.*` (and the uncommitted 3D models) come from the
 JLCEDA/EasyEDA Official Library (<https://lceda.cn/>, <https://easyeda.com>);
 see `kicad/lcsc.easyeda-notice.txt`.
+
+## Schematic sheets
+
+Each `@subcircuit` function in `circuit.py` is drawn as its own sheet. The
+nets passed to a function are its connections to the rest of the board; nets
+made inside it stay on that sheet. A test checks that every part is on its
+sheet, and CI's schematic comparison checks the drawn sheets agree.
+
+| Sheet | Parts |
+|---|---|
+| `charging_contacts1` | J1, J2 charging contacts; D1 surge diode |
+| `charger1` | U2 charger, its capacitors C1-C6, TH1 thermistor with R1, pull-ups R2-R3 |
+| `cell_and_protection1` | U3 protection chip with R4 and C7; BT1-BT2 cell pads; TP1-TP2 bench-supply wire pads |
+| `measurement_links1` | R5-R7 current-measurement links |
+| `bluetooth_module1` | U1 module, C8 supply capacitor, antenna network C9/R8/C10, I2C pull-ups R9-R10 |
+| `speech_sensor1` | U4 speech sensor, C11 |
+| `motion_sensor1` | U5 motion sensor, C12 |
+| `test_pads1` | TP3-TP11 programming and test pads |
+
+The PCB service places the parts on each sheet itself, and it draws small
+parts overlapping the large symbols and each other. The connections are
+checked, but the drawing is still hard to read by eye; read the circuit in
+`circuit.py`, one function per sheet.
 
 ## Footprints
 
