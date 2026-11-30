@@ -16,6 +16,15 @@ from skidl import *
 
 LCSC_LIB = "lcsc"
 
+# How a part gets onto the board, exported as the BOM's "Assembly" column.
+# KiCad's own do-not-populate flag can't be set from this circuit code, so the
+# BOM carries the instruction explicitly. Only exceptions carry the field: a
+# blank Assembly means JLCPCB places the part from its own stock. (Writing the
+# field on every part made schematic generation run past its time limit.)
+SUPPLIED_BY_US = "JLCPCB, part supplied by us (buy from DigiKey)"
+NOT_FITTED = "Not fitted"
+BARE_PAD = "No part (bare pad)"
+
 
 def lcsc_part(symbol, footprint, lcsc, ref, value=None):
     """A part with its symbol from the project's imported LCSC library and its assembly number.
@@ -43,12 +52,16 @@ def cap(value, lcsc, ref, footprint="Capacitor_SMD:C_0402_1005Metric"):
     p = Part("Device", "C", value=value, footprint=footprint, ref=ref)
     if lcsc:
         p.fields["LCSC"] = lcsc
+    else:
+        p.fields["Assembly"] = NOT_FITTED
     return p
 
 
 def pad(ref, value, footprint):
     """A bare copper pad: test point, wire pad, cell tab pad or charging contact."""
-    return Part("Connector", "TestPoint", value=value, footprint=footprint, ref=ref)
+    p = Part("Connector", "TestPoint", value=value, footprint=footprint, ref=ref)
+    p.fields["Assembly"] = BARE_PAD
+    return p
 
 
 # JLCPCB basic parts for passives.
@@ -211,6 +224,7 @@ r_sda = res("4.7k", R_4K7, "R10"); vrail += r_sda[1]; sda += r_sda[2]
 
 # ---------------------------------------------------------------- speech sensor (Goertek SDV01-003), PDM
 u_mic = lcsc_part("SDV01-003", "toothsayer:SDV01-003_LGA-6", "C7310085", "U4", "SDV01-003")
+u_mic.fields["Assembly"] = SUPPLIED_BY_US  # no JLCPCB stock; buy from DigiKey and consign
 vdd_mic += u_mic[1]
 pdm_clk += u_mic[2]
 pdm_data += u_mic[3]
