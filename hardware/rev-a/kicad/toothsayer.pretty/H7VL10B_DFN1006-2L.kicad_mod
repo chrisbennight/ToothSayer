@@ -1,0 +1,253 @@
+(footprint "H7VL10B_DFN1006-2L"
+	(descr "H7VL10B DFN1006-2L. Pads 0.55 x 0.60 mm, gap 0.30 mm (datasheet Rev 2.0 p3, suggested pad layout, mid-range). Graphics and 3D model from the JLCEDA/EasyEDA Official Library footprint DFN1006-2L-BI.")
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "7ddcd95c-a367-460d-bf61-5f38de6fb602")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "DFN1006-2L-BI"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(uuid "81b2900f-2e8f-4621-8ad8-a01d9cc424aa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1812282b-3684-4b37-b639-72d210322cf0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f81d24a4-a982-412d-ab5d-6ea3f181d11f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Source" "JLCEDA/EasyEDA Official Library (https://lceda.cn/, https://easyeda.com)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fd41e384-af98-4069-a788-10eee5ecd986")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "ModelProvenance" "[{\"file\":\"${KIPRJMOD}/lcsc.3dshapes/DFN1006-2L-BI.step\",\"kind\":\"catalog\",\"represented_part\":\"C20615787\",\"source\":\"JLCEDA/EasyEDA Official Library (https://lceda.cn/, https://easyeda.com)\",\"sha256\":\"a3c8afc16c7b4965b04406e404418660092fc7b6a18e27f4dc8a26ddaf5dc396\",\"placement\":{\"offset_mm\":[0.0,0.0,0.0],\"rotation_deg\":[0.0,0.0,0.0],\"scale\":[1.0,1.0,1.0]}},{\"file\":\"${KIPRJMOD}/lcsc.3dshapes/DFN1006-2L-BI.wrl\",\"kind\":\"catalog\",\"represented_part\":\"C20615787\",\"source\":\"JLCEDA/EasyEDA Official Library (https://lceda.cn/, https://easyeda.com)\",\"sha256\":\"2fc473bfc094ce4d87ab3a67802bf51fb9e9c6384c938bf3b26b257dc67ba3fa\"}]"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d36a0b82-e8eb-44c5-9be8-45ace81d9272")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C20615787"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e46f6f05-52ae-4a9b-bb96-0d10f657e4f4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.8 -0.4)
+		(end -0.8 -0.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c52c9297-0ce0-4c7a-874b-e4defcdc167a")
+	)
+	(fp_line
+		(start -0.8 0.4)
+		(end -0.8 0.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7b0155bd-55cd-4a44-9651-06f514ef7da3")
+	)
+	(fp_line
+		(start -0.8 0.4)
+		(end -0.2 0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "378d1006-2f42-47f1-9a92-55bb707ac675")
+	)
+	(fp_line
+		(start -0.2 -0.4)
+		(end -0.8 -0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "73a34a99-e91b-475d-86fc-95a4e8b4bace")
+	)
+	(fp_line
+		(start 0.2 -0.4)
+		(end 0.8 -0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c8af1a46-ebaa-4f9f-906e-b248f20900d0")
+	)
+	(fp_line
+		(start 0.2 0.4)
+		(end 0.8 0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5945034c-d111-4728-976d-63e9e7fe75ea")
+	)
+	(fp_line
+		(start 0.8 -0.4)
+		(end 0.8 -0.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "73130210-2734-44f7-b1ab-2ed635c06f53")
+	)
+	(fp_line
+		(start 0.8 0.4)
+		(end 0.8 0.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "09d093c6-8651-4bf9-af60-73d28bd992a6")
+	)
+	(fp_circle
+		(center -0.5 0.3)
+		(end -0.47 0.3)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "8b3a6859-1122-44d8-af30-e8c97eeaeeaf")
+	)
+	(fp_line
+		(start -0.5 -0.3)
+		(end 0.5 -0.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0872443c-c4df-4b21-9478-caeebc67a317")
+	)
+	(fp_line
+		(start -0.5 0.3)
+		(end -0.5 -0.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "38d121aa-6dfa-4eeb-ad2e-53f7a3240304")
+	)
+	(fp_line
+		(start 0.5 -0.3)
+		(end 0.5 0.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "153bd293-00e3-4389-8a74-cbd8496c1414")
+	)
+	(fp_line
+		(start 0.5 0.3)
+		(end -0.5 0.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "eb062ecc-bfae-4de2-bc1a-150378bf306c")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "cbf2a499-4501-4204-b91d-c7c3c42fc08c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.425 0)
+		(size 0.55 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "13e40a5b-5ef4-53cf-981e-ddb417cdb57b")
+	)
+	(pad "2" smd rect
+		(at 0.425 0)
+		(size 0.55 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a512d877-6c57-576a-906a-b19200cf515d")
+	)
+
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lcsc.3dshapes/DFN1006-2L-BI.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
