@@ -56,9 +56,11 @@ see `kicad/lcsc.easyeda-notice.txt`.
 
 ## Footprints
 
-Each footprint's copper was compared with the manufacturer's land pattern,
-both by the PCB service's `library.check` (against facts recorded from the
-cited datasheet pages) and by `tests/test_footprints.py`.
+Each footprint's copper was compared with the manufacturer's land pattern by
+`tests/test_footprints.py`. The PCB service's `library.check`, against facts
+recorded from the cited datasheet pages, also matched D1, TH1, U4 and U5; it
+cannot compare U3's custom-shaped pads or U2's ball grid, so those two rely on
+the repository test alone.
 
 | Ref | Footprint | Source of the pad geometry | Result |
 |---|---|---|---|
