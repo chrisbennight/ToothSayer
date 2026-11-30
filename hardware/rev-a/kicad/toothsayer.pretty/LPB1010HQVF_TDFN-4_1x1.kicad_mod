@@ -1,0 +1,312 @@
+(footprint "LPB1010HQVF_TDFN-4_1x1"
+	(descr "Lowpower LPB1010HQVF TDFN-4 1 x 1 mm. Recommended land pattern (datasheet Rev 1.2 p9): 0.25 mm wide pads at 0.65 mm pitch, 1.3 mm overall, pads 1-2 0.47 mm and 3-4 0.40 mm long, 0.48 mm diamond exposed pad, chamfers 0.2 mm from it. Graphics and 3D model from the JLCEDA/EasyEDA Official Library footprint XDFN-4_L1.0-W1.0-P0.65-BL-EP.")
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -4.475 0)
+		(layer "F.SilkS")
+		(uuid "bb40b6a7-90a6-49ab-8b8d-a17d92ae1623")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "XDFN-4_L1.0-W1.0-P0.65-BL-EP"
+		(at 0 4.475 0)
+		(layer "F.Fab")
+		(uuid "a811e7c8-cdd4-48eb-aaca-58eb72b1b71a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "36b137cb-d228-4de2-8710-79a0e9515c3e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "65926d12-9747-4506-920a-274b972aa350")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Source" "JLCEDA/EasyEDA Official Library (https://lceda.cn/, https://easyeda.com)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e71092c6-823f-41df-9941-e3c2f29e8389")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "ModelProvenance" "[{\"file\":\"${KIPRJMOD}/lcsc.3dshapes/XDFN-4_L1.0-W1.0-H0.6-P0.65-BL-EP.step\",\"kind\":\"catalog\",\"represented_part\":\"C47345803\",\"source\":\"JLCEDA/EasyEDA Official Library (https://lceda.cn/, https://easyeda.com)\",\"sha256\":\"0ffd53745788ab0d534f0e8fd76f2d26674d243646b62cd2d1462657cbcd969c\",\"placement\":{\"offset_mm\":[0.0,0.0,0.0],\"rotation_deg\":[0.0,0.0,0.0],\"scale\":[1.0,1.0,1.0]}},{\"file\":\"${KIPRJMOD}/lcsc.3dshapes/XDFN-4_L1.0-W1.0-H0.6-P0.65-BL-EP.wrl\",\"kind\":\"catalog\",\"represented_part\":\"C47345803\",\"source\":\"JLCEDA/EasyEDA Official Library (https://lceda.cn/, https://easyeda.com)\",\"sha256\":\"1bd80b6f4afd3a83918be162a7910b023a67b001ec20057db98cf40b88922c39\"}]"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "70ea4fa4-a4ea-4bd4-b92d-a789a02cc612")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C47345803"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f6ba7beb-8992-44bd-b7b4-29b8ceee5913")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.66 -0.7)
+		(end -0.66 0.7)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bcdc775c-8b85-4281-833a-c7b4253ba353")
+	)
+	(fp_line
+		(start -0.66 -0.7)
+		(end -0.6 -0.7)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9b419948-c54d-4a1a-8a6e-01a42c48aa54")
+	)
+	(fp_line
+		(start -0.66 0.7)
+		(end -0.6 0.7)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "458356f1-3c00-4048-a4da-88de66077d09")
+	)
+	(fp_line
+		(start -0.05 -0.7)
+		(end 0.05 -0.7)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b45f1258-d081-495b-ad07-733579cfb769")
+	)
+	(fp_line
+		(start -0.05 0.7)
+		(end 0.05 0.7)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "06ab72b4-ce96-4e8f-98a9-69c849bcd0b3")
+	)
+	(fp_line
+		(start 0.6 -0.7)
+		(end 0.66 -0.7)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b1798a5e-20fe-4247-95b8-260940c15d1b")
+	)
+	(fp_line
+		(start 0.6 0.7)
+		(end 0.66 0.7)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "41ea2441-d460-43b9-95cf-63d880c03161")
+	)
+	(fp_line
+		(start 0.66 -0.7)
+		(end 0.66 0.7)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b8bcc44e-3625-4094-9021-0c36903c8f60")
+	)
+	(fp_circle
+		(center -0.9 0.55)
+		(end -0.82 0.55)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "7cce31c7-af8e-4bb0-b5c4-f950b767bdd6")
+	)
+	(fp_circle
+		(center -0.5 0.5)
+		(end -0.47 0.5)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "79475220-21a7-47e1-ae2d-344fba4e2dc0")
+	)
+	(fp_circle
+		(center -0.35 0.5)
+		(end -0.3 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Cmts.User")
+		(uuid "e6ce2ae1-d075-4125-900f-4c7900bea01c")
+	)
+
+
+
+
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "db563eaa-f367-4920-b9ad-fe9d76ef3fa3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -0.63 -0.75)
+		(end 0.63 0.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "4c436635-2040-5ee7-9b34-821fd2d4edfb")
+	)
+	(pad "4" smd custom
+		(at -0.325 -0.45)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts (xy -0.125 -0.2) (xy 0.125 -0.2) (xy 0.125 0.02) (xy -0.055 0.2) (xy -0.125 0.2))
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "b9b270d8-38f3-5ee5-bcc6-f6b7cad7e342")
+	)
+	(pad "3" smd custom
+		(at 0.325 -0.45)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts (xy 0.125 -0.2) (xy -0.125 -0.2) (xy -0.125 0.02) (xy 0.055 0.2) (xy 0.125 0.2))
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "4bc12508-28bc-5491-ba26-c15b2e186b54")
+	)
+	(pad "1" smd custom
+		(at -0.325 0.5)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts (xy -0.125 0.15) (xy 0.125 0.15) (xy 0.125 -0.07) (xy -0.125 -0.32))
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "03c0edf5-46ad-5ec3-be9a-5497825508ac")
+	)
+	(pad "2" smd custom
+		(at 0.325 0.5)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts (xy 0.125 0.15) (xy -0.125 0.15) (xy -0.125 -0.07) (xy 0.125 -0.32))
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "52793a3f-68d8-5b59-b7f3-bc87cafb9f44")
+	)
+	(pad "5" smd rect
+		(at 0 0 45)
+		(size 0.48 0.48)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f03fa31f-5da8-5886-834a-3b783e3389a2")
+	)
+
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lcsc.3dshapes/XDFN-4_L1.0-W1.0-H0.6-P0.65-BL-EP.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -18,8 +18,15 @@ LCSC_LIB = "lcsc"
 
 
 def lcsc_part(symbol, footprint, lcsc, ref, value=None):
-    """A part from the project's imported LCSC library, with its assembly number."""
-    p = Part(LCSC_LIB, symbol, footprint=LCSC_LIB + ":" + footprint, ref=ref)
+    """A part with its symbol from the project's imported LCSC library and its assembly number.
+
+    A footprint given as "library:name" is used as is (the project's
+    "toothsayer" library holds footprints corrected to the manufacturers'
+    land patterns); a bare name refers to the imported LCSC library.
+    """
+    if ":" not in footprint:
+        footprint = LCSC_LIB + ":" + footprint
+    p = Part(LCSC_LIB, symbol, footprint=footprint, ref=ref)
     if value:
         p.value = value
     p.fields["LCSC"] = lcsc
@@ -76,12 +83,12 @@ gnd += j_gnd[1]
 
 # Surge/ESD diode across the exposed input: 7 V working voltage, clamps well
 # below the charger input's 20 V absolute maximum.
-d_tvs = lcsc_part("H7VL10B", "DFN1006-2L-BI", "C20615787", "D1", "H7VL10B")
+d_tvs = lcsc_part("H7VL10B", "toothsayer:H7VL10B_DFN1006-2L", "C20615787", "D1", "H7VL10B")
 vin += d_tvs[1]
 gnd += d_tvs[2]
 
 # ---------------------------------------------------------------- charger (TI BQ25157)
-u_chg = lcsc_part("BQ25157YFPR", "DSBGA-20_L2.0-W1.6-R4-C5-P0.40-BL-1", "C3682440", "U2", "BQ25157YFPR")
+u_chg = lcsc_part("BQ25157YFPR", "toothsayer:BQ25157_DSBGA-20_YFP0020", "C3682440", "U2", "BQ25157YFPR")
 vin += u_chg["A1"]                    # IN
 pmid += u_chg["A2"], u_chg["B2"]      # PMID (never tied to IN: that would drain the cell out through IN)
 vbat += u_chg["A3"], u_chg["B3"]      # BAT
@@ -113,7 +120,7 @@ c_ldo = cap("2.2uF", C_2U2_6V3, "C6"); vrail += c_ldo[1]; gnd += c_ldo[2]
 
 # Battery thermistor on TS: 10 k NTC (B = 3380) in parallel with 10 k, placed
 # next to the cell, so the charger refuses to charge outside 0-45 C.
-th1 = lcsc_part("NCP15XH103F03RC", "R0402", "C77131", "TH1", "10k NTC B3380")
+th1 = lcsc_part("NCP15XH103F03RC", "toothsayer:NCP15_0402_Murata", "C77131", "TH1", "10k NTC B3380")
 r_ts = res("10k", R_10K, "R1")
 ts += th1[1], r_ts[1]
 gnd += th1[2], r_ts[2]
@@ -126,7 +133,7 @@ r_pg = res("100k", R_100K, "R3"); vrail += r_pg[1]; chg_pg_n += r_pg[2]
 # The protection chip sits in the cell's negative lead: the cell's positive
 # goes straight to the charger's BAT pin, the cell's negative goes to the
 # chip's GND pin, and the chip's switched VM pin is board ground.
-u_prot = lcsc_part("LPB1010HQVF", "XDFN-4_L1.0-W1.0-P0.65-BL-EP", "C47345803", "U3", "LPB1010HQVF")
+u_prot = lcsc_part("LPB1010HQVF", "toothsayer:LPB1010HQVF_TDFN-4_1x1", "C47345803", "U3", "LPB1010HQVF")
 prot_vdd = Net("PROT_VDD")
 r_prot = res("1k", R_1K, "R4")        # datasheet typical application: 1 k to VDD, 0.1 uF VDD-GND
 vbat += r_prot[1]
@@ -203,7 +210,7 @@ r_scl = res("4.7k", R_4K7, "R9"); vrail += r_scl[1]; scl += r_scl[2]
 r_sda = res("4.7k", R_4K7, "R10"); vrail += r_sda[1]; sda += r_sda[2]
 
 # ---------------------------------------------------------------- speech sensor (Goertek SDV01-003), PDM
-u_mic = lcsc_part("SDV01-003", "MIC-SMD_6P-L3.5-W2.7-P0.884-TR", "C7310085", "U4", "SDV01-003")
+u_mic = lcsc_part("SDV01-003", "toothsayer:SDV01-003_LGA-6", "C7310085", "U4", "SDV01-003")
 vdd_mic += u_mic[1]
 pdm_clk += u_mic[2]
 pdm_data += u_mic[3]
@@ -212,7 +219,7 @@ gnd += u_mic[5]          # L/R to ground: data valid on the falling clock edge
 c_mic = cap("100nF", C_100N, "C11"); vdd_mic += c_mic[1]; gnd += c_mic[2]
 
 # ---------------------------------------------------------------- motion sensor (ST LIS2DUX12), I2C address 0x18
-u_acc = lcsc_part("LIS2DUX12TR", "LGA-12_L2.0-W2.0-P0.50-TL_LIS2DUX12TR", "C17548754", "U5", "LIS2DUX12")
+u_acc = lcsc_part("LIS2DUX12TR", "toothsayer:LIS2DUX12_LGA-12_2x2", "C17548754", "U5", "LIS2DUX12")
 scl += u_acc[1]
 vdd_acc += u_acc[2]      # CS high selects I2C
 gnd += u_acc[3]          # SA0 low: address 0x18
