@@ -141,6 +141,22 @@ class RevisionANetlistTest(unittest.TestCase):
         self.assertOnNet("GND", "U2", "A4")
         self.assertOnNet("VRAIL", "U2", "D4", "E1")
 
+    # Every charger signal ball, so a swapped I2C or status line is caught.
+    def test_charger_signal_pins(self):
+        self.assertOnNet("CHG_PG_N", "U2", "B1")
+        self.assertOnNet("CHG_INT_N", "U2", "D2")
+        self.assertOnNet("CHG_LP_N", "U2", "D3")
+        self.assertOnNet("CHG_VDD", "U2", "D1")
+        self.assertOnNet("I2C_SDA", "U2", "E2")
+        self.assertOnNet("I2C_SCL", "U2", "E3")
+        self.assertOnNet("GND", "U2", "C4")  # ADCIN unused
+        for ball in ("C1", "C2", "C3"):  # /MR, /CE (internal pull-down), NC
+            net = self.nl.net_of("U2", ball)
+            self.assertTrue(net is None or net.startswith("unconnected-"), "U2 %s on %s" % (ball, net))
+        self.assertOnNet("CHG_INT_N", "U1", 11)  # P1.05
+        self.assertOnNet("CHG_LP_N", "U1", 32)  # P1.14
+        self.assertOnNet("CHG_PG_N", "U1", 36)  # P1.09
+
     def test_charging_contacts_and_surge_diode(self):
         self.assertOnNet("VIN", "J1", 1)
         self.assertOnNet("GND", "J2", 1)
@@ -234,6 +250,20 @@ class RevisionANetlistTest(unittest.TestCase):
             if ref.startswith(("TP", "BT", "J", "#")) or comp["value"] == "DNP":
                 continue
             self.assertTrue(comp["fields"].get("LCSC", "").startswith("C"), "%s has no LCSC number" % ref)
+
+    # The KiCad files are generated from circuit.py; this records which
+    # version. Editing circuit.py without regenerating them fails here.
+    def test_generated_files_match_circuit_code(self):
+        import hashlib
+
+        source = NETLIST.parents[1] / "circuit.py"
+        recorded = (NETLIST.parent / "GENERATED_FROM.sha256").read_text(encoding="utf-8").split()[0]
+        actual = hashlib.sha256(source.read_bytes()).hexdigest()
+        self.assertEqual(
+            recorded, actual,
+            "circuit.py changed since kicad/ was generated: rebuild through the PCB service, "
+            "replace kicad/, then update kicad/GENERATED_FROM.sha256",
+        )
 
     # The committed bill of materials must list the same assembly numbers as
     # the netlist, so an order is placed for the parts the schematic uses.

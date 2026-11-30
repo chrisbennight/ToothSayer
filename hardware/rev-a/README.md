@@ -10,6 +10,8 @@ and nothing here has been shown to be safe to wear.
 | `circuit.py` | The source of the schematic, written in [SKiDL](https://github.com/devbisme/skidl), a Python library that describes circuits as code. Edit this, not the generated files. |
 | `kicad/` | KiCad 10 project generated from `circuit.py` by the PCB service: schematic, netlist, and the project's own part library (`lcsc.*`). |
 | `kicad/bom.csv` | Bill of materials exported from the schematic, with LCSC numbers. U4 (SDV01-003) has no JLCPCB stock: buy it (DigiKey) and supply it to JLCPCB. Pads (BT, J, TP) and C9/C10 are not assembled. |
+| `kicad/GENERATED_FROM.sha256` | SHA-256 of the `circuit.py` the KiCad files were generated from; a test fails if they differ. |
+| `tests/compare_netlists.py` | Compares the SKiDL netlist with KiCad's netlist exported from the drawn schematic (run in CI). |
 | `tests/test_netlist.py` | Checks the generated netlist for the connections the design depends on, such as the battery protection wiring and the processor's clock pins. |
 
 The 3D models (`kicad/lcsc.3dshapes/`, about 10 MB of STEP files) are not
@@ -72,4 +74,5 @@ works; they catch wiring mistakes before anything is ordered.
 The files in `kicad/` are produced by the PCB service's `schematic.build`
 action from `circuit.py`, with the parts imported by `library.import_lcsc`.
 After changing `circuit.py`, rebuild through the service, replace the contents
-of `kicad/` with the new revision's files, and run the checks above.
+of `kicad/` with the new revision's files, update `kicad/GENERATED_FROM.sha256`
+(`shasum -a 256 circuit.py` from `hardware/rev-a/`), and run the checks above.

@@ -79,3 +79,18 @@ jobs:
             --security-opt no-new-privileges \
             -v "${GITHUB_WORKSPACE}/hardware/rev-a/kicad:/project:ro" \
             "$KICAD_IMAGE" sh -c 'kicad-cli sch erc --severity-error --exit-code-violations -o /tmp/erc.rpt /project/toothsayer_rev_a.kicad_sch; status=$?; cat /tmp/erc.rpt; exit $status'
+
+      # The netlist tests read the netlist SKiDL wrote from circuit.py. This
+      # step exports KiCad's own netlist from the drawn schematic and checks
+      # both describe the same connections, so the schematic cannot drift
+      # from what the tests check.
+      - name: Schematic matches the tested netlist, revision A
+        run: |
+          set -euo pipefail
+          docker run --rm --network none --cap-drop ALL \
+            --security-opt no-new-privileges \
+            -v "${GITHUB_WORKSPACE}/hardware/rev-a/kicad:/project:ro" \
+            "$KICAD_IMAGE" sh -c 'kicad-cli sch export netlist -o /tmp/sch.net /project/toothsayer_rev_a.kicad_sch >/dev/null && cat /tmp/sch.net' \
+            > "${RUNNER_TEMP}/schematic.net"
+          python3 hardware/rev-a/tests/compare_netlists.py \
+            hardware/rev-a/kicad/toothsayer_rev_a.net "${RUNNER_TEMP}/schematic.net"
