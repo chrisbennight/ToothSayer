@@ -54,3 +54,43 @@ jobs:
             --security-opt no-new-privileges -w / \
             -v "${GITHUB_WORKSPACE}:/input:ro" \
             "$LYCHEE_IMAGE" --offline --include-fragments --hidden --no-progress /input
+
+  hardware:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      KICAD_IMAGE: kicad/kicad:10.0.7@sha256:3224d1bf143185ecc1bd3a1082a36f37f0f4e59d707983a16515a845e3737fc6
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # Standard-library tests of the generated netlist: the connections the
+      # board depends on, such as battery protection wiring and clock pins.
+      - name: Test revision A netlist
+        run: python3 -m unittest discover -s hardware/rev-a/tests -v
+
+      # KiCad's electrical rules check on the generated schematic. Errors fail
+      # the job. The report is written inside the container and printed, so no
+      # host directory needs to be writable by the container's user.
+      - name: Electrical rules check, revision A schematic
+        run: |
+          docker run --rm --network none --cap-drop ALL \
+            --security-opt no-new-privileges \
+            -v "${GITHUB_WORKSPACE}/hardware/rev-a/kicad:/project:ro" \
+            "$KICAD_IMAGE" sh -c 'kicad-cli sch erc --severity-error --exit-code-violations -o /tmp/erc.rpt /project/toothsayer_rev_a.kicad_sch; status=$?; cat /tmp/erc.rpt; exit $status'
+
+      # The netlist tests read the netlist SKiDL wrote from circuit.py. This
+      # step exports KiCad's own netlist from the drawn schematic and checks
+      # both describe the same connections, so the schematic cannot drift
+      # from what the tests check.
+      - name: Schematic matches the tested netlist, revision A
+        run: |
+          set -euo pipefail
+          docker run --rm --network none --cap-drop ALL \
+            --security-opt no-new-privileges \
+            -v "${GITHUB_WORKSPACE}/hardware/rev-a/kicad:/project:ro" \
+            "$KICAD_IMAGE" sh -c 'kicad-cli sch export netlist -o /tmp/sch.net /project/toothsayer_rev_a.kicad_sch >/dev/null && cat /tmp/sch.net' \
+            > "${RUNNER_TEMP}/schematic.net"
+          python3 hardware/rev-a/tests/compare_netlists.py \
+            hardware/rev-a/kicad/toothsayer_rev_a.net "${RUNNER_TEMP}/schematic.net"

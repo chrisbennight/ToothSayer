@@ -1,0 +1,1783 @@
+(export 
+  (version "D")
+  (design
+    (source "skidl_runner.py")
+    (date "11/30/2026 01:36 AM")
+    (tool "SKiDL (3.0.0)")
+    (sheet
+      (number 1)
+      (name "/")
+      (tstamps "/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/generated-0/skidl_runner.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value "")))))
+  (components
+    (comp
+      (ref "#FLG1")
+      (value "PWR_FLAG")
+      (description "Special symbol for telling ERC where power comes from")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "Special symbol for telling ERC where power comes from")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "LCw3Ic2qwm")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:246"))
+      (libsource
+        (lib "power")
+        (part "PWR_FLAG"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "305ebc5e-c9c5-5367-9d12-6669922162da"))
+    (comp
+      (ref "BT1")
+      (value "CELL+")
+      (description "test point")
+      (footprint "TestPoint:TestPoint_Pad_D1.5mm")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_D1.5mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "7supIbnqcG")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:44"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "cc7132dd-7247-5bea-9835-79bdae29efbf"))
+    (comp
+      (ref "BT2")
+      (value "CELL-")
+      (description "test point")
+      (footprint "TestPoint:TestPoint_Pad_1.5x1.5mm")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_1.5x1.5mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "BDaxFtXF9g")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:44"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "7f79fecb-28d3-5dbb-9328-9d02247140a1"))
+    (comp
+      (ref "C1")
+      (value "1uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C52923")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "Qaot06j5PS")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:36"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "a1ac6224-b38a-5f18-9cf7-69255c926bd9"))
+    (comp
+      (ref "C10")
+      (value "DNP")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0402_1005Metric")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "PZ4kCmv0EZ")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:36"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "472ef27b-63f0-58a2-aea4-badc677e9a00"))
+    (comp
+      (ref "C11")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C1525")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "wOUczssvlY")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:36"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "8c0147cd-ed1c-5197-9826-42442a219f21"))
+    (comp
+      (ref "C12")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C1525")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "WkkhH6zctw")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:36"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "b774bad0-5d1e-52ac-9fd0-4ee059289b41"))
+    (comp
+      (ref "C2")
+      (value "10uF 25V")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0603_1608Metric")
+      (fields
+        (field
+          (name "LCSC") "C96446")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "pWp7yXsw01")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:36"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "69ebe5ef-1149-5062-9ea1-a394f0e7d2ce"))
+    (comp
+      (ref "C3")
+      (value "1uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C52923")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "nhGODX23fP")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:36"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "e84faed4-0022-5275-8470-7ccecd78a00f"))
+    (comp
+      (ref "C4")
+      (value "2.2uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C12530")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "JdZaAzFTVv")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:36"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "d5028302-0a3c-5894-b096-d5a96a7e8453"))
+    (comp
+      (ref "C5")
+      (value "1uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C52923")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "xdU0XCK1xj")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:36"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "f8f8aedf-7163-5bcc-b109-2d69a272e698"))
+    (comp
+      (ref "C6")
+      (value "2.2uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C12530")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "yrw1k9sxUM")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:36"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "6a962bbc-9b9f-56bf-9ee5-5561f0cca0de"))
+    (comp
+      (ref "C7")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C1525")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "pSb1pr5rfi")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:36"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "96a026a6-db78-57bb-bcfb-e485f7e13683"))
+    (comp
+      (ref "C8")
+      (value "1uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C52923")
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "97NUvjXVgP")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:36"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "14f408f0-ca03-5812-a7b4-03e56fd81bdb"))
+    (comp
+      (ref "C9")
+      (value "DNP")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0402_1005Metric")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "hI0sHKsC04")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:36"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "caf88390-62c4-5242-b909-67d7da90919a"))
+    (comp
+      (ref "D1")
+      (value "H7VL10B")
+      (description "")
+      (footprint "lcsc:DFN1006-2L-BI")
+      (fields
+        (field
+          (name "LCSC") "C20615787")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "lcsc:DFN1006-2L-BI")
+        (field
+          (name "Datasheet") "https://www.lcsc.com/datasheet/C20615787.pdf")
+        (field
+          (name "SKiDL Tag") "nFWHWvXyK5")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:22"))
+      (libsource
+        (lib "lcsc")
+        (part "H7VL10B"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "b74ec616-0a80-5944-9873-791535cec6b4"))
+    (comp
+      (ref "J1")
+      (value "CHG+")
+      (description "test point")
+      (footprint "TestPoint:TestPoint_Pad_D2.0mm")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_D2.0mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "V61T6lSTra")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:44"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "27fe03c4-043f-5dd7-8609-8c46a304eefb"))
+    (comp
+      (ref "J2")
+      (value "CHG-")
+      (description "test point")
+      (footprint "TestPoint:TestPoint_Pad_2.0x2.0mm")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_2.0x2.0mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "g8wcPOlu8s")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:44"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "5564c172-a4b0-560c-9d5c-f99d0c1d7d98"))
+    (comp
+      (ref "R1")
+      (value "10k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C25744")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "Gc9HKLY3EL")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:30"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "43afebc7-8592-5607-9340-48f5d86502a3"))
+    (comp
+      (ref "R10")
+      (value "4.7k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C25900")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "pdW1K0b3ly")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:30"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "dbb7928f-3542-5598-a390-fdaa0f06d969"))
+    (comp
+      (ref "R2")
+      (value "100k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C25741")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "C6ePryWGU9")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:30"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "a85cf031-de6c-5afa-b719-f6ebc02cb03b"))
+    (comp
+      (ref "R3")
+      (value "100k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C25741")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "lbRcxREVL1")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:30"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "aee042bd-9452-52c7-bf8e-9f29b7b7cccd"))
+    (comp
+      (ref "R4")
+      (value "1k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C11702")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "dvbcLTcDoO")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:30"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "e280dfe4-61e9-56ed-aa68-8aa66d9f54fb"))
+    (comp
+      (ref "R5")
+      (value "0R")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C17168")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "o_gJ0UHIBb")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:30"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "e970ff49-eecf-52e1-a257-46d7fc975f59"))
+    (comp
+      (ref "R6")
+      (value "0R")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C17168")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "BcbCWWhauN")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:30"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "80b051e0-8b5f-5ed9-abef-3ea8b8404bd5"))
+    (comp
+      (ref "R7")
+      (value "0R")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C17168")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "10NSZwhA8K")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:30"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "00d55352-3336-52f7-8c34-358f7636748b"))
+    (comp
+      (ref "R8")
+      (value "0R")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C17168")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "n3eo12_4Vv")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:30"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "633128d0-919e-5d33-9470-6ee998efb68e"))
+    (comp
+      (ref "R9")
+      (value "4.7k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C25900")
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "W7dmfy0xF9")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:30"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "fba69daf-09fb-5f08-a8ae-da8e64fff74f"))
+    (comp
+      (ref "TH1")
+      (value "10k NTC B3380")
+      (description "")
+      (footprint "lcsc:R0402")
+      (fields
+        (field
+          (name "LCSC") "C77131")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "lcsc:R0402")
+        (field
+          (name "Datasheet") "https://lcsc.com/product-detail/NTC-Thermistors_muRata_NCP15XH103F03RC_NTCThermistor-10kR-1_C77131.html")
+        (field
+          (name "SKiDL Tag") "aB4lK2JcCa")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:22"))
+      (libsource
+        (lib "lcsc")
+        (part "NCP15XH103F03RC"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "dc8b9dc9-79bc-5528-9553-40f7f0fc49a3"))
+    (comp
+      (ref "TP1")
+      (value "WIRE_VCELL")
+      (description "test point")
+      (footprint "TestPoint:TestPoint_Pad_D1.0mm")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "r4RI108O9Q")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:44"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "f676be6c-f04e-5184-9400-bf1bf04ead5f"))
+    (comp
+      (ref "TP10")
+      (value "I2C_SCL")
+      (description "test point")
+      (footprint "TestPoint:TestPoint_Pad_D1.0mm")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "k7Z56QgOYt")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:44"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "7b79aa4c-ed80-5726-b052-b1b20f194677"))
+    (comp
+      (ref "TP11")
+      (value "I2C_SDA")
+      (description "test point")
+      (footprint "TestPoint:TestPoint_Pad_D1.0mm")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "lFTk4E14b3")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:44"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "693e6127-b2aa-5f5e-8fc3-e9167f686029"))
+    (comp
+      (ref "TP2")
+      (value "WIRE_GND")
+      (description "test point")
+      (footprint "TestPoint:TestPoint_Pad_1.0x1.0mm")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_1.0x1.0mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "FHI7r4fOhB")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:44"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "2dd97609-4bdf-52d9-ac9e-ef941e618153"))
+    (comp
+      (ref "TP3")
+      (value "SWDIO")
+      (description "test point")
+      (footprint "TestPoint:TestPoint_Pad_D1.0mm")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "Slpv_fLOaA")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:44"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "51b1b40d-0aa2-5972-84ef-a1a8c581542f"))
+    (comp
+      (ref "TP4")
+      (value "SWDCLK")
+      (description "test point")
+      (footprint "TestPoint:TestPoint_Pad_D1.0mm")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "WGDbSlbxdx")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:44"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "b0a94a72-b7fd-56eb-a193-496443196763"))
+    (comp
+      (ref "TP5")
+      (value "NRESET")
+      (description "test point")
+      (footprint "TestPoint:TestPoint_Pad_D1.0mm")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "wpULk58TKA")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:44"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "78555f1b-9e45-5785-9c43-951792a44295"))
+    (comp
+      (ref "TP6")
+      (value "VRAIL")
+      (description "test point")
+      (footprint "TestPoint:TestPoint_Pad_D1.0mm")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "7rzE2kZRPB")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:44"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "faab4568-040c-5344-9951-6f4fe74a2649"))
+    (comp
+      (ref "TP7")
+      (value "GND")
+      (description "test point")
+      (footprint "TestPoint:TestPoint_Pad_D1.0mm")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "1aNYncdNRv")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:44"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "92f0a4c5-07dd-5b9b-8b25-320d5eac33bd"))
+    (comp
+      (ref "TP8")
+      (value "PMID")
+      (description "test point")
+      (footprint "TestPoint:TestPoint_Pad_D1.0mm")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "aZA3oR6Q1l")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:44"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "4feae8ac-5f1a-537b-a258-efc127631f95"))
+    (comp
+      (ref "TP9")
+      (value "VIN")
+      (description "test point")
+      (footprint "TestPoint:TestPoint_Pad_D1.0mm")
+      (fields
+        (field
+          (name "Description") "test point")
+        (field
+          (name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "uY0i_bMEL4")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:44"))
+      (libsource
+        (lib "Connector")
+        (part "TestPoint"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "9ea0ba3d-9ee0-504f-b9e9-5851d4dbb1b2"))
+    (comp
+      (ref "U1")
+      (value "HJ-N54L_SIP")
+      (description "")
+      (footprint "lcsc:COMM-SMD_L4.5-W4.5-P0.55-S0.55-TR_HJ-N54_SIP-L15")
+      (fields
+        (field
+          (name "LCSC") "C54021748")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "lcsc:COMM-SMD_L4.5-W4.5-P0.55-S0.55-TR_HJ-N54_SIP-L15")
+        (field
+          (name "Datasheet") "https://www.lcsc.com/datasheet/C54021748.pdf")
+        (field
+          (name "SKiDL Tag") "CvXmGTBsw8")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:22"))
+      (libsource
+        (lib "lcsc")
+        (part "HJ-N54_SIP-L15"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "d3050d1b-cec9-55b8-8a1a-58c802f94f97"))
+    (comp
+      (ref "U2")
+      (value "BQ25157YFPR")
+      (description "")
+      (footprint "lcsc:DSBGA-20_L2.0-W1.6-R4-C5-P0.40-BL-1")
+      (fields
+        (field
+          (name "LCSC") "C3682440")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "lcsc:DSBGA-20_L2.0-W1.6-R4-C5-P0.40-BL-1")
+        (field
+          (name "Datasheet") "https://www.lcsc.com/datasheet/C3682440.pdf")
+        (field
+          (name "SKiDL Tag") "6MdH91a7sh")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:22"))
+      (libsource
+        (lib "lcsc")
+        (part "BQ25157YFPR"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "79c8d242-fdb5-54e4-9f40-115bd8f3ee3e"))
+    (comp
+      (ref "U3")
+      (value "LPB1010HQVF")
+      (description "")
+      (footprint "lcsc:XDFN-4_L1.0-W1.0-P0.65-BL-EP")
+      (fields
+        (field
+          (name "LCSC") "C47345803")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "lcsc:XDFN-4_L1.0-W1.0-P0.65-BL-EP")
+        (field
+          (name "Datasheet") "https://www.lcsc.com/datasheet/C47345803.pdf")
+        (field
+          (name "SKiDL Tag") "3GinCfZr7l")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:22"))
+      (libsource
+        (lib "lcsc")
+        (part "LPB1010HQVF"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "b556a7e7-6c15-5d21-8a14-8fbab93bbd4a"))
+    (comp
+      (ref "U4")
+      (value "SDV01-003")
+      (description "")
+      (footprint "lcsc:MIC-SMD_6P-L3.5-W2.7-P0.884-TR")
+      (fields
+        (field
+          (name "LCSC") "C7310085")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "lcsc:MIC-SMD_6P-L3.5-W2.7-P0.884-TR")
+        (field
+          (name "Datasheet") "https://www.lcsc.com/datasheet/C7310085.pdf")
+        (field
+          (name "SKiDL Tag") "85lyTSatle")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:22"))
+      (libsource
+        (lib "lcsc")
+        (part "SDV01-003"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "3945377a-0690-5bcf-9406-50ce8b1db789"))
+    (comp
+      (ref "U5")
+      (value "LIS2DUX12")
+      (description "")
+      (footprint "lcsc:LGA-12_L2.0-W2.0-P0.50-TL_LIS2DUX12TR")
+      (fields
+        (field
+          (name "LCSC") "C17548754")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "lcsc:LGA-12_L2.0-W2.0-P0.50-TL_LIS2DUX12TR")
+        (field
+          (name "Datasheet") "https://www.lcsc.com/datasheet/C17548754.pdf")
+        (field
+          (name "SKiDL Tag") "ufK9sE8dXe")
+        (field
+          (name "SKiDL Line") "../../../tmp/pcb-op-Xcf2Cu/tmp/pcbworker-RXGGNB/circuit.py:22"))
+      (libsource
+        (lib "lcsc")
+        (part "LIS2DUX12TR"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "fc330dda-d0bd-5cb1-bdc4-dd599741a8b5")))
+  (nets
+    (net
+      (code 1)
+      (name "ACC_INT1")
+      (class "Default")
+      (node
+        (ref "U1")
+        (pin "9")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U5")
+        (pin "12")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 2)
+      (name "ACC_INT2")
+      (class "Default")
+      (node
+        (ref "U1")
+        (pin "7")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U5")
+        (pin "11")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 3)
+      (name "ANT_IN")
+      (class "Default")
+      (node
+        (ref "C10")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R8")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "24")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 4)
+      (name "CELL_N")
+      (class "Default")
+      (node
+        (ref "BT2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C7")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U3")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U3")
+        (pin "3")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U3")
+        (pin "5")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 5)
+      (name "CHG_INT_N")
+      (class "Default")
+      (node
+        (ref "R2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "11")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U2")
+        (pin "D2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 6)
+      (name "CHG_LP_N")
+      (class "Default")
+      (node
+        (ref "U1")
+        (pin "32")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U2")
+        (pin "D3")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 7)
+      (name "CHG_PG_N")
+      (class "Default")
+      (node
+        (ref "R3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "36")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U2")
+        (pin "B1")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 8)
+      (name "CHG_TS")
+      (class "Default")
+      (node
+        (ref "R1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TH1")
+        (pin "1")
+        (pintype "INPUT"))
+      (node
+        (ref "U2")
+        (pin "B4")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 9)
+      (name "CHG_VDD")
+      (class "Default")
+      (node
+        (ref "C4")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U2")
+        (pin "D1")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 10)
+      (name "GND")
+      (class "Default")
+      (node
+        (ref "#FLG1")
+        (pin "1")
+        (pintype "POWER-OUT"))
+      (node
+        (ref "C1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C10")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C11")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C12")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C4")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C5")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C6")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C8")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C9")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D1")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "J2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TH1")
+        (pin "2")
+        (pintype "INPUT"))
+      (node
+        (ref "TP2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TP7")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "19")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U1")
+        (pin "22")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U1")
+        (pin "25")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U1")
+        (pin "39")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U2")
+        (pin "A4")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U2")
+        (pin "C4")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U3")
+        (pin "4")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U4")
+        (pin "4")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U4")
+        (pin "5")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U4")
+        (pin "6")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U5")
+        (pin "3")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U5")
+        (pin "6")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U5")
+        (pin "7")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U5")
+        (pin "8")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 11)
+      (name "I2C_SCL")
+      (class "Default")
+      (node
+        (ref "R9")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TP10")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "15")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U2")
+        (pin "E3")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U5")
+        (pin "1")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 12)
+      (name "I2C_SDA")
+      (class "Default")
+      (node
+        (ref "R10")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TP11")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "18")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U2")
+        (pin "E2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U5")
+        (pin "4")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 13)
+      (name "NRESET")
+      (class "Default")
+      (node
+        (ref "TP5")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "37")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 14)
+      (name "PDM_CLK")
+      (class "Default")
+      (node
+        (ref "U1")
+        (pin "17")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U4")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 15)
+      (name "PDM_DATA")
+      (class "Default")
+      (node
+        (ref "U1")
+        (pin "14")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U4")
+        (pin "3")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 16)
+      (name "PMID")
+      (class "Default")
+      (node
+        (ref "C2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C5")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TP8")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U2")
+        (pin "A2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U2")
+        (pin "B2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U2")
+        (pin "E4")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 17)
+      (name "PROT_VDD")
+      (class "Default")
+      (node
+        (ref "C7")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R4")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U3")
+        (pin "1")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 18)
+      (name "RF_OUT")
+      (class "Default")
+      (node
+        (ref "C9")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R8")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "23")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 19)
+      (name "SWDCLK")
+      (class "Default")
+      (node
+        (ref "TP4")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "28")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 20)
+      (name "SWDIO")
+      (class "Default")
+      (node
+        (ref "TP3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 21)
+      (name "VCELL")
+      (class "Default")
+      (node
+        (ref "BT1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R4")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TP1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U2")
+        (pin "A3")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U2")
+        (pin "B3")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 22)
+      (name "VDD_ACC")
+      (class "Default")
+      (node
+        (ref "C12")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R7")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U5")
+        (pin "10")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U5")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U5")
+        (pin "9")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 23)
+      (name "VDD_MIC")
+      (class "Default")
+      (node
+        (ref "C11")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R6")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "1")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 24)
+      (name "VDD_NRF")
+      (class "Default")
+      (node
+        (ref "C8")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R5")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "42")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U1")
+        (pin "43")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U1")
+        (pin "44")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U1")
+        (pin "45")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 25)
+      (name "VIN")
+      (class "Default")
+      (node
+        (ref "C1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D1")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "J1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TP9")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U2")
+        (pin "A1")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 26)
+      (name "VRAIL")
+      (class "Default")
+      (node
+        (ref "C6")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R10")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R5")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R6")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R7")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R9")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TP6")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U2")
+        (pin "D4")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U2")
+        (pin "E1")
+        (pintype "UNSPECIFIED")))))
