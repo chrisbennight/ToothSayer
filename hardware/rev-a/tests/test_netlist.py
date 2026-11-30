@@ -288,8 +288,28 @@ class RevisionANetlistTest(unittest.TestCase):
         # contacts; no real part may be marked as one.
         for ref, value in fields.items():
             self.assertEqual(value == BARE_PAD, ref.startswith(BARE_PAD_PREFIXES), ref)
+        # Every pad the design needs is present: charging contacts, cell pads,
+        # bench-supply wire pads, programming pads and test points.
+        expected_pads = ["BT1", "BT2", "J1", "J2"] + ["TP%d" % n for n in range(1, 12)]
+        self.assertEqual(sorted(r for r, v in fields.items() if v == BARE_PAD), sorted(expected_pads))
         self.assertEqual(sorted(r for r, v in fields.items() if v == SUPPLIED_BY_US), ["U4"])
         self.assertEqual(sorted(r for r, v in fields.items() if v == NOT_FITTED), ["C10", "C9"])
+
+    # The semiconductors' LCSC numbers are the chosen parts listed in the
+    # README's parts table, so the BOM orders (or tells us to consign) the
+    # right part.
+    def test_semiconductor_lcsc_numbers(self):
+        chosen = {
+            "U1": "C54021748",   # HJSIP HJ-N54L_SIP module
+            "U2": "C3682440",    # TI BQ25157YFPR charger
+            "U3": "C47345803",   # Lowpower LPB1010HQVF battery protection
+            "U4": "C7310085",    # Goertek SDV01-003 speech sensor (consigned)
+            "U5": "C17548754",   # ST LIS2DUX12TR motion sensor
+            "D1": "C20615787",   # H7VL10B surge diode
+            "TH1": "C77131",     # Murata NCP15XH103F03RC thermistor
+        }
+        for ref, lcsc in chosen.items():
+            self.assertEqual(self.nl.components[ref]["fields"].get("LCSC"), lcsc, ref)
 
     # The KiCad files are generated from circuit.py; this records which
     # version. Editing circuit.py without regenerating them fails here.
@@ -315,7 +335,9 @@ class RevisionANetlistTest(unittest.TestCase):
         with bom.open(encoding="utf-8", newline="") as fh:
             for row in csv.DictReader(fh):
                 refs = expand_refs(row["Refs"])
+                self.assertEqual(int(row["Qty"]), len(refs), row["Refs"])
                 for ref in refs:
+                    self.assertNotIn(ref, seen, "%s listed twice in the BOM" % ref)
                     self.assertIn(ref, self.nl.components, "%s in BOM but not in netlist" % ref)
                     self.assertEqual(row["LCSC"], self.nl.components[ref]["fields"].get("LCSC", ""), ref)
                     self.assertEqual(row["Assembly"], self.nl.components[ref]["fields"].get("Assembly", ""), ref)
