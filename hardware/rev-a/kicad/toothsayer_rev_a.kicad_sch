@@ -2,7 +2,7 @@
   (version 20250114)
   (generator "skidl")
   (generator_version "0.2.0")
-  (uuid 7e651ec5-7766-4164-a67d-ce11d39a00fb)
+  (uuid f5f91b1d-2e34-4bdf-9b2c-c0934da644f7)
   (paper "A4")
   (title_block
     (title "ToothSayer revision A")
@@ -162,7 +162,7 @@
                 (size 1.27 1.27))))))
       (embedded_fonts no)))
   (sheet
-    (at 129.79 16.51)
+    (at 132.33 10.16)
     (size 32.51 17.78)
     (exclude_from_sim no)
     (in_bom yes)
@@ -176,19 +176,19 @@
       (color 0 0 0 0.0))
     (uuid 99a1dd41-3dd8-59ec-b89f-74aef453a2a5)
     (property "Sheetname" "cell_and_protection1"
-      (at 129.79 15.8 0)
+      (at 132.33 9.45 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left bottom)))
     (property "Sheetfile" "toothsayer_rev_a_cell_and_protection1.kicad_sch"
-      (at 129.79 34.87 0)
+      (at 132.33 28.52 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left top))))
   (sheet
-    (at 133.35 85.09)
+    (at 137.16 33.02)
     (size 22.86 17.78)
     (exclude_from_sim no)
     (in_bom yes)
@@ -202,19 +202,19 @@
       (color 0 0 0 0.0))
     (uuid 385b41bb-bff8-567b-99fe-12273927aee4)
     (property "Sheetname" "charger1"
-      (at 133.35 84.38 0)
+      (at 137.16 32.31 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left bottom)))
     (property "Sheetfile" "toothsayer_rev_a_charger1.kicad_sch"
-      (at 133.35 103.45 0)
+      (at 137.16 51.38 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left top))))
   (sheet
-    (at 131.32 39.37)
+    (at 133.86 146.05)
     (size 29.46 17.78)
     (exclude_from_sim no)
     (in_bom yes)
@@ -228,19 +228,19 @@
       (color 0 0 0 0.0))
     (uuid 9567e918-3a5f-58ef-a32f-8ed558fb95bf)
     (property "Sheetname" "bluetooth_module1"
-      (at 131.32 38.66 0)
+      (at 133.86 145.34 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left bottom)))
     (property "Sheetfile" "toothsayer_rev_a_bluetooth_module1.kicad_sch"
-      (at 131.32 57.73 0)
+      (at 133.86 164.41 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left top))))
   (sheet
-    (at 131.57 130.81)
+    (at 135.38 168.91)
     (size 26.42 17.78)
     (exclude_from_sim no)
     (in_bom yes)
@@ -254,19 +254,19 @@
       (color 0 0 0 0.0))
     (uuid c4c62c3d-3e16-510b-88be-14739f4a23d9)
     (property "Sheetname" "speech_sensor1"
-      (at 131.57 130.1 0)
+      (at 135.38 168.2 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left bottom)))
     (property "Sheetfile" "toothsayer_rev_a_speech_sensor1.kicad_sch"
-      (at 131.57 149.17 0)
+      (at 135.38 187.27 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left top))))
   (sheet
-    (at 131.57 176.53)
+    (at 135.38 101.6)
     (size 26.42 17.78)
     (exclude_from_sim no)
     (in_bom yes)
@@ -280,19 +280,19 @@
       (color 0 0 0 0.0))
     (uuid 7f2ed473-7b1a-514e-9fc3-f70d2d7f465e)
     (property "Sheetname" "motion_sensor1"
-      (at 131.57 175.82 0)
+      (at 135.38 100.89 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left bottom)))
     (property "Sheetfile" "toothsayer_rev_a_motion_sensor1.kicad_sch"
-      (at 131.57 194.89 0)
+      (at 135.38 119.96 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left top))))
   (sheet
-    (at 130.81 62.23)
+    (at 133.35 55.88)
     (size 30.48 17.78)
     (exclude_from_sim no)
     (in_bom yes)
@@ -306,19 +306,19 @@
       (color 0 0 0 0.0))
     (uuid d752b529-ab34-5d9d-8f86-a07af146ad17)
     (property "Sheetname" "charging_contacts1"
-      (at 130.81 61.52 0)
+      (at 133.35 55.17 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left bottom)))
     (property "Sheetfile" "toothsayer_rev_a_charging_contacts1.kicad_sch"
-      (at 130.81 80.59 0)
+      (at 133.35 74.24 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left top))))
   (sheet
-    (at 128.27 153.67)
+    (at 133.35 78.74)
     (size 30.48 17.78)
     (exclude_from_sim no)
     (in_bom yes)
@@ -332,19 +332,19 @@
       (color 0 0 0 0.0))
     (uuid 0301b6bc-23f3-5ab8-8c34-3075c76c8f10)
     (property "Sheetname" "measurement_links1"
-      (at 128.27 152.96 0)
+      (at 133.35 78.03 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left bottom)))
     (property "Sheetfile" "toothsayer_rev_a_measurement_links1.kicad_sch"
-      (at 128.27 172.03 0)
+      (at 133.35 97.1 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left top))))
   (sheet
-    (at 132.84 107.95)
+    (at 136.65 123.19)
     (size 23.88 17.78)
     (exclude_from_sim no)
     (in_bom yes)
@@ -358,20 +358,20 @@
       (color 0 0 0 0.0))
     (uuid 2fffec6c-1d6a-5dfa-b13a-0390a47b9e32)
     (property "Sheetname" "test_pads1"
-      (at 132.84 107.24 0)
+      (at 136.65 122.48 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left bottom)))
     (property "Sheetfile" "toothsayer_rev_a_test_pads1.kicad_sch"
-      (at 132.84 126.31 0)
+      (at 136.65 141.55 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left top))))
   (symbol
     (lib_id "power:PWR_FLAG")
-    (at 167.64 114.3 0)
+    (at 152.4 195.58 0)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -380,31 +380,31 @@
     (fields_autoplaced yes)
     (uuid 01a9a55c-85ef-5e7b-8465-4a4140c13f07)
     (property "Reference" "#FLG1"
-      (at 167.64 111.75999999999999 0)
+      (at 152.4 193.04000000000002 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Value" "PWR_FLAG"
-      (at 167.64 116.84 0)
+      (at 152.4 198.12 0)
       (effects
         (font
           (size 1.27 1.27))
         (justify left)))
     (property "Footprint" ""
-      (at 167.64 114.3 0)
+      (at 152.4 195.58 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "~"
-      (at 167.64 114.3 0)
+      (at 152.4 195.58 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" "Special symbol for telling ERC where power comes from"
-      (at 167.64 114.3 0)
+      (at 152.4 195.58 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -413,46 +413,46 @@
       (uuid b160414b-8eb4-5c6b-a3f9-66696b978f2d))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7"
           (reference "#FLG1")
           (unit 1)))))
   (symbol
     (lib_id "power:GND")
-    (at 167.64 114.3 0.0)
+    (at 152.4 195.58 0.0)
     (unit 1)
     (exclude_from_sim yes)
     (in_bom no)
     (on_board yes)
     (dnp no)
     (fields_autoplaced yes)
-    (uuid 21cfae7e-5896-5884-a631-6d7f8229844a)
+    (uuid 727c980d-5090-5525-bb55-d22e5bbdb471)
     (property "Reference" "#PWR032"
-      (at 167.64 113.03 0)
+      (at 152.4 194.31 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Value" "GND"
-      (at 167.64 110.49 0)
+      (at 152.4 191.77 0)
       (effects
         (font
           (size 1.27 1.27))))
     (property "Footprint" ""
-      (at 167.64 114.3 0)
+      (at 152.4 195.58 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" ""
-      (at 167.64 114.3 0)
+      (at 152.4 195.58 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid 3c2ef2fd-d2b3-5efa-976d-b5516a5399eb))
+      (uuid c2a031a1-6bd3-50ca-b8a9-01058152352b))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7"
           (reference "#PWR032")
           (unit 1))))))

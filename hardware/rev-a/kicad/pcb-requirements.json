@@ -49,5 +49,1305 @@
       "max_v": 6.2
     }
   ],
-  "notes": "Rail limits: VRAIL is the BQ25157 LS/LDO output, on at 1.8 V by default and raised by firmware to about 3.0 V; firmware must never exceed 3.1 V (SDV01-003 absolute maximum 3.6 V). VCELL max 4.32 V is the LPB1010HQVF worst-case over-charge trip (4.315 V at -20..65 C); charger set to 4.15 V. PMID passes VIN through on the BQ25157 (up to 6.2 V OVP). Lessons: a net named VBAT made schematic.build split the net on every seed; renamed VCELL. LPB1010 exposed pad (5) must go to cell negative (CELL_N), not board ground. KiCad has no TestPoint_Pad_D0.8mm footprint."
+  "proximity": [
+    {
+      "reference": "C1",
+      "to_reference": "U2",
+      "to_pad": "A1",
+      "max_distance_mm": 2.0,
+      "reason": "BQ25157 IN bypass (pin table)"
+    },
+    {
+      "reference": "C2",
+      "to_reference": "U2",
+      "to_pad": "A2",
+      "max_distance_mm": 2.0,
+      "reason": "BQ25157: PMID capacitor as close to PMID and GND as possible"
+    },
+    {
+      "reference": "C3",
+      "to_reference": "U2",
+      "to_pad": "A3",
+      "max_distance_mm": 2.0,
+      "reason": "BQ25157 BAT bypass"
+    },
+    {
+      "reference": "C4",
+      "to_reference": "U2",
+      "to_pad": "D1",
+      "max_distance_mm": 2.0,
+      "reason": "BQ25157 VDD capacitor"
+    },
+    {
+      "reference": "C5",
+      "to_reference": "U2",
+      "to_pad": "E4",
+      "max_distance_mm": 2.0,
+      "reason": "BQ25157 VINLS capacitor"
+    },
+    {
+      "reference": "C6",
+      "to_reference": "U2",
+      "to_pad": "D4",
+      "max_distance_mm": 2.0,
+      "reason": "BQ25157 LS/LDO capacitor for stability"
+    },
+    {
+      "reference": "C7",
+      "to_reference": "U3",
+      "to_pad": "1",
+      "max_distance_mm": 1.5,
+      "reason": "LPB1010 VDD capacitor"
+    },
+    {
+      "reference": "C8",
+      "to_reference": "U1",
+      "to_pad": "42",
+      "max_distance_mm": 2.0,
+      "reason": "HJSIP manual 5.2: supply capacitor as close to the module's supply pins as possible"
+    },
+    {
+      "reference": "C11",
+      "to_reference": "U4",
+      "to_pad": "1",
+      "max_distance_mm": 1.5,
+      "reason": "speech sensor supply decoupling"
+    },
+    {
+      "reference": "C12",
+      "to_reference": "U5",
+      "to_pad": "9",
+      "max_distance_mm": 1.5,
+      "reason": "LIS2DUX12 figure 8: decoupling as near as possible to pin 9; one capacitor also serves Vdd_IO (pin 10, same net)"
+    },
+    {
+      "reference": "TH1",
+      "to_reference": "BT1",
+      "max_distance_mm": 3.0,
+      "reason": "thermistor must sense the cell's temperature"
+    }
+  ],
+  "edge": [
+    {
+      "reference": "U1",
+      "edge": "any",
+      "max_distance_mm": 0.5
+    }
+  ],
+  "assessment": {
+    "brief": {
+      "document": "chrisbennight/ToothSayer issue #13",
+      "section": "Revision A schematic",
+      "statement": "A small, low-power device worn on a back molar that streams silent-speech sensor data to an iPhone over Bluetooth, charged from contacts on a stand."
+    },
+    "functions": [
+      {
+        "id": "charging_input",
+        "outcome": "The charging contacts feed the charger safely, and the cell cannot discharge through them.",
+        "criteria": [
+          {
+            "id": "charge_input_path",
+            "statement": "The positive charging contact reaches the charger's IN pin, its input capacitor and the surge diode.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "TI BQ25157 datasheet ZHCSLW6A (SLUSEC5), sha256 6cb806ab85a0",
+                "section": "Table 7-1, IN (p5)",
+                "statement": "Bypass IN to GND with at least 1-µF of capacitance using a ceramic capacitor."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "contact_pos",
+                "surge_diode",
+                "charger_in",
+                "input_cap"
+              ]
+            }
+          },
+          {
+            "id": "charge_return_path",
+            "statement": "The negative charging contact, the surge diode and the charger's GND share board ground.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "TI BQ25157 datasheet ZHCSLW6A (SLUSEC5), sha256 6cb806ab85a0",
+                "section": "Table 7-1, GND (p5)",
+                "statement": "Ground connection. Connect to the ground plane of the circuit."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "contact_neg",
+                "surge_return",
+                "charger_gnd"
+              ]
+            }
+          },
+          {
+            "id": "pmid_not_tied_to_in",
+            "statement": "PMID is not connected to IN.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "TI BQ25157 datasheet ZHCSLW6A (SLUSEC5), sha256 6cb806ab85a0",
+                "section": "Table 7-1, PMID (p5)",
+                "statement": "Shorting PMID to IN pin is not recommended as it may cause large discharge current from battery to IN if IN pin is not truly floating."
+              }
+            ],
+            "expectation": {
+              "kind": "separated",
+              "interfaces": [
+                "charger_in",
+                "charger_pmid"
+              ]
+            }
+          },
+          {
+            "id": "contacts_dead_off_stand",
+            "statement": "With the device off the stand, the charging contacts carry no voltage and no current flows out of the cell through them.",
+            "required_from": "measured_acceptance",
+            "sources": [
+              {
+                "document": "chrisbennight/ToothSayer issue #13",
+                "section": "Charging",
+                "statement": "With the device off the stand, the contacts must carry no voltage and no current may flow out of the battery through them."
+              }
+            ],
+            "expectation": {
+              "kind": "evidence_required",
+              "evidence": "Bench measurement on an assembled board with a cell fitted: voltage across J1-J2 and current out of J1 with the contacts open and loaded."
+            }
+          },
+          {
+            "id": "contact_voltage_decay",
+            "statement": "After the device is lifted off the stand, the voltage across the charging contacts falls below 0.1 V; the decay time is recorded.",
+            "required_from": "measured_acceptance",
+            "sources": [
+              {
+                "document": "chrisbennight/ToothSayer issue #13",
+                "section": "Charging",
+                "statement": "With the device off the stand, the contacts must carry no voltage and no current may flow out of the battery through them."
+              }
+            ],
+            "expectation": {
+              "kind": "evidence_required",
+              "evidence": "Oscilloscope capture of the J1-J2 voltage from the moment of undocking until it falls below 0.1 V, with a cell fitted. The input capacitor C1 (10 µF) holds charge after undocking until the charger's input and D1 discharge it."
+            }
+          }
+        ]
+      },
+      {
+        "id": "cell_protection",
+        "outcome": "The protection chip sits in the cell's negative lead and can disconnect the cell.",
+        "criteria": [
+          {
+            "id": "protection_in_negative_lead",
+            "statement": "The cell's negative pad, the protection chip's GND pin, its exposed pad and its storage-mode pin are on the cell-negative net.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "Lowpower LPB1010HQVF datasheet rev 1.2, sha256 aafcd678355b",
+                "section": "Pin description (p2)",
+                "statement": "VM: output of internal switch, connected to system ground; GND is the cell negative side."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "cell_neg_pad",
+                "prot_gnd",
+                "prot_ctl",
+                "prot_pad"
+              ]
+            }
+          },
+          {
+            "id": "protection_switch_to_ground",
+            "statement": "The protection chip's switched VM pin is board ground.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "Lowpower LPB1010HQVF datasheet rev 1.2, sha256 aafcd678355b",
+                "section": "Pin description (p2)",
+                "statement": "VM: Output of internal switch, connected to system ground."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "prot_vm",
+                "charger_gnd"
+              ]
+            }
+          },
+          {
+            "id": "cell_negative_not_board_ground",
+            "statement": "The cell-negative side and board ground stay separate nets, so the protection switch is not bypassed.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "Lowpower LPB1010HQVF datasheet rev 1.2, sha256 aafcd678355b",
+                "section": "Pin description (p2)",
+                "statement": "VM: Output of internal switch, connected to system ground."
+              }
+            ],
+            "expectation": {
+              "kind": "separated",
+              "interfaces": [
+                "prot_gnd",
+                "prot_vm"
+              ]
+            }
+          },
+          {
+            "id": "cell_positive_to_bat",
+            "statement": "The cell's positive pad reaches the charger's BAT pin and the protection chip's supply resistor.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "TI BQ25157 datasheet ZHCSLW6A (SLUSEC5), sha256 6cb806ab85a0",
+                "section": "Table 7-1, BAT (p6)",
+                "statement": "Battery Connection. Connect to the positive terminal of the battery."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "cell_pos_pad",
+                "charger_bat",
+                "prot_supply"
+              ]
+            }
+          },
+          {
+            "id": "charge_settings_match_cell",
+            "statement": "Before the first charge, the charger's programmed charge voltage and current, and its power-on defaults (4.20 V, 10 mA), are within the fitted cell's datasheet limits; the planned setting is 4.15 V.",
+            "required_from": "measured_acceptance",
+            "sources": [
+              {
+                "document": "chrisbennight/ToothSayer issue #13",
+                "section": "Charger settings",
+                "statement": "The charger's I2C watchdog returns all settings to defaults (4.20 V, 10 mA); the defaults are within the cells' limits."
+              },
+              {
+                "document": "TI BQ25157 datasheet ZHCSLW6A (SLUSEC5), sha256 6cb806ab85a0",
+                "section": "Watchdog timers",
+                "statement": "Settings return to defaults after 25 to 50 s without an I2C transaction."
+              }
+            ],
+            "expectation": {
+              "kind": "evidence_required",
+              "evidence": "The fitted cell's datasheet limits compared with the firmware's charger configuration and the BQ25157 register defaults, then a bench charge measured at the cell."
+            }
+          }
+        ]
+      },
+      {
+        "id": "system_rail",
+        "outcome": "One LDO rail supplies every load through its own measurement link, within every part's limits.",
+        "criteria": [
+          {
+            "id": "rail_feeds_loads",
+            "statement": "The charger's LS/LDO output supplies VIO and each load's measurement link.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "TI BQ25157 datasheet ZHCSLW6A (SLUSEC5), sha256 6cb806ab85a0",
+                "section": "Table 7-1, VIO (p6)",
+                "statement": "Connect to system IO supply to allow level shifting of input signals (SDA, SCL, LP and CE)."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "ldo_out",
+                "vio",
+                "link_module",
+                "link_mic",
+                "link_acc"
+              ]
+            }
+          },
+          {
+            "id": "module_supply",
+            "statement": "The module's supply pins are fed from its measurement link.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "HJSIP HJ-N54_SIP_L15 hardware design manual, sha256 2511f5aff511",
+                "section": "Pin table (p11)",
+                "statement": "42-45 VDD_NRF: power input, 1.7-3.6 V."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "link",
+                "vdd1",
+                "vdd4",
+                "vdd2",
+                "vdd3"
+              ]
+            }
+          },
+          {
+            "id": "sensor_supplies",
+            "statement": "The speech sensor's supply pin is fed from its own measurement link.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "Goertek SDV01-003 datasheet v1.2, sha256 68ac6a6ba554",
+                "section": "Table 5 (p8)",
+                "statement": "Pin 1 VDD: power supply voltage."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "mic_link",
+                "mic_vdd"
+              ]
+            }
+          },
+          {
+            "id": "motion_sensor_supply",
+            "statement": "Both motion-sensor supply pins are fed from its measurement link.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "ST LIS2DUX12 datasheet, sha256 65156f7ab141",
+                "section": "Figure 8, application hints (p17)",
+                "statement": "Vdd and Vdd_IO supply pins with 100 nF decoupling."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "acc_link",
+                "acc_vdd",
+                "acc_vdd_io"
+              ]
+            }
+          },
+          {
+            "id": "rail_never_above_3v6",
+            "statement": "Firmware never sets the LDO above 3.6 V, the speech sensor's absolute maximum (the LDO can be set to 3.7 V).",
+            "required_from": "measured_acceptance",
+            "sources": [
+              {
+                "document": "Goertek SDV01-003 datasheet v1.2, sha256 68ac6a6ba554",
+                "section": "Table 6 (p9)",
+                "statement": "Supply Voltage, all pins: -0.3 to +3.6 V absolute maximum."
+              }
+            ],
+            "expectation": {
+              "kind": "evidence_required",
+              "evidence": "Firmware review and a bench measurement of VRAIL across every firmware state."
+            }
+          },
+          {
+            "id": "rail_never_above_3v1",
+            "statement": "Firmware never sets the LDO above 3.1 V, the rail limit recorded for VRAIL; it keeps margin below the speech sensor's 3.6 V absolute maximum (the LDO can be set to 3.7 V).",
+            "required_from": "measured_acceptance",
+            "sources": [
+              {
+                "document": "Goertek SDV01-003 datasheet v1.2, sha256 68ac6a6ba554",
+                "section": "Table 6 (p9)",
+                "statement": "Supply Voltage, all pins: -0.3 to +3.6 V absolute maximum."
+              },
+              {
+                "document": "ToothSayer revision A requirements (this file)",
+                "section": "rails: VRAIL",
+                "statement": "VRAIL nominal 3.0 V, max 3.1 V."
+              }
+            ],
+            "expectation": {
+              "kind": "evidence_required",
+              "evidence": "Firmware review and a bench measurement of VRAIL across every firmware state, against the 3.1 V rail limit."
+            }
+          },
+          {
+            "id": "ldo_input_from_pmid",
+            "statement": "The LDO's input VINLS is on PMID, with its input capacitor.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "TI BQ25157 datasheet ZHCSLW6A (SLUSEC5), sha256 6cb806ab85a0",
+                "section": "Table 7-1, VINLS (p6)",
+                "statement": "Input to the Load Switch / LDO output. Connect at least 1 µF of ceramic capacitance from this pin to ground."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "vinls",
+                "pmid_a2",
+                "pmid_b2",
+                "vinls_cap"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "i2c_bus",
+        "outcome": "The module talks to the charger and motion sensor over one I2C bus.",
+        "criteria": [
+          {
+            "id": "scl_shared",
+            "statement": "SCL joins the module, charger, motion sensor and its pull-up.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "TI BQ25157 datasheet ZHCSLW6A (SLUSEC5), sha256 6cb806ab85a0",
+                "section": "Table 7-1, SCL (p5)",
+                "statement": "Connect SCL to the logic rail through a 10-kΩ resistor."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "module",
+                "charger",
+                "sensor",
+                "pullup",
+                "probe_pad"
+              ]
+            }
+          },
+          {
+            "id": "sda_shared",
+            "statement": "SDA joins the module, charger, motion sensor and its pull-up.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "TI BQ25157 datasheet ZHCSLW6A (SLUSEC5), sha256 6cb806ab85a0",
+                "section": "Table 7-1, SDA (p5)",
+                "statement": "Connect SDA to the logic rail through a 10-kΩ resistor."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "module",
+                "charger",
+                "sensor",
+                "pullup",
+                "probe_pad"
+              ]
+            }
+          },
+          {
+            "id": "scl_sda_distinct",
+            "statement": "SCL and SDA are different nets.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "TI BQ25157 datasheet ZHCSLW6A (SLUSEC5), sha256 6cb806ab85a0",
+                "section": "Table 7-1 (p5)",
+                "statement": "SCL and SDA are separate I2C pins."
+              }
+            ],
+            "expectation": {
+              "kind": "separated",
+              "interfaces": [
+                "scl",
+                "sda"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "speech_sensing",
+        "outcome": "The module reads the speech sensor over PDM.",
+        "criteria": [
+          {
+            "id": "pdm_clock",
+            "statement": "The module's PDM clock pin drives the speech sensor's CLK.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "Goertek SDV01-003 datasheet v1.2, sha256 68ac6a6ba554",
+                "section": "Table 5 (p8)",
+                "statement": "Pin 2 CLK: digital clock signal."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "module_clk",
+                "sensor_clk"
+              ]
+            }
+          },
+          {
+            "id": "pdm_data",
+            "statement": "The speech sensor's DATA reaches the module's PDM data pin.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "Goertek SDV01-003 datasheet v1.2, sha256 68ac6a6ba554",
+                "section": "Table 5 (p8)",
+                "statement": "Pin 3 DATA: digital PDM signal."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "module_data",
+                "sensor_data"
+              ]
+            }
+          },
+          {
+            "id": "pdm_lines_distinct",
+            "statement": "PDM clock and data are different nets.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "Goertek SDV01-003 datasheet v1.2, sha256 68ac6a6ba554",
+                "section": "Table 5 (p8)",
+                "statement": "CLK and DATA are separate pins."
+              }
+            ],
+            "expectation": {
+              "kind": "separated",
+              "interfaces": [
+                "clk",
+                "data"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "battery_temperature",
+        "outcome": "The charger refuses to charge outside the cell's temperature range.",
+        "criteria": [
+          {
+            "id": "thermistor_on_ts",
+            "statement": "The thermistor and its parallel 10 k resistor are on the charger's TS pin.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "TI BQ25157 datasheet ZHCSLW6A (SLUSEC5), sha256 6cb806ab85a0",
+                "section": "Table 7-1, TS (p6)",
+                "statement": "Connect TS to a 10-kΩ NTC thermistor in parallel to a 10-kΩ resistor."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "ts",
+                "ntc",
+                "parallel"
+              ]
+            }
+          },
+          {
+            "id": "thermistor_returns",
+            "statement": "The thermistor and its parallel resistor return to the charger's ground.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "TI BQ25157 datasheet ZHCSLW6A (SLUSEC5), sha256 6cb806ab85a0",
+                "section": "Table 7-1, TS (p6)",
+                "statement": "Connect TS to a 10-kΩ NTC thermistor in parallel to a 10-kΩ resistor."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "ntc_return",
+                "parallel_return",
+                "charger_gnd"
+              ]
+            }
+          },
+          {
+            "id": "charging_stops_out_of_range",
+            "statement": "Charging stops when the thermistor is below about 0 °C or above about 45 °C, and resumes inside that range.",
+            "required_from": "measured_acceptance",
+            "sources": [
+              {
+                "document": "TI BQ25157 datasheet ZHCSLW6A (SLUSEC5), sha256 6cb806ab85a0",
+                "section": "Table 7-1, TS (p6)",
+                "statement": "Battery Pack NTC Monitor. Connect TS to a 10-kΩ NTC thermistor in parallel to a 10-kΩ resistor."
+              },
+              {
+                "document": "chrisbennight/ToothSayer issue #13",
+                "section": "Charger settings",
+                "statement": "The charger refuses to charge outside the cell's safe temperature range."
+              }
+            ],
+            "expectation": {
+              "kind": "evidence_required",
+              "evidence": "Bench measurement of charge current while the thermistor TH1 is cooled and heated through the thresholds, with the cell's temperature measured independently."
+            }
+          }
+        ]
+      },
+      {
+        "id": "gesture_wake",
+        "outcome": "A gesture detected by the motion sensor can wake the module.",
+        "criteria": [
+          {
+            "id": "motion_interrupt",
+            "statement": "The motion sensor's INT1 reaches the module GPIO used to wake it.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "chrisbennight/ToothSayer issue #13",
+                "section": "Motion sensor",
+                "statement": "Connect its interrupt pin to a GPIO that can wake the processor from System OFF."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "sensor_int1",
+                "module_gpio"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "programming",
+        "outcome": "The module can be programmed through pads a spring-pin jig can reach.",
+        "criteria": [
+          {
+            "id": "debug_data_pad",
+            "statement": "SWDIO reaches its programming pad.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "chrisbennight/ToothSayer issue #13",
+                "section": "Programming",
+                "statement": "Programming pads: SWDIO, SWDCLK, NRESET, rail and ground."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "swdio",
+                "swdio_pad"
+              ]
+            }
+          },
+          {
+            "id": "debug_clock_pad",
+            "statement": "SWDCLK reaches its programming pad.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "chrisbennight/ToothSayer issue #13",
+                "section": "Programming",
+                "statement": "Programming pads: SWDIO, SWDCLK, NRESET, rail and ground."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "swdclk",
+                "swdclk_pad"
+              ]
+            }
+          },
+          {
+            "id": "debug_reset_pad",
+            "statement": "NRESET reaches its programming pad.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "chrisbennight/ToothSayer issue #13",
+                "section": "Programming",
+                "statement": "Programming pads: SWDIO, SWDCLK, NRESET, rail and ground."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "nreset",
+                "nreset_pad"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "antenna",
+        "outcome": "The module's built-in antenna has footprints for tuning parts.",
+        "criteria": [
+          {
+            "id": "antenna_network",
+            "statement": "The module's RF pin reaches the series link and the first shunt position.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "HJSIP HJ-N54_SIP_L15 hardware design manual, sha256 2511f5aff511",
+                "section": "Section 3.2.1",
+                "statement": "Pi network footprints between RF (23) and antenna (24)."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "rf",
+                "series_in",
+                "shunt1"
+              ]
+            }
+          },
+          {
+            "id": "antenna_input",
+            "statement": "The antenna input reaches the series link's far side and the second shunt position.",
+            "required_from": "design_review",
+            "sources": [
+              {
+                "document": "HJSIP HJ-N54_SIP_L15 hardware design manual, sha256 2511f5aff511",
+                "section": "Section 3.2.1",
+                "statement": "Pi network footprints between RF (23) and antenna (24)."
+              }
+            ],
+            "expectation": {
+              "kind": "connected",
+              "interfaces": [
+                "ant",
+                "series_out",
+                "shunt2"
+              ]
+            }
+          },
+          {
+            "id": "antenna_tuned_in_mouth",
+            "statement": "The antenna match is measured in a mouth-like medium, and C9/C10/R8 are changed only if tuning shows a need.",
+            "required_from": "measured_acceptance",
+            "sources": [
+              {
+                "document": "chrisbennight/ToothSayer issue #13",
+                "section": "Bluetooth",
+                "statement": "Tuning needs a NanoVNA, with the board in salt water or something similarly mouth-like."
+              }
+            ],
+            "expectation": {
+              "kind": "evidence_required",
+              "evidence": "NanoVNA measurement of the assembled board in salt water or a similar mouth-like medium."
+            }
+          }
+        ]
+      }
+    ],
+    "implementation": {
+      "functions": {
+        "antenna": [
+          "R8",
+          "C9",
+          "C10"
+        ],
+        "battery_temperature": [
+          "TH1",
+          "R1"
+        ],
+        "cell_protection": [
+          "U3",
+          "R4",
+          "C7",
+          "BT1",
+          "BT2",
+          "TP1",
+          "TP2"
+        ],
+        "charging_input": [
+          "J1",
+          "J2",
+          "D1",
+          "C1"
+        ],
+        "gesture_wake": [
+          "U5",
+          "C12"
+        ],
+        "i2c_bus": [
+          "R9",
+          "R10",
+          "TP9",
+          "TP10"
+        ],
+        "programming": [
+          "U1",
+          "C8",
+          "TP3",
+          "TP4",
+          "TP5"
+        ],
+        "speech_sensing": [
+          "U4",
+          "C11"
+        ],
+        "system_rail": [
+          "U2",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "R2",
+          "R3",
+          "R5",
+          "R6",
+          "R7",
+          "TP6",
+          "TP7",
+          "TP8"
+        ]
+      },
+      "evaluations": {
+        "antenna_input": {
+          "kind": "native_connectivity",
+          "pins": {
+            "ant": {
+              "reference": "U1",
+              "pin": "24"
+            },
+            "series_out": {
+              "reference": "R8",
+              "pin": "2"
+            },
+            "shunt2": {
+              "reference": "C10",
+              "pin": "1"
+            }
+          }
+        },
+        "antenna_network": {
+          "kind": "native_connectivity",
+          "pins": {
+            "rf": {
+              "reference": "U1",
+              "pin": "23"
+            },
+            "series_in": {
+              "reference": "R8",
+              "pin": "1"
+            },
+            "shunt1": {
+              "reference": "C9",
+              "pin": "1"
+            }
+          }
+        },
+        "cell_negative_not_board_ground": {
+          "kind": "native_connectivity",
+          "pins": {
+            "prot_gnd": {
+              "reference": "U3",
+              "pin": "2"
+            },
+            "prot_vm": {
+              "reference": "U3",
+              "pin": "4"
+            }
+          }
+        },
+        "cell_positive_to_bat": {
+          "kind": "native_connectivity",
+          "pins": {
+            "cell_pos_pad": {
+              "reference": "BT1",
+              "pin": "1"
+            },
+            "charger_bat": {
+              "reference": "U2",
+              "pin": "A3"
+            },
+            "prot_supply": {
+              "reference": "R4",
+              "pin": "1"
+            }
+          }
+        },
+        "charge_input_path": {
+          "kind": "native_connectivity",
+          "pins": {
+            "charger_in": {
+              "reference": "U2",
+              "pin": "A1"
+            },
+            "contact_pos": {
+              "reference": "J1",
+              "pin": "1"
+            },
+            "input_cap": {
+              "reference": "C1",
+              "pin": "1"
+            },
+            "surge_diode": {
+              "reference": "D1",
+              "pin": "1"
+            }
+          }
+        },
+        "charge_return_path": {
+          "kind": "native_connectivity",
+          "pins": {
+            "charger_gnd": {
+              "reference": "U2",
+              "pin": "A4"
+            },
+            "contact_neg": {
+              "reference": "J2",
+              "pin": "1"
+            },
+            "surge_return": {
+              "reference": "D1",
+              "pin": "2"
+            }
+          }
+        },
+        "debug_clock_pad": {
+          "kind": "native_connectivity",
+          "pins": {
+            "swdclk": {
+              "reference": "U1",
+              "pin": "28"
+            },
+            "swdclk_pad": {
+              "reference": "TP4",
+              "pin": "1"
+            }
+          }
+        },
+        "debug_data_pad": {
+          "kind": "native_connectivity",
+          "pins": {
+            "swdio": {
+              "reference": "U1",
+              "pin": "2"
+            },
+            "swdio_pad": {
+              "reference": "TP3",
+              "pin": "1"
+            }
+          }
+        },
+        "debug_reset_pad": {
+          "kind": "native_connectivity",
+          "pins": {
+            "nreset": {
+              "reference": "U1",
+              "pin": "37"
+            },
+            "nreset_pad": {
+              "reference": "TP5",
+              "pin": "1"
+            }
+          }
+        },
+        "ldo_input_from_pmid": {
+          "kind": "native_connectivity",
+          "pins": {
+            "pmid_a2": {
+              "reference": "U2",
+              "pin": "A2"
+            },
+            "pmid_b2": {
+              "reference": "U2",
+              "pin": "B2"
+            },
+            "vinls": {
+              "reference": "U2",
+              "pin": "E4"
+            },
+            "vinls_cap": {
+              "reference": "C5",
+              "pin": "1"
+            }
+          }
+        },
+        "module_supply": {
+          "kind": "native_connectivity",
+          "pins": {
+            "link": {
+              "reference": "R5",
+              "pin": "2"
+            },
+            "vdd1": {
+              "reference": "U1",
+              "pin": "42"
+            },
+            "vdd2": {
+              "reference": "U1",
+              "pin": "43"
+            },
+            "vdd3": {
+              "reference": "U1",
+              "pin": "44"
+            },
+            "vdd4": {
+              "reference": "U1",
+              "pin": "45"
+            }
+          }
+        },
+        "motion_interrupt": {
+          "kind": "native_connectivity",
+          "pins": {
+            "module_gpio": {
+              "reference": "U1",
+              "pin": "9"
+            },
+            "sensor_int1": {
+              "reference": "U5",
+              "pin": "12"
+            }
+          }
+        },
+        "motion_sensor_supply": {
+          "kind": "native_connectivity",
+          "pins": {
+            "acc_link": {
+              "reference": "R7",
+              "pin": "2"
+            },
+            "acc_vdd": {
+              "reference": "U5",
+              "pin": "9"
+            },
+            "acc_vdd_io": {
+              "reference": "U5",
+              "pin": "10"
+            }
+          }
+        },
+        "pdm_clock": {
+          "kind": "native_connectivity",
+          "pins": {
+            "module_clk": {
+              "reference": "U1",
+              "pin": "17"
+            },
+            "sensor_clk": {
+              "reference": "U4",
+              "pin": "2"
+            }
+          }
+        },
+        "pdm_data": {
+          "kind": "native_connectivity",
+          "pins": {
+            "module_data": {
+              "reference": "U1",
+              "pin": "14"
+            },
+            "sensor_data": {
+              "reference": "U4",
+              "pin": "3"
+            }
+          }
+        },
+        "pdm_lines_distinct": {
+          "kind": "native_connectivity",
+          "pins": {
+            "clk": {
+              "reference": "U4",
+              "pin": "2"
+            },
+            "data": {
+              "reference": "U4",
+              "pin": "3"
+            }
+          }
+        },
+        "pmid_not_tied_to_in": {
+          "kind": "native_connectivity",
+          "pins": {
+            "charger_in": {
+              "reference": "U2",
+              "pin": "A1"
+            },
+            "charger_pmid": {
+              "reference": "U2",
+              "pin": "A2"
+            }
+          }
+        },
+        "protection_in_negative_lead": {
+          "kind": "native_connectivity",
+          "pins": {
+            "cell_neg_pad": {
+              "reference": "BT2",
+              "pin": "1"
+            },
+            "prot_ctl": {
+              "reference": "U3",
+              "pin": "3"
+            },
+            "prot_gnd": {
+              "reference": "U3",
+              "pin": "2"
+            },
+            "prot_pad": {
+              "reference": "U3",
+              "pin": "5"
+            }
+          }
+        },
+        "protection_switch_to_ground": {
+          "kind": "native_connectivity",
+          "pins": {
+            "charger_gnd": {
+              "reference": "U2",
+              "pin": "A4"
+            },
+            "prot_vm": {
+              "reference": "U3",
+              "pin": "4"
+            }
+          }
+        },
+        "rail_feeds_loads": {
+          "kind": "native_connectivity",
+          "pins": {
+            "ldo_out": {
+              "reference": "U2",
+              "pin": "D4"
+            },
+            "link_acc": {
+              "reference": "R7",
+              "pin": "1"
+            },
+            "link_mic": {
+              "reference": "R6",
+              "pin": "1"
+            },
+            "link_module": {
+              "reference": "R5",
+              "pin": "1"
+            },
+            "vio": {
+              "reference": "U2",
+              "pin": "E1"
+            }
+          }
+        },
+        "scl_sda_distinct": {
+          "kind": "native_connectivity",
+          "pins": {
+            "scl": {
+              "reference": "U1",
+              "pin": "15"
+            },
+            "sda": {
+              "reference": "U1",
+              "pin": "18"
+            }
+          }
+        },
+        "scl_shared": {
+          "kind": "native_connectivity",
+          "pins": {
+            "charger": {
+              "reference": "U2",
+              "pin": "E3"
+            },
+            "module": {
+              "reference": "U1",
+              "pin": "15"
+            },
+            "probe_pad": {
+              "reference": "TP9",
+              "pin": "1"
+            },
+            "pullup": {
+              "reference": "R9",
+              "pin": "2"
+            },
+            "sensor": {
+              "reference": "U5",
+              "pin": "1"
+            }
+          }
+        },
+        "sda_shared": {
+          "kind": "native_connectivity",
+          "pins": {
+            "charger": {
+              "reference": "U2",
+              "pin": "E2"
+            },
+            "module": {
+              "reference": "U1",
+              "pin": "18"
+            },
+            "probe_pad": {
+              "reference": "TP10",
+              "pin": "1"
+            },
+            "pullup": {
+              "reference": "R10",
+              "pin": "2"
+            },
+            "sensor": {
+              "reference": "U5",
+              "pin": "4"
+            }
+          }
+        },
+        "sensor_supplies": {
+          "kind": "native_connectivity",
+          "pins": {
+            "mic_link": {
+              "reference": "R6",
+              "pin": "2"
+            },
+            "mic_vdd": {
+              "reference": "U4",
+              "pin": "1"
+            }
+          }
+        },
+        "thermistor_on_ts": {
+          "kind": "native_connectivity",
+          "pins": {
+            "ntc": {
+              "reference": "TH1",
+              "pin": "1"
+            },
+            "parallel": {
+              "reference": "R1",
+              "pin": "1"
+            },
+            "ts": {
+              "reference": "U2",
+              "pin": "B4"
+            }
+          }
+        },
+        "thermistor_returns": {
+          "kind": "native_connectivity",
+          "pins": {
+            "charger_gnd": {
+              "reference": "U2",
+              "pin": "A4"
+            },
+            "ntc_return": {
+              "reference": "TH1",
+              "pin": "2"
+            },
+            "parallel_return": {
+              "reference": "R1",
+              "pin": "2"
+            }
+          }
+        }
+      },
+      "exclusions": []
+    }
+  },
+  "notes": "Rail limits: VRAIL is the BQ25157 LS/LDO output, on at 1.8 V by default and raised by firmware to about 3.0 V; firmware must never exceed 3.1 V (SDV01-003 absolute maximum 3.6 V). VCELL max 4.32 V is the LPB1010HQVF worst-case over-charge trip (4.315 V at -20..65 C); charger set to 4.15 V. PMID passes VIN through on the BQ25157 (up to 6.2 V OVP). Layout: the HJSIP manual (section 5.2) puts the module's antenna at a board edge, ideally a corner, with no parts, copper or traces near or under it; keep-outs need board coordinates and are added with the layout (issues #12 and #14). Capacitors are sized for the capacitance they keep under DC bias (see circuit.py). Lessons: a net named VBAT made schematic.build split the net on every seed; renamed VCELL. LPB1010 exposed pad (5) must go to cell negative (CELL_N), not board ground. KiCad has no TestPoint_Pad_D0.8mm footprint. @subcircuit sheets need auto_stub on small designs."
 }

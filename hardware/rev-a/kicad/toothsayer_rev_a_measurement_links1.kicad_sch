@@ -142,63 +142,8 @@
       (uuid c6abb098-e4f1-5679-b116-f55b50352ea3))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/0301b6bc-23f3-5ab8-8c34-3075c76c8f10"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/0301b6bc-23f3-5ab8-8c34-3075c76c8f10"
           (reference "R5")
-          (unit 1)))))
-  (symbol
-    (lib_id "Device:R")
-    (at 147.32 95.25 0)
-    (unit 1)
-    (exclude_from_sim no)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (fields_autoplaced yes)
-    (uuid 478fdd1e-7777-58b8-9a69-a4681b44d288)
-    (property "Reference" "R6"
-      (at 147.32 92.71 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (justify left)))
-    (property "Value" "0R"
-      (at 147.32 97.79 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (justify left)))
-    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-      (at 147.32 95.25 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Datasheet" "~"
-      (at 147.32 95.25 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Description" "Resistor"
-      (at 147.32 95.25 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "LCSC" "C17168"
-      (at 147.32 100.33 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (pin "1"
-      (uuid f4429104-9e5f-5c09-a099-19723bcef3e2))
-    (pin "2"
-      (uuid 88ea1529-67a1-5146-9587-3cebea2cae9b))
-    (instances
-      (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/0301b6bc-23f3-5ab8-8c34-3075c76c8f10"
-          (reference "R6")
           (unit 1)))))
   (symbol
     (lib_id "Device:R")
@@ -209,8 +154,8 @@
     (on_board yes)
     (dnp no)
     (fields_autoplaced yes)
-    (uuid 68196c2b-7ca8-5785-965d-0b018a61d08b)
-    (property "Reference" "R7"
+    (uuid 478fdd1e-7777-58b8-9a69-a4681b44d288)
+    (property "Reference" "R6"
       (at 156.21 92.71 0)
       (effects
         (font
@@ -247,12 +192,67 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
+      (uuid f4429104-9e5f-5c09-a099-19723bcef3e2))
+    (pin "2"
+      (uuid 88ea1529-67a1-5146-9587-3cebea2cae9b))
+    (instances
+      (project "toothsayer_rev_a"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/0301b6bc-23f3-5ab8-8c34-3075c76c8f10"
+          (reference "R6")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:R")
+    (at 147.32 95.25 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 68196c2b-7ca8-5785-965d-0b018a61d08b)
+    (property "Reference" "R7"
+      (at 147.32 92.71 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "0R"
+      (at 147.32 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 147.32 95.25 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 147.32 95.25 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 147.32 95.25 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C17168"
+      (at 147.32 100.33 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
       (uuid ceb66b45-e67c-5362-a3c7-345a2ae8fab6))
     (pin "2"
       (uuid 75e86191-256b-5171-adcb-577de0d31564))
     (instances
       (project "toothsayer_rev_a"
-        (path "/7e651ec5-7766-4164-a67d-ce11d39a00fb/0301b6bc-23f3-5ab8-8c34-3075c76c8f10"
+        (path "/f5f91b1d-2e34-4bdf-9b2c-c0934da644f7/0301b6bc-23f3-5ab8-8c34-3075c76c8f10"
           (reference "R7")
           (unit 1)))))
   (global_label "VRAIL"
@@ -273,33 +273,33 @@
     (uuid 0e671328-e9a5-5ee9-9b30-e2f066ba3ad5))
   (global_label "VRAIL"
     (shape bidirectional)
-    (at 147.32 91.44 90)
-    (effects
-      (font
-        (size 1.27 1.27))
-      (justify left))
-    (uuid 3faa2c92-31bc-5181-a08b-0acb7633118f))
-  (global_label "VDD_MIC"
-    (shape bidirectional)
-    (at 147.32 99.06 270)
-    (effects
-      (font
-        (size 1.27 1.27))
-      (justify right))
-    (uuid bd02ccf7-ed30-5c0a-bb19-7d4e5048f60a))
-  (global_label "VRAIL"
-    (shape bidirectional)
     (at 156.21 91.44 90)
     (effects
       (font
         (size 1.27 1.27))
       (justify left))
     (uuid 5ec904bc-7692-5072-8a49-d8ab69406d8f))
-  (global_label "VDD_ACC"
+  (global_label "VDD_MIC"
     (shape bidirectional)
     (at 156.21 99.06 270)
     (effects
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid bffb8b55-a042-562e-ab7a-29b3e5ebf2dc)))
+    (uuid 90f201bc-cb4a-5611-96a3-03201223d512))
+  (global_label "VRAIL"
+    (shape bidirectional)
+    (at 147.32 91.44 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 3faa2c92-31bc-5181-a08b-0acb7633118f))
+  (global_label "VDD_ACC"
+    (shape bidirectional)
+    (at 147.32 99.06 270)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 76d0a1fd-a95e-5dde-8ec4-4032cddaf767)))

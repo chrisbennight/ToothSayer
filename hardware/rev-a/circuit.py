@@ -68,6 +68,7 @@ def pad(ref, value, footprint):
 # JLCPCB basic parts for passives.
 R_10K, R_4K7, R_1K, R_100K, R_0 = "C25744", "C25900", "C11702", "C25741", "C17168"
 C_100N, C_1U_25V, C_2U2_6V3, C_10U_25V = "C1525", "C52923", "C12530", "C96446"
+C_4U7_10V, C_10U_10V = "C23733", "C19702"
 
 # Each function below draws as its own schematic sheet. The nets passed in
 # are the sheet's connections to the rest of the board; nets made inside a
@@ -117,13 +118,29 @@ def charger(vin, pmid, vbat, vrail, gnd, sda, scl, chg_int_n, chg_lp_n, chg_pg_n
     scl += u_chg["E3"]
     pmid += u_chg["E4"]                   # VINLS: the LDO runs from PMID
 
-    # Charger capacitors (datasheet pin table).
-    c_in = cap("1uF", C_1U_25V, "C1"); vin += c_in[1]; gnd += c_in[2]
+    # Charger capacitors (datasheet pin table). Ceramic capacitors lose much
+    # of their capacitance under DC voltage, so each is sized for what it keeps
+    # at its working voltage, read from Samsung's DC-bias curves (typical):
+    #   C1 IN, 5 V: at least 1 uF. A 1 uF 25 V 0402 keeps about 0.43 uF, so
+    #     this is the 25 V 10 uF 0603 already used for C2.
+    #   C2 PMID, 5 V from the stand (6.2 V at the input's over-voltage
+    #     limit): at least 3 uF after derating. C5 on the same net keeps
+    #     about 3.2 uF at 5 V by itself; at 6.2 V it keeps about 2.5 uF and
+    #     C2 must supply the rest. No curve was found for C2's part, so
+    #     measure PMID's capacitance at bring-up.
+    #   C3 BAT, up to 4.35 V: at least 1 uF; a 4.7 uF 10 V 0402 keeps about
+    #     1.4 uF at 4.2 V.
+    #   C5 VINLS (on PMID): at least 1 uF; a 10 uF 10 V 0603 keeps about
+    #     3.2 uF at 5 V.
+    #   C6 LS/LDO, 3.0 V rail: 2.2 uF after derating, for the LDO's
+    #     stability. A 2.2 uF 0402 keeps about 1.1 uF at 3 V; a 10 uF 10 V
+    #     0603 keeps about 4.8 uF.
+    c_in = cap("10uF 25V", C_10U_25V, "C1", "Capacitor_SMD:C_0603_1608Metric"); vin += c_in[1]; gnd += c_in[2]
     c_pmid = cap("10uF 25V", C_10U_25V, "C2", "Capacitor_SMD:C_0603_1608Metric"); pmid += c_pmid[1]; gnd += c_pmid[2]
-    c_bat = cap("1uF", C_1U_25V, "C3"); vbat += c_bat[1]; gnd += c_bat[2]
+    c_bat = cap("4.7uF", C_4U7_10V, "C3"); vbat += c_bat[1]; gnd += c_bat[2]
     c_vdd = cap("2.2uF", C_2U2_6V3, "C4"); vdd_chg += c_vdd[1]; gnd += c_vdd[2]
-    c_vinls = cap("1uF", C_1U_25V, "C5"); pmid += c_vinls[1]; gnd += c_vinls[2]
-    c_ldo = cap("2.2uF", C_2U2_6V3, "C6"); vrail += c_ldo[1]; gnd += c_ldo[2]
+    c_vinls = cap("10uF 10V", C_10U_10V, "C5", "Capacitor_SMD:C_0603_1608Metric"); pmid += c_vinls[1]; gnd += c_vinls[2]
+    c_ldo = cap("10uF 10V", C_10U_10V, "C6", "Capacitor_SMD:C_0603_1608Metric"); vrail += c_ldo[1]; gnd += c_ldo[2]
 
     # Battery thermistor on TS: 10 k NTC (B = 3380) in parallel with 10 k,
     # placed next to the cell, so the charger refuses to charge outside 0-45 C.
@@ -260,7 +277,7 @@ def motion_sensor(vdd_acc, gnd, scl, sda, acc_int1, acc_int2):
 
 # ---------------------------------------------------------------- programming and test pads
 @subcircuit
-def test_pads(swdio, swdclk, nreset, vrail, gnd, pmid, vin, scl, sda):
+def test_pads(swdio, swdclk, nreset, vrail, gnd, pmid, scl, sda):
     for ref, value, net in (
         ("TP3", "SWDIO", swdio),
         ("TP4", "SWDCLK", swdclk),
@@ -268,9 +285,8 @@ def test_pads(swdio, swdclk, nreset, vrail, gnd, pmid, vin, scl, sda):
         ("TP6", "VRAIL", vrail),
         ("TP7", "GND", gnd),
         ("TP8", "PMID", pmid),
-        ("TP9", "VIN", vin),
-        ("TP10", "I2C_SCL", scl),
-        ("TP11", "I2C_SDA", sda),
+        ("TP9", "I2C_SCL", scl),
+        ("TP10", "I2C_SDA", sda),
     ):
         tp = pad(ref, value, "TestPoint:TestPoint_Pad_D1.0mm")
         net += tp[1]
@@ -301,7 +317,7 @@ bluetooth_module(vdd_nrf, vrail, gnd, scl, sda, pdm_clk, pdm_data, acc_int1, acc
                  chg_int_n, chg_lp_n, chg_pg_n, swdio, swdclk, nreset)
 speech_sensor(vdd_mic, gnd, pdm_clk, pdm_data)
 motion_sensor(vdd_acc, gnd, scl, sda, acc_int1, acc_int2)
-test_pads(swdio, swdclk, nreset, vrail, gnd, pmid, vin, scl, sda)
+test_pads(swdio, swdclk, nreset, vrail, gnd, pmid, scl, sda)
 
 # ---------------------------------------------------------------- ERC power flag
 # Board ground is driven through the protection chip's switch (U3 VM), which
